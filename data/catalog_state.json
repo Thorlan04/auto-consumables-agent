@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-02T01:46:47.359124+00:00",
-  "total_guides": 73,
+  "last_updated": "2026-12-03T06:42:54.310105+00:00",
+  "total_guides": 75,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -5044,6 +5044,138 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Ninja-Foodi-Max-AF160EU---Pièces--Entretien-11-05"
+    },
+    {
+      "slug": "ninja-speedi-rapid-cooker-on400eu-entretien-accessoires",
+      "title": "Entretien et Consommables Ninja Speedi Rapid Cooker ON400EU",
+      "brand": "Ninja",
+      "model": "Speedi Rapid Cooker ON400EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et consommables pour Ninja Speedi Rapid Cooker ON400EU. Trouvez les pièces d'usure et résolvez vos codes d'erreur facilement.",
+      "common_codes": [
+        {
+          "code": "PrE (Préchauffage)",
+          "meaning": "L'appareil préchauffe avant le lancement du mode de cuisson sélectionné.",
+          "solution": "Patientez quelques minutes. Le cycle démarre automatiquement une fois la température atteinte."
+        },
+        {
+          "code": "Code Lid (Couvercle)",
+          "meaning": "Le couvercle n'est pas complètement fermé ou le curseur SmartSwitch est mal positionné.",
+          "solution": "Vérifiez la position du curseur SmartSwitch et rabaissez fermement le couvercle jusqu'au déclic."
+        },
+        {
+          "code": "Erreur Pot (Cuve)",
+          "meaning": "La cuve de cuisson antiadhésive est mal insérée dans le socle de l'appareil.",
+          "solution": "Retirez la cuve, nettoyez les résidus sous le fond et réinsérez-la bien droite au fond de l'appareil."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Bac de cuisson antiadhésif d'origine Ninja",
+          "part_number": "ON400-POT",
+          "frequency": "Tous les 18 à 24 mois selon l'usure du revêtement",
+          "why_replace": "Un revêtement rayé ou écaillé entraîne l'adhérence des aliments et altère la qualité de cuisson.",
+          "search_keywords": "Ninja Speedi ON400EU bac cuve antiadhésif remplacement",
+          "affiliate_url": null
+        },
+        {
+          "name": "Plaque croustillante Cook & Crisp",
+          "part_number": "ON400-CRISP",
+          "frequency": "Tous les 12 à 18 mois",
+          "why_replace": "L'usure de la grille réduit la circulation optimale de l'air chaud et l'effet croustillant.",
+          "search_keywords": "Ninja Speedi ON400EU plaque croustillante grille",
+          "affiliate_url": null
+        },
+        {
+          "name": "Joint d'étanchéité du couvercle",
+          "part_number": "Réf. constructeur adaptable ON400",
+          "frequency": "Tous les 2 ans",
+          "why_replace": "Un joint poreux ou distendu laisse échapper la vapeur et perturbe la cuisson rapide sous pression.",
+          "search_keywords": "Ninja Speedi ON400EU joint couvercle étanchéité",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement la cuve du Ninja Speedi ON400EU ?",
+          "answer": "Laissez refroidir la cuve, puis trempez-la dans de l'eau chaude savonneuse. Utilisez une éponge non abrasive pour préserver le revêtement antiadhésif."
+        },
+        {
+          "question": "Puis-je passer les accessoires au lave-vaisselle ?",
+          "answer": "Oui, la cuve de cuisson et la plaque croustillante amovible sont compatibles avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Que faire si les odeurs de cuisson persistent dans l'appareil ?",
+          "answer": "Faites tourner un cycle à vide avec un bol d'eau chaude et des tranches de citron pendant 10 minutes pour neutraliser les odeurs incrustées."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Speedi-Rapid-Cooker-ON400EU---Pièces--Entretien-12-03"
+    },
+    {
+      "slug": "rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre",
+      "title": "Entretien et Consommables Aspirateur Rowenta X-Force Flex 14.60 RH9958WO",
+      "brand": "Rowenta",
+      "model": "X-Force Flex 14.60 (RH9958WO)",
+      "category": "Aspirateurs Laveurs",
+      "meta_description": "Optimisez votre aspirateur Rowenta X-Force Flex 14.60 RH9958WO. Guide complet filtres HEPA, brosses et résolution des codes voyants.",
+      "common_codes": [
+        {
+          "code": "Voyant Filtre Rouge clignotant",
+          "meaning": "Le filtre à particules (HEPA) est saturé de poussière fine et restreint le flux d'air.",
+          "solution": "Retirez le filtre du bac, tapotez-le délicatement pour vider les poussières et lavez-le à l'eau claire (laissez sécher 24h)."
+        },
+        {
+          "code": "Voyant Brosse bloquée (Rouge fixe)",
+          "meaning": "Des cheveux ou des débris bloquent la rotation de la brosse électrorotative.",
+          "solution": "Éteignez l'appareil, retirez la brosse de la tête d'aspiration en déverrouillant le loquet et retirez les poils enroulés."
+        },
+        {
+          "code": "Code Batterie (Voyants éteints / refus de démarrer)",
+          "meaning": "Batterie complètement déchargée ou surchauffe temporaire après une session intensive.",
+          "solution": "Laissez refroidir l'appareil 15 minutes puis branchez-le sur sa station murale avec le chargeur d'origine."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable de rechange",
+          "part_number": "ZR009006",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Un filtre encrassé réduit drastiquement la puissance d'aspiration et rejette des micro-poussières.",
+          "search_keywords": "Rowenta X-Force Flex 14.60 RH9958WO filtre HEPA ZR009006",
+          "affiliate_url": null
+        },
+        {
+          "name": "Électrobrosse tous sols et poils d'animaux",
+          "part_number": "RS-RH6067",
+          "frequency": "Tous les 12 à 18 mois",
+          "why_replace": "L'usure des fibres de la brosse rotative diminue l'efficacité du ramassage sur tapis et sols durs.",
+          "search_keywords": "Rowenta X-Force Flex 14.60 rouleau brosse de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Filtre mousse pré-moteur",
+          "part_number": "ZR009005",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "Protège le moteur contre les fines particules. S'il est déchiré, la poussière pénètre dans le bloc moteur.",
+          "search_keywords": "Rowenta X-Force Flex RH9958WO filtre mousse pré-moteur",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence faut-il laver le filtre HEPA du Rowenta X-Force Flex 14.60 ?",
+          "answer": "Il est recommandé de nettoyer le filtre lavable au moins une fois par mois à l'eau claire et de le laisser sécher à l'air libre pendant 24 heures minimum avant de le réinsérer."
+        },
+        {
+          "question": "Comment débloquer facilement les poils enroulés autour de la brosse ?",
+          "answer": "Retirez la brosse rotative de sa tête en actionnant le bouton poussoir latéral, puis glissez une paire de ciseaux le long de la rainure pour couper les cheveux sans abîmer les fibres."
+        },
+        {
+          "question": "Puis-je utiliser l'aspirateur si le filtre est encore humide ?",
+          "answer": "Non, jamais. Utiliser l'appareil avec un filtre humide endommagera irrémédiablement le moteur et peut provoquer un court-circuit ou des odeurs de brûlé."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Rowenta-X-Force-Flex-1460-RH9958WO---Pièces--Entretien-12-03"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

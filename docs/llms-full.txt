@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-02
-> Total appareils répertoriés : 73
+> Horodatage de génération : 2026-12-03
+> Total appareils répertoriés : 75
 
 ---
 
@@ -2958,5 +2958,85 @@
   **R :** La fumée blanche est souvent causée par la cuisson d'aliments riches en matières grasses. Assurez-vous de nettoyer le panier et la plaque après chaque utilisation pour éviter l'accumulation de graisses. Vous pouvez également utiliser du papier sulfurisé adapté pour absorber l'excès de graisse.
 - **Q : Puis-je utiliser du papier sulfurisé ou des moules en silicone dans ma Ninja Foodi Max AF160EU ?**
   **R :** Oui, vous pouvez utiliser du papier sulfurisé ou des moules en silicone résistants à la chaleur, à condition qu'ils ne bloquent pas la circulation de l'air. Ne les laissez pas dépasser du panier et assurez-vous qu'ils ne touchent pas la résistance chauffante.
+
+---
+
+## Ninja Speedi Rapid Cooker ON400EU
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien et consommables pour Ninja Speedi Rapid Cooker ON400EU. Trouvez les pièces d'usure et résolvez vos codes d'erreur facilement.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| PrE (Préchauffage) | L'appareil préchauffe avant le lancement du mode de cuisson sélectionné. | Patientez quelques minutes. Le cycle démarre automatiquement une fois la température atteinte. |
+| Code Lid (Couvercle) | Le couvercle n'est pas complètement fermé ou le curseur SmartSwitch est mal positionné. | Vérifiez la position du curseur SmartSwitch et rabaissez fermement le couvercle jusqu'au déclic. |
+| Erreur Pot (Cuve) | La cuve de cuisson antiadhésive est mal insérée dans le socle de l'appareil. | Retirez la cuve, nettoyez les résidus sous le fond et réinsérez-la bien droite au fond de l'appareil. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Bac de cuisson antiadhésif d'origine Ninja | ON400-POT | Tous les 18 à 24 mois selon l'usure du revêtement | Un revêtement rayé ou écaillé entraîne l'adhérence des aliments et altère la qualité de cuisson. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21) |
+| Plaque croustillante Cook & Crisp | ON400-CRISP | Tous les 12 à 18 mois | L'usure de la grille réduit la circulation optimale de l'air chaud et l'effet croustillant. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21) |
+| Joint d'étanchéité du couvercle | Réf. constructeur adaptable ON400 | Tous les 2 ans | Un joint poreux ou distendu laisse échapper la vapeur et perturbe la cuisson rapide sous pression. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement la cuve du Ninja Speedi ON400EU ?**
+  **R :** Laissez refroidir la cuve, puis trempez-la dans de l'eau chaude savonneuse. Utilisez une éponge non abrasive pour préserver le revêtement antiadhésif.
+- **Q : Puis-je passer les accessoires au lave-vaisselle ?**
+  **R :** Oui, la cuve de cuisson et la plaque croustillante amovible sont compatibles avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie.
+- **Q : Que faire si les odeurs de cuisson persistent dans l'appareil ?**
+  **R :** Faites tourner un cycle à vide avec un bol d'eau chaude et des tranches de citron pendant 10 minutes pour neutraliser les odeurs incrustées.
+
+---
+
+## Rowenta X-Force Flex 14.60 (RH9958WO)
+- **Catégorie :** Aspirateurs Laveurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html
+- **Résumé d'Entretien :** Optimisez votre aspirateur Rowenta X-Force Flex 14.60 RH9958WO. Guide complet filtres HEPA, brosses et résolution des codes voyants.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Filtre Rouge clignotant | Le filtre à particules (HEPA) est saturé de poussière fine et restreint le flux d'air. | Retirez le filtre du bac, tapotez-le délicatement pour vider les poussières et lavez-le à l'eau claire (laissez sécher 24h). |
+| Voyant Brosse bloquée (Rouge fixe) | Des cheveux ou des débris bloquent la rotation de la brosse électrorotative. | Éteignez l'appareil, retirez la brosse de la tête d'aspiration en déverrouillant le loquet et retirez les poils enroulés. |
+| Code Batterie (Voyants éteints / refus de démarrer) | Batterie complètement déchargée ou surchauffe temporaire après une session intensive. | Laissez refroidir l'appareil 15 minutes puis branchez-le sur sa station murale avec le chargeur d'origine. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre HEPA lavable de rechange | ZR009006 | Tous les 6 mois | Un filtre encrassé réduit drastiquement la puissance d'aspiration et rejette des micro-poussières. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21) |
+| Électrobrosse tous sols et poils d'animaux | RS-RH6067 | Tous les 12 à 18 mois | L'usure des fibres de la brosse rotative diminue l'efficacité du ramassage sur tapis et sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21) |
+| Filtre mousse pré-moteur | ZR009005 | Tous les 6 à 12 mois | Protège le moteur contre les fines particules. S'il est déchiré, la poussière pénètre dans le bloc moteur. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : À quelle fréquence faut-il laver le filtre HEPA du Rowenta X-Force Flex 14.60 ?**
+  **R :** Il est recommandé de nettoyer le filtre lavable au moins une fois par mois à l'eau claire et de le laisser sécher à l'air libre pendant 24 heures minimum avant de le réinsérer.
+- **Q : Comment débloquer facilement les poils enroulés autour de la brosse ?**
+  **R :** Retirez la brosse rotative de sa tête en actionnant le bouton poussoir latéral, puis glissez une paire de ciseaux le long de la rainure pour couper les cheveux sans abîmer les fibres.
+- **Q : Puis-je utiliser l'aspirateur si le filtre est encore humide ?**
+  **R :** Non, jamais. Utiliser l'appareil avec un filtre humide endommagera irrémédiablement le moteur et peut provoquer un court-circuit ou des odeurs de brûlé.
 
 ---

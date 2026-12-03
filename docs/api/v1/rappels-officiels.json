@@ -1,9 +1,20 @@
 {
   "api_version": "1.0",
   "source": "RappelConso - République Française (data.economie.gouv.fr)",
-  "retrieved_at": "2026-12-02T01:46:48.246540+00:00",
+  "retrieved_at": "2026-12-03T06:42:55.378444+00:00",
   "total_recalls": 10,
   "recalls": [
+    {
+      "brand": "imobile",
+      "model": "modèle 1512 — référence cdiscount imo3078978998121 — ean 3078978998121",
+      "category": "appareils électriques, électroménager",
+      "publication_date": "2026-12-02T09:32:06+00:00",
+      "reason": "les essais ont mis en évidence un risque de départ de feu et un risque de choc électrique.",
+      "risks": "choc électrique|incendie",
+      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24228/interne",
+      "safe_replacement_search": "appareils électriques, électroménager imobile certifie conforme sans danger",
+      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+imobile+certifie+conforme+sans+danger&tag=autoconsom-21"
+    },
     {
       "brand": "coc'art créations",
       "model": "l35bla¤l35ecu¤l35cbr¤l35cen¤l35noi",
@@ -102,17 +113,6 @@
       "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23911/interne",
       "safe_replacement_search": "outils à main facom certifie conforme sans danger",
       "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=outils+%C3%A0+main+facom+certifie+conforme+sans+danger&tag=autoconsom-21"
-    },
-    {
-      "brand": "sans marque",
-      "model": "modèle 3123 – alimentation réglable 3v–12v, 3a, 36w",
-      "category": "appareils électriques, électroménager",
-      "publication_date": "2026-10-13T14:45:13+00:00",
-      "reason": "produit déclaré non conforme et dangereux à la suite d'un contrôle effectué par les autorités françaises de surveillance du marché. les non-conformités constatées concernent la sécurité électrique du produit, avec des risques de choc électrique et de",
-      "risks": "choc électrique|incendie",
-      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23759/interne",
-      "safe_replacement_search": "appareils électriques, électroménager sans marque certifie conforme sans danger",
-      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+sans+marque+certifie+conforme+sans+danger&tag=autoconsom-21"
     }
   ]
 }

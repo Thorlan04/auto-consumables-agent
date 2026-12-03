@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-02T01:46:48.246540+00:00",
-  "total_appliances": 73,
+  "generated_at": "2026-12-03T06:42:55.378444+00:00",
+  "total_appliances": 75,
   "supported_languages": [
     "fr",
     "en",
@@ -12226,6 +12226,312 @@
         {
           "question": "Puis-je utiliser du papier sulfurisé ou des moules en silicone dans ma Ninja Foodi Max AF160EU ?",
           "answer": "Oui, vous pouvez utiliser du papier sulfurisé ou des moules en silicone résistants à la chaleur, à condition qu'ils ne bloquent pas la circulation de l'air. Ne les laissez pas dépasser du panier et assurez-vous qu'ils ne touchent pas la résistance chauffante."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-speedi-rapid-cooker-on400eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Speedi Rapid Cooker ON400EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et consommables pour Ninja Speedi Rapid Cooker ON400EU. Trouvez les pièces d'usure et résolvez vos codes d'erreur facilement.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "PrE (Préchauffage)",
+          "meaning": "L'appareil préchauffe avant le lancement du mode de cuisson sélectionné.",
+          "solution": "Patientez quelques minutes. Le cycle démarre automatiquement une fois la température atteinte."
+        },
+        {
+          "code": "Code Lid (Couvercle)",
+          "meaning": "Le couvercle n'est pas complètement fermé ou le curseur SmartSwitch est mal positionné.",
+          "solution": "Vérifiez la position du curseur SmartSwitch et rabaissez fermement le couvercle jusqu'au déclic."
+        },
+        {
+          "code": "Erreur Pot (Cuve)",
+          "meaning": "La cuve de cuisson antiadhésive est mal insérée dans le socle de l'appareil.",
+          "solution": "Retirez la cuve, nettoyez les résidus sous le fond et réinsérez-la bien droite au fond de l'appareil."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Bac de cuisson antiadhésif d'origine Ninja",
+          "part_number": "ON400-POT",
+          "frequency": "Tous les 18 à 24 mois selon l'usure du revêtement",
+          "why_replace": "Un revêtement rayé ou écaillé entraîne l'adhérence des aliments et altère la qualité de cuisson.",
+          "search_keywords": "Ninja Speedi ON400EU bac cuve antiadhésif remplacement",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Plaque croustillante Cook & Crisp",
+          "part_number": "ON400-CRISP",
+          "frequency": "Tous les 12 à 18 mois",
+          "why_replace": "L'usure de la grille réduit la circulation optimale de l'air chaud et l'effet croustillant.",
+          "search_keywords": "Ninja Speedi ON400EU plaque croustillante grille",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Joint d'étanchéité du couvercle",
+          "part_number": "Réf. constructeur adaptable ON400",
+          "frequency": "Tous les 2 ans",
+          "why_replace": "Un joint poreux ou distendu laisse échapper la vapeur et perturbe la cuisson rapide sous pression.",
+          "search_keywords": "Ninja Speedi ON400EU joint couvercle étanchéité",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Speedi+ON400EU+joint+couvercle+%C3%A9tanch%C3%A9it%C3%A9&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement la cuve du Ninja Speedi ON400EU ?",
+          "answer": "Laissez refroidir la cuve, puis trempez-la dans de l'eau chaude savonneuse. Utilisez une éponge non abrasive pour préserver le revêtement antiadhésif."
+        },
+        {
+          "question": "Puis-je passer les accessoires au lave-vaisselle ?",
+          "answer": "Oui, la cuve de cuisson et la plaque croustillante amovible sont compatibles avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Que faire si les odeurs de cuisson persistent dans l'appareil ?",
+          "answer": "Faites tourner un cycle à vide avec un bol d'eau chaude et des tranches de citron pendant 10 minutes pour neutraliser les odeurs incrustées."
+        }
+      ]
+    },
+    {
+      "slug": "rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre",
+      "brand": "Rowenta",
+      "model": "X-Force Flex 14.60 (RH9958WO)",
+      "category": "Aspirateurs Laveurs",
+      "meta_description": "Optimisez votre aspirateur Rowenta X-Force Flex 14.60 RH9958WO. Guide complet filtres HEPA, brosses et résolution des codes voyants.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Filtre Rouge clignotant",
+          "meaning": "Le filtre à particules (HEPA) est saturé de poussière fine et restreint le flux d'air.",
+          "solution": "Retirez le filtre du bac, tapotez-le délicatement pour vider les poussières et lavez-le à l'eau claire (laissez sécher 24h)."
+        },
+        {
+          "code": "Voyant Brosse bloquée (Rouge fixe)",
+          "meaning": "Des cheveux ou des débris bloquent la rotation de la brosse électrorotative.",
+          "solution": "Éteignez l'appareil, retirez la brosse de la tête d'aspiration en déverrouillant le loquet et retirez les poils enroulés."
+        },
+        {
+          "code": "Code Batterie (Voyants éteints / refus de démarrer)",
+          "meaning": "Batterie complètement déchargée ou surchauffe temporaire après une session intensive.",
+          "solution": "Laissez refroidir l'appareil 15 minutes puis branchez-le sur sa station murale avec le chargeur d'origine."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable de rechange",
+          "part_number": "ZR009006",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Un filtre encrassé réduit drastiquement la puissance d'aspiration et rejette des micro-poussières.",
+          "search_keywords": "Rowenta X-Force Flex 14.60 RH9958WO filtre HEPA ZR009006",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Électrobrosse tous sols et poils d'animaux",
+          "part_number": "RS-RH6067",
+          "frequency": "Tous les 12 à 18 mois",
+          "why_replace": "L'usure des fibres de la brosse rotative diminue l'efficacité du ramassage sur tapis et sols durs.",
+          "search_keywords": "Rowenta X-Force Flex 14.60 rouleau brosse de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Filtre mousse pré-moteur",
+          "part_number": "ZR009005",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "Protège le moteur contre les fines particules. S'il est déchiré, la poussière pénètre dans le bloc moteur.",
+          "search_keywords": "Rowenta X-Force Flex RH9958WO filtre mousse pré-moteur",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Rowenta+X-Force+Flex+RH9958WO+filtre+mousse+pr%C3%A9-moteur&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence faut-il laver le filtre HEPA du Rowenta X-Force Flex 14.60 ?",
+          "answer": "Il est recommandé de nettoyer le filtre lavable au moins une fois par mois à l'eau claire et de le laisser sécher à l'air libre pendant 24 heures minimum avant de le réinsérer."
+        },
+        {
+          "question": "Comment débloquer facilement les poils enroulés autour de la brosse ?",
+          "answer": "Retirez la brosse rotative de sa tête en actionnant le bouton poussoir latéral, puis glissez une paire de ciseaux le long de la rainure pour couper les cheveux sans abîmer les fibres."
+        },
+        {
+          "question": "Puis-je utiliser l'aspirateur si le filtre est encore humide ?",
+          "answer": "Non, jamais. Utiliser l'appareil avec un filtre humide endommagera irrémédiablement le moteur et peut provoquer un court-circuit ou des odeurs de brûlé."
         }
       ]
     }
