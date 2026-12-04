@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-04
-> Total appareils répertoriés : 75
+> Total appareils répertoriés : 76
 
 ---
 
@@ -3038,5 +3038,45 @@
   **R :** Retirez la brosse rotative de sa tête en actionnant le bouton poussoir latéral, puis glissez une paire de ciseaux le long de la rainure pour couper les cheveux sans abîmer les fibres.
 - **Q : Puis-je utiliser l'aspirateur si le filtre est encore humide ?**
   **R :** Non, jamais. Utiliser l'appareil avec un filtre humide endommagera irrémédiablement le moteur et peut provoquer un court-circuit ou des odeurs de brûlé.
+
+---
+
+## Ninja DoubleStack XL 9,5L (SL400EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-double-stack-xl-sl400eu-entretien.html
+- **Résumé d'Entretien :** Optimisez votre Air Fryer Ninja DoubleStack XL SL400EU. Guide d'entretien, bacs antiadhésifs de rechange, grilles et résolution des codes erreur.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Clean / Pan Clean | Signal d'encrassement des résistances ou des bacs de cuisson empilés après plusieurs utilisations. | Retirez les tiroirs, débranchez l'appareil et nettoyez délicatement l'intérieur de la cavité et les résistances refroidies avec une éponge non abrasive. |
+| Erreur E01 / Surchauffe | Détection d'une température excessive due à une obstruction des grilles de ventilation arrière. | Débranchez l'appareil, laissez-le refroidir 30 minutes et assurez-vous qu'il y a au moins 15 cm d'espace libre autour des grilles d'aération. |
+| Voyant Match Cook clignotant | Les deux tiroirs ne sont pas synchronisés pour une cuisson simultanée finissant en même temps. | Appuyez sur le bouton 'Match Cook' puis sur 'Start/Pause' pour copier les paramètres du tiroir supérieur sur le tiroir inférieur. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Paire de tiroirs de cuisson antiadhésifs 9,5L | Réf. constructeur adaptable SL400EU | Remplacement en cas de rayures profondes ou perte du revêtement (tous les 2 à 3 ans) | Des tiroirs endommagés font attacher les aliments et nuisent à l'hygiène de cuisson. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+antiadh%C3%A9sif+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+antiadh%C3%A9sif+rechange&tag=autoconsom-21) |
+| Plaques de croustillance amovibles (Crisper Plates) | Réf. constructeur adaptable SL400-PLATE | Remplacement annuel selon l'usure du revêtement téflon | L'usure du revêtement empêche la circulation optimale de l'air chaud et les aliments collent. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+grille+crisp+plaque+croustillante&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+grille+crisp+plaque+croustillante&tag=autoconsom-21) |
+| Lot de feuilles de cuisson en silicone compatibles Air Fryer | Universel 9,5L DoubleStack | Remplacement tous les 6 à 12 mois | Évite l'encrassement des bacs principaux par les graisses cuites et facilite le nettoyage. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+accessoires+silicone+cuisson&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+accessoires+silicone+cuisson&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les deux tiroirs empilés du Ninja DoubleStack XL ?**
+  **R :** Laissez-les tremper dans de l'eau tiède savonneuse pendant 15 minutes, puis nettoyez-les avec une éponge douce. Évitez absolument les grattoirs métalliques pour préserver le revêtement antiadhésif.
+- **Q : Puis-je passer les grilles de cuisson au lave-vaisselle ?**
+  **R :** Oui, les plaques de croustillance et les tiroirs sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge considérablement la durée de vie du revêtement antiadhésif.
+- **Q : Comment éliminer les odeurs de cuisson tenaces dans l'appareil ?**
+  **R :** Placez un bol résistant à la chaleur rempli d'eau et de jus de citron dans l'un des tiroirs, puis lancez un programme de cuisson à 200°C pendant 5 minutes pour neutraliser les graisses oxydées.
 
 ---

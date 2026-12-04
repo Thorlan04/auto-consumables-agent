@@ -38,7 +38,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (75 Modèles Référencés)
+## 📋 Répertoire des Appareils Traités (76 Modèles Référencés)
 *Dernière synchronisation automatique : 2026-12-04 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
@@ -118,6 +118,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Ninja Foodi Max AF160EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-af160eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Foodi-Max-AF160EU---Pièces--Entretien-11-05) | • [Plaque de cuisson croustillante antiadhésive Ninja Foodi Max AF160EU](https://www.amazon.fr/s?k=Plaque+croustillante+Ninja+AF160EU%2C+plaque+antiadh%C3%A9sive+Ninja+Foodi+Max+AF160EU%2C+accessoire+AF160EU%2C+plateau+cuisson+AF160EU&tag=autoconsom-21)<br>• [Panier de cuisson antiadhésif Ninja Foodi Max AF160EU](https://www.amazon.fr/s?k=Panier+Ninja+AF160EU%2C+panier+cuisson+Ninja+Foodi+Max+AF160EU%2C+bac+friteuse+AF160EU%2C+pi%C3%A8ce+d%C3%A9tach%C3%A9e+AF160EU&tag=autoconsom-21) |
 | **Ninja Speedi Rapid Cooker ON400EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Speedi-Rapid-Cooker-ON400EU---Pièces--Entretien-12-03) | • [Bac de cuisson antiadhésif d'origine Ninja](https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+bac+cuve+antiadh%C3%A9sif+remplacement&tag=autoconsom-21)<br>• [Plaque croustillante Cook & Crisp](https://www.amazon.fr/s?k=Ninja+Speedi+ON400EU+plaque+croustillante+grille&tag=autoconsom-21) |
 | **Rowenta X-Force Flex 14.60 (RH9958WO)** | Aspirateurs Laveurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Rowenta-X-Force-Flex-1460-RH9958WO---Pièces--Entretien-12-03) | • [Filtre HEPA lavable de rechange](https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+RH9958WO+filtre+HEPA+ZR009006&tag=autoconsom-21)<br>• [Électrobrosse tous sols et poils d'animaux](https://www.amazon.fr/s?k=Rowenta+X-Force+Flex+14.60+rouleau+brosse+de+rechange&tag=autoconsom-21) |
+| **Ninja DoubleStack XL 9,5L (SL400EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-double-stack-xl-sl400eu-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-DoubleStack-XL-95L-SL400EU---Pièces--Entretien-12-04) | • [Paire de tiroirs de cuisson antiadhésifs 9,5L](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+antiadh%C3%A9sif+rechange&tag=autoconsom-21)<br>• [Plaques de croustillance amovibles (Crisper Plates)](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+grille+crisp+plaque+croustillante&tag=autoconsom-21) |
 
 ---
 
