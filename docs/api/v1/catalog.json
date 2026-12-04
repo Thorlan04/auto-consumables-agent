@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-03T06:42:55.378444+00:00",
+  "generated_at": "2026-12-04T07:38:56.441474+00:00",
   "total_appliances": 75,
   "supported_languages": [
     "fr",
@@ -12251,7 +12251,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Speedi-Rapid-Cooker-ON400EU---Pièces--Entretien-12-03",
       "common_codes": [
         {
           "code": "PrE (Préchauffage)",
@@ -12404,7 +12404,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Rowenta-X-Force-Flex-1460-RH9958WO---Pièces--Entretien-12-03",
       "common_codes": [
         {
           "code": "Voyant Filtre Rouge clignotant",
