@@ -2,7 +2,7 @@
 title: "Rowenta X-Force Flex 14.60 (RH9958WO): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Rowenta X-Force Flex 14.60 (RH9958WO)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html"
-published_at: "2026-12-04"
+published_at: "2026-12-05"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
