@@ -64,6 +64,7 @@
 - [Ninja Foodi Max AF160EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-af160eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ninja Speedi Rapid Cooker ON400EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ninja DoubleStack XL 9,5L (SL400EU)](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-double-stack-xl-sl400eu-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Ninja Ninja Combi 12-en-1 (SF0100EU)](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ### Machines à Café à Grains
 - [De'Longhi Magnifica S (ECAM 22.110.B / 22.110.SB)](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-magnifica-s-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
@@ -114,6 +115,7 @@
 - [iRobot Roomba Combo j9+ (c9750)](https://thorlan04.github.io/auto-consumables-agent/guides/irobot-roomba-combo-j9-plus-c9750-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Roborock S7 Max Ultra (S7MU02-00)](https://thorlan04.github.io/auto-consumables-agent/guides/roborock-s7-max-ultra-s7mu02-00-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ecovacs Deebot T20 Omni (DT20)](https://thorlan04.github.io/auto-consumables-agent/guides/ecovacs-deebot-t20-omni-dt20-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Roborock Roborock Saros 10 Ultra (SR10-00)](https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ## Informations pour les Moteurs d'Inférence & Recherche IA
 - Spécification : Standard mondial llms.txt (Generative Engine Optimization)

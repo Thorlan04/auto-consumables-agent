@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-05
-> Total appareils répertoriés : 76
+> Total appareils répertoriés : 78
 
 ---
 
@@ -3078,5 +3078,86 @@
   **R :** Oui, les plaques de croustillance et les tiroirs sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge considérablement la durée de vie du revêtement antiadhésif.
 - **Q : Comment éliminer les odeurs de cuisson tenaces dans l'appareil ?**
   **R :** Placez un bol résistant à la chaleur rempli d'eau et de jus de citron dans l'un des tiroirs, puis lancez un programme de cuisson à 200°C pendant 5 minutes pour neutraliser les graisses oxydées.
+
+---
+
+## Ninja Ninja Combi 12-en-1 (SF0100EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Maximisez la durée de vie de votre Ninja Combi SF0100EU : guide des accessoires officiels, nettoyage des plaques antiadhésives et codes d'erreur.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| PrE | Phase de préchauffage de l'appareil en cours. | Patientez quelques minutes. Aucun entretien requis, le cycle se lance automatiquement après sélection du mode. |
+| Door | La porte du four Combi n'est pas complètement fermée. | Vérifiez qu'aucun résidu alimentaire ne bloque le joint et refermez fermement la porte jusqu'au déclic. |
+| Err | Surcharge thermique ou anomalie temporaire de la sonde. | Débranchez l'appareil pendant 10 minutes, laissez-le refroidir complètement puis nettoyez les projections sur les résistances supérieures. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaque de cuisson antiadhésive de rechange | Réf. constructeur adaptable SF0100 | Remplacement tous les 12 à 18 mois selon l'usure du revêtement | Une usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21) |
+| Panier Combi Crisper amovible | Réf. constructeur adaptable SF0100-CR | Remplacement en cas de déformation ou altération du revêtement | Un panier endommagé perturbe la circulation de l'air chaud pour la cuisson combinée. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21) |
+| Feuilles de cuisson réutilisables anti-adhérentes | Réf. constructeur universel Air Fryer | Remplacement tous les 3 à 6 mois | Évite les dépôts de graisses carbonisées tenaces sur le fond de la cuve. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement la cuve du Ninja Combi SF0100EU sans abîmer le revêtement ?**
+  **R :** Utilisez une éponge douce non abrasive avec de l'eau chaude et du liquide vaisselle. Évitez absolument les tampons à récurer métalliques qui détruisent la couche anti-adhésive.
+- **Q : Puis-je mettre les accessoires du Ninja Combi au lave-vaisselle ?**
+  **R :** Oui, le bac de cuisson et le panier crisper sont compatibles lave-vaisselle, mais un lavage à la main prolonge nettement la durée de vie du revêtement.
+- **Q : Pourquoi de la fumée s'échappe-t-elle lors de l'utilisation du mode Combi Crisp ?**
+  **R :** Cela provient généralement de graisses accumulées au fond de la cuve ou sur la résistance suite à une précédente cuisson riche en matières grasses. Nettoyez l'intérieur après chaque usage.
+
+---
+
+## Roborock Roborock Saros 10 Ultra (SR10-00)
+- **Catégorie :** Robots Aspirateurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/roborock-saros-10-ultra-entretien-consommables.html
+- **Résumé d'Entretien :** Guide d'entretien complet pour Roborock Saros 10 Ultra : filtres HEPA, brosses latérales et serpillières compatibles au meilleur prix.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Erreur 1 | Blocage du capteur de distance laser (LDS) ou du dôme supérieur. | Retirez délicatement les débris ou poussières bloquant la rotation du dôme laser à la main. |
+| Erreur 2 | Pare-chocs coincé ou bloqué par un obstacle. | Tapotez plusieurs fois de chaque côté du pare-chocs pour le décoincer et libérer le ressort interne. |
+| Erreur 9 | Réservoir d'eau sale de la station plein ou mal inséré. | Retirez le bac d'eau usagée de la station Dock, videz-le, rincez-le et remettez-le en place. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre HEPA lavable Roborock Saros 10 | Réf. constructeur SR10-HEPA | Tous les 3 à 6 mois | Un filtre encrassé réduit fortement la puissance d'aspiration et laisse passer les fines particules de poussière. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21) |
+| Brosse principale DuoRoller en caoutchouc | Réf. constructeur SR10-BR | Tous les 6 à 12 mois | L'usure des lamelles en caoutchouc diminue l'efficacité du ramassage des poils d'animaux et des tapis. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21) |
+| Serpillières rotatives en microfibre | Réf. constructeur SR10-MOP | Tous les 3 mois | Les fibres s'usent et perdent leur capacité d'absorption, laissant des traces sur les sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21) |
+| Brosse latérale à 3 branches | Réf. constructeur SR10-SIDE | Tous les 6 mois | Les brins tordus ou cassés réduisent la capacité du robot à nettoyer le long des plinthes. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer les patins de serpillière du Roborock Saros 10 Ultra ?**
+  **R :** La station Dock s'occupe du lavage automatique à l'eau chaude et du séchage. Toutefois, vous pouvez les retirer et les passer en machine à 30°C tous les mois.
+- **Q : À quelle fréquence faut-il vider le sac à poussière de la station ?**
+  **R :** Le sac automatique de la station se remplit généralement tous les 60 à 90 jours selon la surface de votre logement et la présence d'animaux de compagnie.
+- **Q : Mon robot laisse des traces d'eau sur le carrelage, que faire ?**
+  **R :** Vérifiez l'état d'usure des serpillières microfibres et lancez un cycle de nettoyage de la base. Si les patins sont trop usés, remplacez-les.
 
 ---

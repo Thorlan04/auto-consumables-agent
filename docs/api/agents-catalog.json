@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-05T06:56:22.642659+00:00",
-  "total_appliances": 76,
+  "generated_at": "2026-12-05T20:08:57.153293+00:00",
+  "total_appliances": 78,
   "supported_languages": [
     "fr",
     "en",
@@ -12685,6 +12685,344 @@
         {
           "question": "Comment éliminer les odeurs de cuisson tenaces dans l'appareil ?",
           "answer": "Placez un bol résistant à la chaleur rempli d'eau et de jus de citron dans l'un des tiroirs, puis lancez un programme de cuisson à 200°C pendant 5 minutes pour neutraliser les graisses oxydées."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-combi-12-en-1-sfo100eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja Combi 12-en-1 (SF0100EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Maximisez la durée de vie de votre Ninja Combi SF0100EU : guide des accessoires officiels, nettoyage des plaques antiadhésives et codes d'erreur.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "PrE",
+          "meaning": "Phase de préchauffage de l'appareil en cours.",
+          "solution": "Patientez quelques minutes. Aucun entretien requis, le cycle se lance automatiquement après sélection du mode."
+        },
+        {
+          "code": "Door",
+          "meaning": "La porte du four Combi n'est pas complètement fermée.",
+          "solution": "Vérifiez qu'aucun résidu alimentaire ne bloque le joint et refermez fermement la porte jusqu'au déclic."
+        },
+        {
+          "code": "Err",
+          "meaning": "Surcharge thermique ou anomalie temporaire de la sonde.",
+          "solution": "Débranchez l'appareil pendant 10 minutes, laissez-le refroidir complètement puis nettoyez les projections sur les résistances supérieures."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque de cuisson antiadhésive de rechange",
+          "part_number": "Réf. constructeur adaptable SF0100",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "Une usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Combi SF0100EU plaque antiadhésive bac de cuisson accessoire d'origine",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Panier Combi Crisper amovible",
+          "part_number": "Réf. constructeur adaptable SF0100-CR",
+          "frequency": "Remplacement en cas de déformation ou altération du revêtement",
+          "why_replace": "Un panier endommagé perturbe la circulation de l'air chaud pour la cuisson combinée.",
+          "search_keywords": "Ninja Combi SF0100EU panier crisper tiroir aerien",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Feuilles de cuisson réutilisables anti-adhérentes",
+          "part_number": "Réf. constructeur universel Air Fryer",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Évite les dépôts de graisses carbonisées tenaces sur le fond de la cuve.",
+          "search_keywords": "Feuilles cuisson anti-adhesive Ninja Combi SF0100EU lot de 5",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Feuilles+cuisson+anti-adhesive+Ninja+Combi+SF0100EU+lot+de+5&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement la cuve du Ninja Combi SF0100EU sans abîmer le revêtement ?",
+          "answer": "Utilisez une éponge douce non abrasive avec de l'eau chaude et du liquide vaisselle. Évitez absolument les tampons à récurer métalliques qui détruisent la couche anti-adhésive."
+        },
+        {
+          "question": "Puis-je mettre les accessoires du Ninja Combi au lave-vaisselle ?",
+          "answer": "Oui, le bac de cuisson et le panier crisper sont compatibles lave-vaisselle, mais un lavage à la main prolonge nettement la durée de vie du revêtement."
+        },
+        {
+          "question": "Pourquoi de la fumée s'échappe-t-elle lors de l'utilisation du mode Combi Crisp ?",
+          "answer": "Cela provient généralement de graisses accumulées au fond de la cuve ou sur la résistance suite à une précédente cuisson riche en matières grasses. Nettoyez l'intérieur après chaque usage."
+        }
+      ]
+    },
+    {
+      "slug": "roborock-saros-10-ultra-entretien-consommables",
+      "brand": "Roborock",
+      "model": "Roborock Saros 10 Ultra (SR10-00)",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien complet pour Roborock Saros 10 Ultra : filtres HEPA, brosses latérales et serpillières compatibles au meilleur prix.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/roborock-saros-10-ultra-entretien-consommables.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/roborock-saros-10-ultra-entretien-consommables.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/roborock-saros-10-ultra-entretien-consommables.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Erreur 1",
+          "meaning": "Blocage du capteur de distance laser (LDS) ou du dôme supérieur.",
+          "solution": "Retirez délicatement les débris ou poussières bloquant la rotation du dôme laser à la main."
+        },
+        {
+          "code": "Erreur 2",
+          "meaning": "Pare-chocs coincé ou bloqué par un obstacle.",
+          "solution": "Tapotez plusieurs fois de chaque côté du pare-chocs pour le décoincer et libérer le ressort interne."
+        },
+        {
+          "code": "Erreur 9",
+          "meaning": "Réservoir d'eau sale de la station plein ou mal inséré.",
+          "solution": "Retirez le bac d'eau usagée de la station Dock, videz-le, rincez-le et remettez-le en place."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable Roborock Saros 10",
+          "part_number": "Réf. constructeur SR10-HEPA",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit fortement la puissance d'aspiration et laisse passer les fines particules de poussière.",
+          "search_keywords": "Roborock Saros 10 Ultra filtre HEPA lavable d'origine",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse principale DuoRoller en caoutchouc",
+          "part_number": "Réf. constructeur SR10-BR",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "L'usure des lamelles en caoutchouc diminue l'efficacité du ramassage des poils d'animaux et des tapis.",
+          "search_keywords": "Roborock Saros 10 Ultra brosse principale caoutchouc rouleau",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Serpillières rotatives en microfibre",
+          "part_number": "Réf. constructeur SR10-MOP",
+          "frequency": "Tous les 3 mois",
+          "why_replace": "Les fibres s'usent et perdent leur capacité d'absorption, laissant des traces sur les sols durs.",
+          "search_keywords": "Roborock Saros 10 Ultra serpillières microfibre lavage balai",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+serpilli%C3%A8res+microfibre+lavage+balai&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse latérale à 3 branches",
+          "part_number": "Réf. constructeur SR10-SIDE",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Les brins tordus ou cassés réduisent la capacité du robot à nettoyer le long des plinthes.",
+          "search_keywords": "Roborock Saros 10 Ultra brosse laterale de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Roborock+Saros+10+Ultra+brosse+laterale+de+rechange&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer les patins de serpillière du Roborock Saros 10 Ultra ?",
+          "answer": "La station Dock s'occupe du lavage automatique à l'eau chaude et du séchage. Toutefois, vous pouvez les retirer et les passer en machine à 30°C tous les mois."
+        },
+        {
+          "question": "À quelle fréquence faut-il vider le sac à poussière de la station ?",
+          "answer": "Le sac automatique de la station se remplit généralement tous les 60 à 90 jours selon la surface de votre logement et la présence d'animaux de compagnie."
+        },
+        {
+          "question": "Mon robot laisse des traces d'eau sur le carrelage, que faire ?",
+          "answer": "Vérifiez l'état d'usure des serpillières microfibres et lancez un cycle de nettoyage de la base. Si les patins sont trop usés, remplacez-les."
         }
       ]
     }

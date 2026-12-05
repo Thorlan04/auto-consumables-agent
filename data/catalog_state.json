@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-05T06:56:21.612693+00:00",
-  "total_guides": 76,
+  "last_updated": "2026-12-05T20:08:56.228852+00:00",
+  "total_guides": 78,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -5242,6 +5242,146 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Ninja-DoubleStack-XL-95L-SL400EU---Pièces--Entretien-12-04"
+    },
+    {
+      "slug": "ninja-combi-12-en-1-sfo100eu-entretien-accessoires",
+      "title": "Guide d'entretien et consommables Ninja Combi 12-en-1 (SF0100EU)",
+      "brand": "Ninja",
+      "model": "Ninja Combi 12-en-1 (SF0100EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Maximisez la durée de vie de votre Ninja Combi SF0100EU : guide des accessoires officiels, nettoyage des plaques antiadhésives et codes d'erreur.",
+      "common_codes": [
+        {
+          "code": "PrE",
+          "meaning": "Phase de préchauffage de l'appareil en cours.",
+          "solution": "Patientez quelques minutes. Aucun entretien requis, le cycle se lance automatiquement après sélection du mode."
+        },
+        {
+          "code": "Door",
+          "meaning": "La porte du four Combi n'est pas complètement fermée.",
+          "solution": "Vérifiez qu'aucun résidu alimentaire ne bloque le joint et refermez fermement la porte jusqu'au déclic."
+        },
+        {
+          "code": "Err",
+          "meaning": "Surcharge thermique ou anomalie temporaire de la sonde.",
+          "solution": "Débranchez l'appareil pendant 10 minutes, laissez-le refroidir complètement puis nettoyez les projections sur les résistances supérieures."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque de cuisson antiadhésive de rechange",
+          "part_number": "Réf. constructeur adaptable SF0100",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "Une usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Combi SF0100EU plaque antiadhésive bac de cuisson accessoire d'origine",
+          "affiliate_url": null
+        },
+        {
+          "name": "Panier Combi Crisper amovible",
+          "part_number": "Réf. constructeur adaptable SF0100-CR",
+          "frequency": "Remplacement en cas de déformation ou altération du revêtement",
+          "why_replace": "Un panier endommagé perturbe la circulation de l'air chaud pour la cuisson combinée.",
+          "search_keywords": "Ninja Combi SF0100EU panier crisper tiroir aerien",
+          "affiliate_url": null
+        },
+        {
+          "name": "Feuilles de cuisson réutilisables anti-adhérentes",
+          "part_number": "Réf. constructeur universel Air Fryer",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Évite les dépôts de graisses carbonisées tenaces sur le fond de la cuve.",
+          "search_keywords": "Feuilles cuisson anti-adhesive Ninja Combi SF0100EU lot de 5",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement la cuve du Ninja Combi SF0100EU sans abîmer le revêtement ?",
+          "answer": "Utilisez une éponge douce non abrasive avec de l'eau chaude et du liquide vaisselle. Évitez absolument les tampons à récurer métalliques qui détruisent la couche anti-adhésive."
+        },
+        {
+          "question": "Puis-je mettre les accessoires du Ninja Combi au lave-vaisselle ?",
+          "answer": "Oui, le bac de cuisson et le panier crisper sont compatibles lave-vaisselle, mais un lavage à la main prolonge nettement la durée de vie du revêtement."
+        },
+        {
+          "question": "Pourquoi de la fumée s'échappe-t-elle lors de l'utilisation du mode Combi Crisp ?",
+          "answer": "Cela provient généralement de graisses accumulées au fond de la cuve ou sur la résistance suite à une précédente cuisson riche en matières grasses. Nettoyez l'intérieur après chaque usage."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Combi-12-en-1-SF0100EU---Pièces--Entretien-12-05"
+    },
+    {
+      "slug": "roborock-saros-10-ultra-entretien-consommables",
+      "title": "Entretien et pièces d'usure Roborock Saros 10 Ultra",
+      "brand": "Roborock",
+      "model": "Roborock Saros 10 Ultra (SR10-00)",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien complet pour Roborock Saros 10 Ultra : filtres HEPA, brosses latérales et serpillières compatibles au meilleur prix.",
+      "common_codes": [
+        {
+          "code": "Erreur 1",
+          "meaning": "Blocage du capteur de distance laser (LDS) ou du dôme supérieur.",
+          "solution": "Retirez délicatement les débris ou poussières bloquant la rotation du dôme laser à la main."
+        },
+        {
+          "code": "Erreur 2",
+          "meaning": "Pare-chocs coincé ou bloqué par un obstacle.",
+          "solution": "Tapotez plusieurs fois de chaque côté du pare-chocs pour le décoincer et libérer le ressort interne."
+        },
+        {
+          "code": "Erreur 9",
+          "meaning": "Réservoir d'eau sale de la station plein ou mal inséré.",
+          "solution": "Retirez le bac d'eau usagée de la station Dock, videz-le, rincez-le et remettez-le en place."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable Roborock Saros 10",
+          "part_number": "Réf. constructeur SR10-HEPA",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit fortement la puissance d'aspiration et laisse passer les fines particules de poussière.",
+          "search_keywords": "Roborock Saros 10 Ultra filtre HEPA lavable d'origine",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse principale DuoRoller en caoutchouc",
+          "part_number": "Réf. constructeur SR10-BR",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "L'usure des lamelles en caoutchouc diminue l'efficacité du ramassage des poils d'animaux et des tapis.",
+          "search_keywords": "Roborock Saros 10 Ultra brosse principale caoutchouc rouleau",
+          "affiliate_url": null
+        },
+        {
+          "name": "Serpillières rotatives en microfibre",
+          "part_number": "Réf. constructeur SR10-MOP",
+          "frequency": "Tous les 3 mois",
+          "why_replace": "Les fibres s'usent et perdent leur capacité d'absorption, laissant des traces sur les sols durs.",
+          "search_keywords": "Roborock Saros 10 Ultra serpillières microfibre lavage balai",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse latérale à 3 branches",
+          "part_number": "Réf. constructeur SR10-SIDE",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Les brins tordus ou cassés réduisent la capacité du robot à nettoyer le long des plinthes.",
+          "search_keywords": "Roborock Saros 10 Ultra brosse laterale de rechange",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer les patins de serpillière du Roborock Saros 10 Ultra ?",
+          "answer": "La station Dock s'occupe du lavage automatique à l'eau chaude et du séchage. Toutefois, vous pouvez les retirer et les passer en machine à 30°C tous les mois."
+        },
+        {
+          "question": "À quelle fréquence faut-il vider le sac à poussière de la station ?",
+          "answer": "Le sac automatique de la station se remplit généralement tous les 60 à 90 jours selon la surface de votre logement et la présence d'animaux de compagnie."
+        },
+        {
+          "question": "Mon robot laisse des traces d'eau sur le carrelage, que faire ?",
+          "answer": "Vérifiez l'état d'usure des serpillières microfibres et lancez un cycle de nettoyage de la base. Si les patins sont trop usés, remplacez-les."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Roborock-Roborock-Saros-10-Ultra-SR10-00---Pièces--Entretien-12-05"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
