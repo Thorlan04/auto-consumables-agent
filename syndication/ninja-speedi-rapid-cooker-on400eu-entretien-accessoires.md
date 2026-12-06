@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Ninja Speedi Rapid Cooker ON400EU"
 description: "Guide d'entretien et consommables pour Ninja Speedi Rapid Cooker ON400EU. Trouvez les pièces d'usure et résolvez vos codes d'erreur facilement."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html"
-published_at: "2026-12-05"
+published_at: "2026-12-06"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

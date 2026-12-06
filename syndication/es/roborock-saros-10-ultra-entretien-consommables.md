@@ -2,7 +2,7 @@
 title: "Roborock Roborock Saros 10 Ultra (SR10-00): Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Roborock Roborock Saros 10 Ultra (SR10-00)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2026-12-05"
+published_at: "2026-12-06"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

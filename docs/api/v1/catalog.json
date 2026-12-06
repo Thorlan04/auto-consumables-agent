@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-05T20:08:57.153293+00:00",
+  "generated_at": "2026-12-06T06:45:50.960010+00:00",
   "total_appliances": 78,
   "supported_languages": [
     "fr",
@@ -12710,7 +12710,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Combi-12-en-1-SF0100EU---Pièces--Entretien-12-05",
       "common_codes": [
         {
           "code": "PrE",
@@ -12863,7 +12863,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/roborock-saros-10-ultra-entretien-consommables.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/roborock-saros-10-ultra-entretien-consommables.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Roborock-Roborock-Saros-10-Ultra-SR10-00---Pièces--Entretien-12-05",
       "common_codes": [
         {
           "code": "Erreur 1",

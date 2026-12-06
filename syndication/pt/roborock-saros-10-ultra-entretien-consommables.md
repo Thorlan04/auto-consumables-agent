@@ -2,7 +2,7 @@
 title: "Roborock Roborock Saros 10 Ultra (SR10-00): Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Roborock Roborock Saros 10 Ultra (SR10-00)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2026-12-05"
+published_at: "2026-12-06"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
