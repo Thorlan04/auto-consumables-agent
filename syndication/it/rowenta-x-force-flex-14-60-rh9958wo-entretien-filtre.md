@@ -2,7 +2,7 @@
 title: "Rowenta X-Force Flex 14.60 (RH9958WO): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Rowenta X-Force Flex 14.60 (RH9958WO)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html"
-published_at: "2026-12-06"
+published_at: "2026-12-07"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
