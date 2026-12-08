@@ -2,7 +2,7 @@
 title: "Roborock Roborock Saros 10 Ultra (SR10-00): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Roborock Roborock Saros 10 Ultra (SR10-00)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2026-12-07"
+published_at: "2026-12-08"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

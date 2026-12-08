@@ -2,7 +2,7 @@
 title: "Rowenta X-Force Flex 14.60 (RH9958WO): 耗材配件、滤网更换与故障代码指南"
 description: "Rowenta X-Force Flex 14.60 (RH9958WO) 正品替换滤网、滚刷、除垢滤芯及常见故障报警代码对照指南。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/zh/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html"
-published_at: "2026-12-07"
+published_at: "2026-12-08"
 lang: "zh"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

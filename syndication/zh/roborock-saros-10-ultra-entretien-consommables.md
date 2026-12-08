@@ -2,7 +2,7 @@
 title: "Roborock Roborock Saros 10 Ultra (SR10-00): 耗材配件、滤网更换与故障代码指南"
 description: "Roborock Roborock Saros 10 Ultra (SR10-00) 正品替换滤网、滚刷、除垢滤芯及常见故障报警代码对照指南。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/zh/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2026-12-07"
+published_at: "2026-12-08"
 lang: "zh"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

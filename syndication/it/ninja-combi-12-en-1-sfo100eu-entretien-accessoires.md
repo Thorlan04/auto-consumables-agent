@@ -2,7 +2,7 @@
 title: "Ninja Ninja Combi 12-en-1 (SF0100EU): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Ninja Ninja Combi 12-en-1 (SF0100EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
-published_at: "2026-12-07"
+published_at: "2026-12-08"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
