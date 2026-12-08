@@ -1,9 +1,20 @@
 {
   "api_version": "1.0",
   "source": "RappelConso - République Française (data.economie.gouv.fr)",
-  "retrieved_at": "2026-12-08T01:39:19.124506+00:00",
+  "retrieved_at": "2026-12-08T17:56:07.169622+00:00",
   "total_recalls": 10,
   "recalls": [
+    {
+      "brand": "scs sentinel",
+      "model": "hec0087 - colorlight - 3701085205898",
+      "category": "appareils électriques, électroménager",
+      "publication_date": "2026-12-08T12:40:43+00:00",
+      "reason": "défaut de résistance mécanique du boîtier pouvant entraîner son ouverture et réduire les distances d’isolement avec les parties sous tension, avec un risque de choc électrique.",
+      "risks": "choc électrique",
+      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24322/interne",
+      "safe_replacement_search": "appareils électriques, électroménager scs sentinel certifie conforme sans danger",
+      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+scs+sentinel+certifie+conforme+sans+danger&tag=autoconsom-21"
+    },
     {
       "brand": "imobile",
       "model": "modèle 1512 — référence cdiscount imo3078978998121 — ean 3078978998121",
@@ -102,17 +113,6 @@
       "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23917/interne",
       "safe_replacement_search": "machines sterwins certifie conforme sans danger",
       "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=machines+sterwins+certifie+conforme+sans+danger&tag=autoconsom-21"
-    },
-    {
-      "brand": "facom",
-      "model": "atp2x125vepb",
-      "category": "outils à main",
-      "publication_date": "2026-10-22T10:28:51+00:00",
-      "reason": "54 tournevis facom atp2x125 portent une fiche d’emballage incorrecte, qui indique à tort qu’il s’agit de tournevis facom atp2x125vepb isolés 1000v, pouvant être utilisés en toute sécurité sur ou à proximité de composants électrique.",
-      "risks": "choc électrique",
-      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23911/interne",
-      "safe_replacement_search": "outils à main facom certifie conforme sans danger",
-      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=outils+%C3%A0+main+facom+certifie+conforme+sans+danger&tag=autoconsom-21"
     }
   ]
 }
