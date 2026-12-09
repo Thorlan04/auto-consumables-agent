@@ -2,7 +2,7 @@
 title: "Entretien et pièces d'usure Roborock Saros 10 Ultra"
 description: "Guide d'entretien complet pour Roborock Saros 10 Ultra : filtres HEPA, brosses latérales et serpillières compatibles au meilleur prix."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2026-12-08"
+published_at: "2026-12-09"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

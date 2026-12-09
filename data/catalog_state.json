@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-08T17:56:06.079557+00:00",
-  "total_guides": 78,
+  "last_updated": "2026-12-09T03:32:35.526277+00:00",
+  "total_guides": 80,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -5382,6 +5382,138 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Roborock-Roborock-Saros-10-Ultra-SR10-00---Pièces--Entretien-12-05"
+    },
+    {
+      "slug": "ninja-dualzone-flex-af500eu-entretien-accessoires",
+      "title": "Entretien Ninja Foodi FlexDrawer AF500EU : Guide des accessoires et nettoyage",
+      "brand": "Ninja",
+      "model": "Foodi FlexDrawer AF500EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Ninja Foodi FlexDrawer AF500EU. Trouvez les bacs antiadhésifs de rechange, plaques croustillantes et conseils de nettoyage sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant Erreur E01 / Surchauffe",
+          "meaning": "L'appareil a détecté une température interne anormale ou une ventilation obstruée.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes, puis nettoyez la grille arrière et retirez toute accumulation de graisse dans le tiroir."
+        },
+        {
+          "code": "Message 'ADD FOOD'",
+          "meaning": "Rappel normal du programme indiquant que la friteuse a atteint sa température de cuisson et est prête.",
+          "solution": "Ouvrez le tiroir, ajoutez vos aliments, puis refermez pour lancer automatiquement la minuterie."
+        },
+        {
+          "code": "Code 'SHAKE'",
+          "meaning": "Indique qu'il est temps de secouer ou de retourner les aliments pour une cuisson homogène.",
+          "solution": "Retirez le tiroir par la poignée, secouez délicatement les aliments à l'intérieur ou retournez-les avec une pince en silicone, puis remettez le tiroir."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque croustillante antiadhésive amovible",
+          "part_number": "AF500-CRISP",
+          "frequency": "Remplacement en cas de perte ou d'usure du revêtement (tous les 12 à 18 mois)",
+          "why_replace": "L'usure du revêtement antiadhésif provoque l'attachement des aliments et complique le nettoyage du tiroir.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU plaque croustillante grille bac",
+          "affiliate_url": null
+        },
+        {
+          "name": "Grand tiroir de cuisson 10,4L",
+          "part_number": "AF500-DRAWER",
+          "frequency": "Remplacement en cas de fissure ou d'altération profonde du revêtement",
+          "why_replace": "Un bac endommagé peut perdre son étanchéité thermique et altérer la cuisson ou rayer l'appareil.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU tiroir bac de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Lot de feuilles de cuisson en silicone réutilisables",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Remplacement tous les 6 mois en cas d'usure",
+          "why_replace": "Évite les résidus alimentaires incrustés et protège le fond du tiroir des rayures.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU accessoires silicone cuisson",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement le grand tiroir de la FlexDrawer ?",
+          "answer": "Laissez le tiroir refroidir complètement, puis lavez-le à l'eau chaude savonneuse avec une éponge non abrasive. N'utilisez jamais d'tampon métallique pour préserver le revêtement antiadhésif."
+        },
+        {
+          "question": "Puis-je passer les plaques de cuisson au lave-vaisselle ?",
+          "answer": "Oui, les plaques croustillantes et le tiroir sont dotés d'un revêtement compatible avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Comment éliminer les odeurs persistantes de cuisson dans l'Air Fryer ?",
+          "answer": "Placez un bol résistant à la chaleur rempli d'eau et de jus de citron dans le tiroir, puis faites chauffer l'appareil à 200°C pendant 10 minutes pour neutraliser les graisses oxydées."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Foodi-FlexDrawer-AF500EU---Pièces--Entretien-12-09"
+    },
+    {
+      "slug": "philips-airfryer-combi-7000-xxl-hd9880-90-entretien",
+      "title": "Entretien Philips Airfryer Combi Série 7000 XXL (HD9880/90) : Filtres et Accessoires",
+      "brand": "Philips",
+      "model": "Airfryer Combi Série 7000 XXL (HD9880/90)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Philips Airfryer Combi Série 7000 XXL HD9880/90. Nettoyage, accessoires d'origine, sonde de cuisson et résolution des voyants.",
+      "common_codes": [
+        {
+          "code": "Voyant de Nettoyage / Rappel Panier",
+          "meaning": "Indique que l'appareil a cumulé un nombre d'heures d'utilisation nécessitant un dégraissage complet.",
+          "solution": "Retirez le panier et la grille, lavez-les à l'eau chaude savonneuse et essuyez la résistance supérieure avec une éponge humide non abrasive une fois refroidie."
+        },
+        {
+          "code": "Alerte Sonde de Cuisson (Food Probe)",
+          "meaning": "La sonde connectée est mal branchée ou la température cible est dépassée.",
+          "solution": "Vérifiez que la prise jack de la sonde est fermement insérée dans le port situé sur le côté de l'appareil."
+        },
+        {
+          "code": "Code Erreur E04",
+          "meaning": "Problème de surchauffe ou obstruction du flux d'air au niveau de la ventilation arrière.",
+          "solution": "Débranchez l'appareil, vérifiez qu'aucun objet ne bloque l'entrée et la sortie d'air à l'arrière, puis relancez."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Panier QuickClean amovible avec revêtement antiadhésif",
+          "part_number": "HD9880-BASKET",
+          "frequency": "Remplacement en cas de détérioration du revêtement (tous les 18 mois)",
+          "why_replace": "Un revêtement écaillé empêche la cuisson antiadhésive optimale et complique le nettoyage.",
+          "search_keywords": "Philips Airfryer Combi Série 7000 XXL HD9880/90 panier de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Sonde de cuisson connectée Food-Probe",
+          "part_number": "HD9880-PROBE",
+          "frequency": "Remplacement en cas de dysfonctionnement ou de perte",
+          "why_replace": "Permet de surveiller la température à cœur des viandes pour une cuisson de précision.",
+          "search_keywords": "Philips Airfryer Combi Série 7000 XXL HD9880/90 sonde de cuisson",
+          "affiliate_url": null
+        },
+        {
+          "name": "Kit d'accessoires de cuisson multigrill et pâtisserie",
+          "part_number": "HD9953/00",
+          "frequency": "Selon l'usage",
+          "why_replace": "Permet de diversifier les cuissons (gâteaux, pizzas, gratins) tout en protégeant le fond de la cuve.",
+          "search_keywords": "Philips Airfryer Combi Série 7000 XXL HD9880/90 kit accessoires",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer la résistance chauffante située au plafond de l'appareil ?",
+          "answer": "Débranchez l'Air Fryer et assurez-vous qu'il est froid. Utilisez une éponge humide non abrasive pour éliminer les éclaboussures de graisse accumulées sur la résistance."
+        },
+        {
+          "question": "Comment connecter la sonde de cuisson à l'application NutriU ?",
+          "answer": "Assurez-vous que le Bluetooth de votre smartphone est activé, branchez la sonde dans l'Airfryer, puis suivez les instructions de jumelage dans l'application Philips NutriU."
+        },
+        {
+          "question": "Les accessoires de l'Airfryer Combi passent-ils au lave-vaisselle ?",
+          "answer": "Oui, le panier amovible, la grille et la plaque de fond sont compatibles avec le lave-vaisselle pour un entretien simplifié."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Philips-Airfryer-Combi-Série-7000-XXL-HD988090---Pièces--Entretien-12-09"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

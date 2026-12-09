@@ -2,7 +2,7 @@
 title: "Rowenta X-Force Flex 14.60 (RH9958WO): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Rowenta X-Force Flex 14.60 (RH9958WO)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html"
-published_at: "2026-12-08"
+published_at: "2026-12-09"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

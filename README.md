@@ -38,8 +38,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (78 Modèles Référencés)
-*Dernière synchronisation automatique : 2026-12-08 via GitHub Actions.*
+## 📋 Répertoire des Appareils Traités (80 Modèles Référencés)
+*Dernière synchronisation automatique : 2026-12-09 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
 |---|---|---|---|---|
@@ -121,6 +121,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Ninja DoubleStack XL 9,5L (SL400EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-double-stack-xl-sl400eu-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-DoubleStack-XL-95L-SL400EU---Pièces--Entretien-12-04) | • [Paire de tiroirs de cuisson antiadhésifs 9,5L](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+antiadh%C3%A9sif+rechange&tag=autoconsom-21)<br>• [Plaques de croustillance amovibles (Crisper Plates)](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+grille+crisp+plaque+croustillante&tag=autoconsom-21) |
 | **Ninja Ninja Combi 12-en-1 (SF0100EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Combi-12-en-1-SF0100EU---Pièces--Entretien-12-05) | • [Plaque de cuisson antiadhésive de rechange](https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+plaque+antiadh%C3%A9sive+bac+de+cuisson+accessoire+d%27origine&tag=autoconsom-21)<br>• [Panier Combi Crisper amovible](https://www.amazon.fr/s?k=Ninja+Combi+SF0100EU+panier+crisper+tiroir+aerien&tag=autoconsom-21) |
 | **Roborock Roborock Saros 10 Ultra (SR10-00)** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Roborock-Roborock-Saros-10-Ultra-SR10-00---Pièces--Entretien-12-05) | • [Filtre HEPA lavable Roborock Saros 10](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21)<br>• [Brosse principale DuoRoller en caoutchouc](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21) |
+| **Ninja Foodi FlexDrawer AF500EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Foodi-FlexDrawer-AF500EU---Pièces--Entretien-12-09) | • [Plaque croustillante antiadhésive amovible](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+croustillante+grille+bac&tag=autoconsom-21)<br>• [Grand tiroir de cuisson 10,4L](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+tiroir+bac+de+rechange&tag=autoconsom-21) |
+| **Philips Airfryer Combi Série 7000 XXL (HD9880/90)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Airfryer-Combi-Série-7000-XXL-HD988090---Pièces--Entretien-12-09) | • [Panier QuickClean amovible avec revêtement antiadhésif](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+panier+de+rechange&tag=autoconsom-21)<br>• [Sonde de cuisson connectée Food-Probe](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+sonde+de+cuisson&tag=autoconsom-21) |
 
 ---
 

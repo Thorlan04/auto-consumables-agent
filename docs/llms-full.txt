@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-08
-> Total appareils répertoriés : 78
+> Horodatage de génération : 2026-12-09
+> Total appareils répertoriés : 80
 
 ---
 
@@ -3159,5 +3159,85 @@
   **R :** Le sac automatique de la station se remplit généralement tous les 60 à 90 jours selon la surface de votre logement et la présence d'animaux de compagnie.
 - **Q : Mon robot laisse des traces d'eau sur le carrelage, que faire ?**
   **R :** Vérifiez l'état d'usure des serpillières microfibres et lancez un cycle de nettoyage de la base. Si les patins sont trop usés, remplacez-les.
+
+---
+
+## Ninja Foodi FlexDrawer AF500EU
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien pour Ninja Foodi FlexDrawer AF500EU. Trouvez les bacs antiadhésifs de rechange, plaques croustillantes et conseils de nettoyage sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Erreur E01 / Surchauffe | L'appareil a détecté une température interne anormale ou une ventilation obstruée. | Débranchez l'appareil, laissez-le refroidir 30 minutes, puis nettoyez la grille arrière et retirez toute accumulation de graisse dans le tiroir. |
+| Message 'ADD FOOD' | Rappel normal du programme indiquant que la friteuse a atteint sa température de cuisson et est prête. | Ouvrez le tiroir, ajoutez vos aliments, puis refermez pour lancer automatiquement la minuterie. |
+| Code 'SHAKE' | Indique qu'il est temps de secouer ou de retourner les aliments pour une cuisson homogène. | Retirez le tiroir par la poignée, secouez délicatement les aliments à l'intérieur ou retournez-les avec une pince en silicone, puis remettez le tiroir. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaque croustillante antiadhésive amovible | AF500-CRISP | Remplacement en cas de perte ou d'usure du revêtement (tous les 12 à 18 mois) | L'usure du revêtement antiadhésif provoque l'attachement des aliments et complique le nettoyage du tiroir. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+croustillante+grille+bac&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+croustillante+grille+bac&tag=autoconsom-21) |
+| Grand tiroir de cuisson 10,4L | AF500-DRAWER | Remplacement en cas de fissure ou d'altération profonde du revêtement | Un bac endommagé peut perdre son étanchéité thermique et altérer la cuisson ou rayer l'appareil. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+tiroir+bac+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+tiroir+bac+de+rechange&tag=autoconsom-21) |
+| Lot de feuilles de cuisson en silicone réutilisables | Réf. constructeur adaptable | Remplacement tous les 6 mois en cas d'usure | Évite les résidus alimentaires incrustés et protège le fond du tiroir des rayures. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+accessoires+silicone+cuisson&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+accessoires+silicone+cuisson&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement le grand tiroir de la FlexDrawer ?**
+  **R :** Laissez le tiroir refroidir complètement, puis lavez-le à l'eau chaude savonneuse avec une éponge non abrasive. N'utilisez jamais d'tampon métallique pour préserver le revêtement antiadhésif.
+- **Q : Puis-je passer les plaques de cuisson au lave-vaisselle ?**
+  **R :** Oui, les plaques croustillantes et le tiroir sont dotés d'un revêtement compatible avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie.
+- **Q : Comment éliminer les odeurs persistantes de cuisson dans l'Air Fryer ?**
+  **R :** Placez un bol résistant à la chaleur rempli d'eau et de jus de citron dans le tiroir, puis faites chauffer l'appareil à 200°C pendant 10 minutes pour neutraliser les graisses oxydées.
+
+---
+
+## Philips Airfryer Combi Série 7000 XXL (HD9880/90)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html
+- **Résumé d'Entretien :** Guide d'entretien pour Philips Airfryer Combi Série 7000 XXL HD9880/90. Nettoyage, accessoires d'origine, sonde de cuisson et résolution des voyants.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant de Nettoyage / Rappel Panier | Indique que l'appareil a cumulé un nombre d'heures d'utilisation nécessitant un dégraissage complet. | Retirez le panier et la grille, lavez-les à l'eau chaude savonneuse et essuyez la résistance supérieure avec une éponge humide non abrasive une fois refroidie. |
+| Alerte Sonde de Cuisson (Food Probe) | La sonde connectée est mal branchée ou la température cible est dépassée. | Vérifiez que la prise jack de la sonde est fermement insérée dans le port situé sur le côté de l'appareil. |
+| Code Erreur E04 | Problème de surchauffe ou obstruction du flux d'air au niveau de la ventilation arrière. | Débranchez l'appareil, vérifiez qu'aucun objet ne bloque l'entrée et la sortie d'air à l'arrière, puis relancez. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Panier QuickClean amovible avec revêtement antiadhésif | HD9880-BASKET | Remplacement en cas de détérioration du revêtement (tous les 18 mois) | Un revêtement écaillé empêche la cuisson antiadhésive optimale et complique le nettoyage. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+panier+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+panier+de+rechange&tag=autoconsom-21) |
+| Sonde de cuisson connectée Food-Probe | HD9880-PROBE | Remplacement en cas de dysfonctionnement ou de perte | Permet de surveiller la température à cœur des viandes pour une cuisson de précision. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+sonde+de+cuisson&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+sonde+de+cuisson&tag=autoconsom-21) |
+| Kit d'accessoires de cuisson multigrill et pâtisserie | HD9953/00 | Selon l'usage | Permet de diversifier les cuissons (gâteaux, pizzas, gratins) tout en protégeant le fond de la cuve. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+kit+accessoires&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+kit+accessoires&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer la résistance chauffante située au plafond de l'appareil ?**
+  **R :** Débranchez l'Air Fryer et assurez-vous qu'il est froid. Utilisez une éponge humide non abrasive pour éliminer les éclaboussures de graisse accumulées sur la résistance.
+- **Q : Comment connecter la sonde de cuisson à l'application NutriU ?**
+  **R :** Assurez-vous que le Bluetooth de votre smartphone est activé, branchez la sonde dans l'Airfryer, puis suivez les instructions de jumelage dans l'application Philips NutriU.
+- **Q : Les accessoires de l'Airfryer Combi passent-ils au lave-vaisselle ?**
+  **R :** Oui, le panier amovible, la grille et la plaque de fond sont compatibles avec le lave-vaisselle pour un entretien simplifié.
 
 ---

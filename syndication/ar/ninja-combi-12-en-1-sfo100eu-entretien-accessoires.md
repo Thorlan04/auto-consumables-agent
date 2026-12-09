@@ -2,7 +2,7 @@
 title: "Ninja Ninja Combi 12-en-1 (SF0100EU): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Ninja Ninja Combi 12-en-1 (SF0100EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
-published_at: "2026-12-08"
+published_at: "2026-12-09"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Ninja Ninja Combi 12-en-1 (SF0100EU): Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Ninja Ninja Combi 12-en-1 (SF0100EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
-published_at: "2026-12-08"
+published_at: "2026-12-09"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
