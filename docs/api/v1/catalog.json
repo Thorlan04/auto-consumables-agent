@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-09T03:32:36.453430+00:00",
+  "generated_at": "2026-12-09T20:19:22.518449+00:00",
   "total_appliances": 80,
   "supported_languages": [
     "fr",
@@ -13048,7 +13048,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Foodi-FlexDrawer-AF500EU---Pièces--Entretien-12-09",
       "common_codes": [
         {
           "code": "Voyant Erreur E01 / Surchauffe",
@@ -13201,7 +13201,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Philips-Airfryer-Combi-Série-7000-XXL-HD988090---Pièces--Entretien-12-09",
       "common_codes": [
         {
           "code": "Voyant de Nettoyage / Rappel Panier",

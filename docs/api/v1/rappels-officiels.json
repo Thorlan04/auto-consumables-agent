@@ -1,9 +1,20 @@
 {
   "api_version": "1.0",
   "source": "RappelConso - République Française (data.economie.gouv.fr)",
-  "retrieved_at": "2026-12-09T03:32:36.453430+00:00",
+  "retrieved_at": "2026-12-09T20:19:22.518449+00:00",
   "total_recalls": 10,
   "recalls": [
+    {
+      "brand": "facom",
+      "model": "at5.5x150",
+      "category": "outils à main",
+      "publication_date": "2026-12-09T10:00:43+00:00",
+      "reason": "il existe un risque que des tournevis standards at5.5x150 portent une étiquette incorrecte les décrivant comme des tournevis isolés at5.5x150ve 1000 v, alors qu’ils ne disposent d’aucune protection d’isolation électrique.",
+      "risks": "choc électrique",
+      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24280/interne",
+      "safe_replacement_search": "outils à main facom certifie conforme sans danger",
+      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=outils+%C3%A0+main+facom+certifie+conforme+sans+danger&tag=autoconsom-21"
+    },
     {
       "brand": "scs sentinel",
       "model": "hec0087 - colorlight - 3701085205898",
@@ -102,17 +113,6 @@
       "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23998/interne",
       "safe_replacement_search": "appareils électriques, électroménager eglo certifie conforme sans danger",
       "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+eglo+certifie+conforme+sans+danger&tag=autoconsom-21"
-    },
-    {
-      "brand": "sterwins",
-      "model": "tronçonneuse thermique  sterwins pcs2-45es.4  – 45cm",
-      "category": "machines",
-      "publication_date": "2026-10-23T14:12:46+00:00",
-      "reason": "le protège chaîne peut se desserrer pendant l'usage. la chaîne risque alors de se détendre et de provoquer des blessures",
-      "risks": "blessures",
-      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23917/interne",
-      "safe_replacement_search": "machines sterwins certifie conforme sans danger",
-      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=machines+sterwins+certifie+conforme+sans+danger&tag=autoconsom-21"
     }
   ]
 }
