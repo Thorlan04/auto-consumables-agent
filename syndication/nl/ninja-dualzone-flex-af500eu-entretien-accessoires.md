@@ -2,7 +2,7 @@
 title: "Ninja Foodi FlexDrawer AF500EU: Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Ninja Foodi FlexDrawer AF500EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html"
-published_at: "2026-12-09"
+published_at: "2026-12-10"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

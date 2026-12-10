@@ -2,7 +2,7 @@
 title: "Philips Airfryer Combi Série 7000 XXL (HD9880/90): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Philips Airfryer Combi Série 7000 XXL (HD9880/90)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
-published_at: "2026-12-09"
+published_at: "2026-12-10"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

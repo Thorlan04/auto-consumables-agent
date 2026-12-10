@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-09T20:19:22.518449+00:00",
-  "total_appliances": 80,
+  "generated_at": "2026-12-10T13:53:47.402123+00:00",
+  "total_appliances": 82,
   "supported_languages": [
     "fr",
     "en",
@@ -13329,6 +13329,312 @@
         {
           "question": "Les accessoires de l'Airfryer Combi passent-ils au lave-vaisselle ?",
           "answer": "Oui, le panier amovible, la grille et la plaque de fond sont compatibles avec le lave-vaisselle pour un entretien simplifié."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-dualzone-af300eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja Foodi DualZone (AF300EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Optimisez votre Ninja Foodi DualZone AF300EU : découvrez nos conseils d'entretien, bacs antiadhésifs et accessoires de remplacement d'origine.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-af300eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Erreur de chauffe",
+          "meaning": "Accumulation de graisse sur les résistances ou paniers mal enclenchés.",
+          "solution": "Débranchez l'appareil, laissez refroidir, puis nettoyez les parois internes avec une éponge non abrasive et du liquide vaisselle doux."
+        },
+        {
+          "code": "Message SHAKE",
+          "meaning": "Rappel à mi-cuisson pour secouer ou retourner les aliments dans les deux tiroirs.",
+          "solution": "Retirez délicatement le bac par la poignée, secouez les aliments et remettez le bac en place pour reprendre la cuisson."
+        },
+        {
+          "code": "Absence d'affichage (Display off)",
+          "meaning": "Problème d'alimentation électrique ou fusible thermique de sécurité déclenché.",
+          "solution": "Vérifiez la prise murale, testez avec un autre appareil et assurez-vous que la fiche est fermement enfoncée."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson antiadhésives de remplacement",
+          "part_number": "AF-300-PLATE",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'usure du revêtement antiadhésif provoque l'attachement des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Foodi DualZone AF300EU plaque crisper bac de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Lot de feuilles de cuisson en silicone compatibles",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Encrassement prononcé et usure du silicone exposant le fond du panier aux graisses cuites.",
+          "search_keywords": "Ninja Foodi DualZone AF300EU accessoires bac silicone",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Spray nettoyant dégraissant doux pour surfaces alimentaires",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Utilisation après chaque cuisson",
+          "why_replace": "Évite la carbonisation des projections de graisse lors des prochaines utilisations.",
+          "search_keywords": "Ninja Foodi AF300EU nettoyant dégraissant sans odeur",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+AF300EU+nettoyant+d%C3%A9graissant+sans+odeur&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les bacs antiadhésifs sans les abîmer ?",
+          "answer": "Laissez-les tremper à l'eau tiède savonneuse pendant 10 minutes, puis nettoyez-les avec le côté doux d'une éponge. Évitez absolument les tampons à récurer métalliques."
+        },
+        {
+          "question": "Peut-on passer les paniers et plaques au lave-vaisselle ?",
+          "answer": "Oui, les paniers et les plaques de cuisson amovibles sont compatibles avec le lave-vaisselle, bien qu'un lavage à la main prolonge la durée de vie du revêtement."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson persistantes dans l'Air Fryer ?",
+          "answer": "Faites fonctionner l'appareil à vide à 200°C pendant 10 minutes avec une moitié de citron placée dans l'un des paniers pour neutraliser les odeurs."
+        }
+      ]
+    },
+    {
+      "slug": "philips-series-3200-lattego-ep2231-entretien",
+      "brand": "Philips",
+      "model": "Philips Série 3200 LatteGo (EP2231/40)",
+      "category": "Machines à Café à Grains",
+      "meta_description": "Entretenez votre Philips Série 3200 LatteGo EP2231/40 : filtres AquaClean, détartrant et pièces amovibles pour un café parfait au quotidien.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-entretien.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-series-3200-lattego-ep2231-entretien.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-series-3200-lattego-ep2231-entretien.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-3200-lattego-ep2231-entretien.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Détartrage (Calc/Clean clignotant)",
+          "meaning": "Présence de calcaire accumulé dans le circuit hydraulique de la machine.",
+          "solution": "Lancez immédiatement le programme de détartrage en utilisant le liquide détartrant Philips CA6700 et en suivant les instructions à l'écran."
+        },
+        {
+          "code": "Voyant Filtre AquaClean orange",
+          "meaning": "La cartouche filtrante est saturée et doit impérativement être remplacée.",
+          "solution": "Retirez l'ancien filtre, plongez le nouveau filtre neuf dans l'eau, puis insérez-le dans le réservoir et réinitialisez le voyant via le menu."
+        },
+        {
+          "code": "Voyant Bac à marc allumé fixe",
+          "meaning": "Le bac à marc de café plein ou vidé trop rapidement hors tension.",
+          "solution": "Videz complètement le bac à marc lorsque la machine est allumée et branchée pour que le compteur interne se réinitialise."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre à eau AquaClean pour cafetière",
+          "part_number": "CA6903/10",
+          "frequency": "Remplacement tous les 3 mois",
+          "why_replace": "Un filtre saturé laisse passer le calcaire, altérant le goût du café et provoquant des pannes de chauffe.",
+          "search_keywords": "Philips AquaClean CA6903/10 filtre cartouche cafetière",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Solution de détartrage expresso Philips",
+          "part_number": "CA6700/10",
+          "frequency": "Tous les 2 à 3 mois selon la dureté de l'eau",
+          "why_replace": "Prévient l'obstruction des conduits internes et garantit une température d'extraction optimale.",
+          "search_keywords": "Philips CA6700/10 liquide détartrant machine à café",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Graisse silicone pour groupe infuseur",
+          "part_number": "HD5061/01",
+          "frequency": "Application tous les 6 mois",
+          "why_replace": "Lubrifie les mécanismes mobiles du groupe café pour éviter les blocages mécaniques et grincements.",
+          "search_keywords": "Philips HD5061/01 graisse silicone groupe infuseur",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+HD5061%2F01+graisse+silicone+groupe+infuseur&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence faut-il nettoyer le groupe infuseur de la machine ?",
+          "answer": "Retirez le groupe infuseur une fois par semaine, rincez-le abondamment à l'eau tiède sans aucun produit détergent, puis laissez-le sécher à l'air libre."
+        },
+        {
+          "question": "Comment nettoyer le système à lait LatteGo sans effort ?",
+          "answer": "Le système LatteGo se compose de seulement deux pièces sans tube caché. Séparez les deux parties et passez-les sous le robinet ou directement au lave-vaisselle."
+        },
+        {
+          "question": "Que faire si la machine n'aspire plus l'eau du réservoir ?",
+          "answer": "Retirez le filtre AquaClean, secouez-le pour chasser l'air ou remplacez-le s'il est trop vieux. Vérifiez aussi que le réservoir est bien enclenché au fond."
         }
       ]
     }

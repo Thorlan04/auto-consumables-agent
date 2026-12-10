@@ -67,6 +67,7 @@
 - [Ninja Ninja Combi 12-en-1 (SF0100EU)](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ninja Foodi FlexDrawer AF500EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Philips Airfryer Combi Série 7000 XXL (HD9880/90)](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Ninja Ninja Foodi DualZone (AF300EU)](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af300eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ### Machines à Café à Grains
 - [De'Longhi Magnifica S (ECAM 22.110.B / 22.110.SB)](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-magnifica-s-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
@@ -90,6 +91,7 @@
 - [De'Longhi Eletta Explore (ECAM450.55.G)](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-eletta-explore-ecam450-55-g-entretien-detartrage.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Jura J8 (15555)](https://thorlan04.github.io/auto-consumables-agent/guides/jura-j8-15555-entretien-detartrage-filtre.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [De'Longhi De'Longhi Magnifica Evo ECAM290.61.B](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-magnifica-evo-ecam290-61-b-entretien-detartrage.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Philips Philips Série 3200 LatteGo (EP2231/40)](https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ### Purificateurs d'Air
 - [Xiaomi Smart Air Purifier 4](https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-smart-air-purifier-4-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.

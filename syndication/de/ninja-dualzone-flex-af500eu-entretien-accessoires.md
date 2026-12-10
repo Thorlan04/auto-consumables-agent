@@ -2,7 +2,7 @@
 title: "Ninja Foodi FlexDrawer AF500EU: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Ninja Foodi FlexDrawer AF500EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html"
-published_at: "2026-12-09"
+published_at: "2026-12-10"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

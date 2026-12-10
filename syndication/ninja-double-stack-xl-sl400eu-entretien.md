@@ -2,7 +2,7 @@
 title: "Guide d'entretien et consommables Ninja DoubleStack XL (SL400EU)"
 description: "Optimisez votre Air Fryer Ninja DoubleStack XL SL400EU. Guide d'entretien, bacs antiadhésifs de rechange, grilles et résolution des codes erreur."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-double-stack-xl-sl400eu-entretien.html"
-published_at: "2026-12-09"
+published_at: "2026-12-10"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

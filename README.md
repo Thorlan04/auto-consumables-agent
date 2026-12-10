@@ -38,8 +38,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (80 Modèles Référencés)
-*Dernière synchronisation automatique : 2026-12-09 via GitHub Actions.*
+## 📋 Répertoire des Appareils Traités (82 Modèles Référencés)
+*Dernière synchronisation automatique : 2026-12-10 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
 |---|---|---|---|---|
@@ -123,6 +123,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Roborock Roborock Saros 10 Ultra (SR10-00)** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/roborock-saros-10-ultra-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Roborock-Roborock-Saros-10-Ultra-SR10-00---Pièces--Entretien-12-05) | • [Filtre HEPA lavable Roborock Saros 10](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+filtre+HEPA+lavable+d%27origine&tag=autoconsom-21)<br>• [Brosse principale DuoRoller en caoutchouc](https://www.amazon.fr/s?k=Roborock+Saros+10+Ultra+brosse+principale+caoutchouc+rouleau&tag=autoconsom-21) |
 | **Ninja Foodi FlexDrawer AF500EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Foodi-FlexDrawer-AF500EU---Pièces--Entretien-12-09) | • [Plaque croustillante antiadhésive amovible](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+croustillante+grille+bac&tag=autoconsom-21)<br>• [Grand tiroir de cuisson 10,4L](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+tiroir+bac+de+rechange&tag=autoconsom-21) |
 | **Philips Airfryer Combi Série 7000 XXL (HD9880/90)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Airfryer-Combi-Série-7000-XXL-HD988090---Pièces--Entretien-12-09) | • [Panier QuickClean amovible avec revêtement antiadhésif](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+panier+de+rechange&tag=autoconsom-21)<br>• [Sonde de cuisson connectée Food-Probe](https://www.amazon.fr/s?k=Philips+Airfryer+Combi+S%C3%A9rie+7000+XXL+HD9880%2F90+sonde+de+cuisson&tag=autoconsom-21) |
+| **Ninja Ninja Foodi DualZone (AF300EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af300eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-DualZone-AF300EU---Pièces--Entretien-12-10) | • [Plaques de cuisson antiadhésives de remplacement](https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF300EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21)<br>• [Lot de feuilles de cuisson en silicone compatibles](https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF300EU+accessoires+bac+silicone&tag=autoconsom-21) |
+| **Philips Philips Série 3200 LatteGo (EP2231/40)** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Philips-Série-3200-LatteGo-EP223140---Pièces--Entretien-12-10) | • [Filtre à eau AquaClean pour cafetière](https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21)<br>• [Solution de détartrage expresso Philips](https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21) |
 
 ---
 

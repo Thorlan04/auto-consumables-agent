@@ -2,7 +2,7 @@
 title: "Philips Airfryer Combi Série 7000 XXL (HD9880/90): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Philips Airfryer Combi Série 7000 XXL (HD9880/90)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
-published_at: "2026-12-09"
+published_at: "2026-12-10"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
