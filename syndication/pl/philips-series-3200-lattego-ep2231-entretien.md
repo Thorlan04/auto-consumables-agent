@@ -2,7 +2,7 @@
 title: "Philips Philips Série 3200 LatteGo (EP2231/40): Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Philips Philips Série 3200 LatteGo (EP2231/40)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

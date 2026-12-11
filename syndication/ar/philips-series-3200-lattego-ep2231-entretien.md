@@ -2,7 +2,7 @@
 title: "Philips Philips Série 3200 LatteGo (EP2231/40): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Philips Philips Série 3200 LatteGo (EP2231/40)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

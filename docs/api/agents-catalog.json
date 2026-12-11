@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-10T13:53:47.402123+00:00",
-  "total_appliances": 82,
+  "generated_at": "2026-12-11T09:02:10.642463+00:00",
+  "total_appliances": 84,
   "supported_languages": [
     "fr",
     "en",
@@ -13354,7 +13354,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-af300eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-af300eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-DualZone-AF300EU---Pièces--Entretien-12-10",
       "common_codes": [
         {
           "code": "Voyant Clean / Erreur de chauffe",
@@ -13507,7 +13507,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-series-3200-lattego-ep2231-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-3200-lattego-ep2231-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Philips-Philips-Série-3200-LatteGo-EP223140---Pièces--Entretien-12-10",
       "common_codes": [
         {
           "code": "Voyant Détartrage (Calc/Clean clignotant)",
@@ -13635,6 +13635,312 @@
         {
           "question": "Que faire si la machine n'aspire plus l'eau du réservoir ?",
           "answer": "Retirez le filtre AquaClean, secouez-le pour chasser l'air ou remplacez-le s'il est trop vieux. Vérifiez aussi que le réservoir est bien enclenché au fond."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-dualzone-4-en-1-af450eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Foodi Max DualZone AF450EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Optimisez votre Air Fryer Ninja AF450EU : découvrez nos conseils d'entretien, codes erreurs et pièces d'usure officielles (bacs antiadhésifs, grilles).",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Préchauffage (PRE)",
+          "meaning": "L'appareil chauffe les zones avant la cuisson programmée.",
+          "solution": "Aucune action requise, le programme se lance automatiquement une fois la température atteinte."
+        },
+        {
+          "code": "Message Erreur E01",
+          "meaning": "Surchauffe ponctuelle de la résistance ou ventilation obstruée.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes et nettoyez l'arrière des grilles d'aération sans outil."
+        },
+        {
+          "code": "Voyant Shake clignotant",
+          "meaning": "Rappel de secouer ou retourner les aliments à mi-cuisson.",
+          "solution": "Retirez le bac par la poignée, secouez délicatement les aliments puis remettez le tiroir en place pour reprendre."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Paire de tiroirs bacs de cuisson antiadhésifs",
+          "part_number": "Réf. constructeur adaptable AF450-DRAWER",
+          "frequency": "Tous les 24 mois en cas de rayures du revêtement",
+          "why_replace": "L'usure du revêtement antiadhésif provoque l'accrochage des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Foodi Max DualZone AF450EU bac tiroir antiadhésif de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Plaques de croustillant amovibles (Crisper plates)",
+          "part_number": "Réf. constructeur adaptable AF450-PLATE",
+          "frequency": "Tous les 12 à 18 mois",
+          "why_replace": "Des grilles écaillées perdent leur propriété anti-adhérente et laissent passer les graisses au fond du bac.",
+          "search_keywords": "Ninja AF450EU grille plaque croustillant crispy tray",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Spray d'huile de cuisson pulvérisateur anti-adhérence",
+          "part_number": "Consommable universel cuisine",
+          "frequency": "Selon utilisation",
+          "why_replace": "Évite l'utilisation d'aérosols propulsés chimiques qui endommagent irrémédiablement le revêtement téflon.",
+          "search_keywords": "spray huile cuisson air fryer sans aerosol",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=spray+huile+cuisson+air+fryer+sans+aerosol&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les bacs de l'Air Fryer Ninja AF450EU ?",
+          "answer": "Laissez-les tiédir, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver la durée de vie du revêtement."
+        },
+        {
+          "question": "Puis-je utiliser du papier cuisson dans mon Ninja AF450EU ?",
+          "answer": "Oui, à condition d'utiliser du papier sulfurisé percé adapté et de toujours le lester avec des aliments pour éviter qu'il ne s'envole vers les résistances."
+        },
+        {
+          "question": "Comment éliminer les odeurs tenaces de cuisson dans les tiroirs ?",
+          "answer": "Nettoyez les bacs avec un mélange d'eau chaude et de vinaigre blanc, puis laissez agir 15 minutes avant de rincer."
+        }
+      ]
+    },
+    {
+      "slug": "moulinex-companion-xl-hf80cb10-entretien-accessoires",
+      "brand": "Moulinex",
+      "model": "Companion XL HF80CB10",
+      "category": "Machines à Café à Grains",
+      "meta_description": "Entretenez votre robot cuiseur Moulinex Companion XL HF80CB10 : découvrez les joints d'étanchéité, accessoires et solutions aux codes erreurs.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Code Erreur Lid (Couvercle mal verrouillé)",
+          "meaning": "Le système de sécurité détecte que le couvercle n'est pas enclenché correctement.",
+          "solution": "Retirez le couvercle, vérifiez l'absence de résidus sur le bord du bol et refermez en clipsant fermement jusqu'au clic."
+        },
+        {
+          "code": "Code Erreur E03 / Surchauffe moteur",
+          "meaning": "Le robot a été trop sollicité sur une pâte lourde ou une vitesse trop élevée en continu.",
+          "solution": "Éteignez l'appareil, débranchez-le et laissez refroidir le socle moteur pendant 30 minutes avant de reprendre."
+        },
+        {
+          "code": "Voyant Clean / Entretien bol",
+          "meaning": "Signal de fin de cycle ou rappel de nettoyage approfondi après une cuisson avec coloration.",
+          "solution": "Remplissez le bol d'eau tiède avec un peu de liquide vaisselle et lancez le programme automatique de nettoyage rapide."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Joint d'étanchéité de couvercle amovible",
+          "part_number": "MS-0698080",
+          "frequency": "Tous les 12 mois",
+          "why_replace": "Un joint usé, détendu ou poreux provoque des micro-fuites de vapeur et des odeurs de cuisson désagréables.",
+          "search_keywords": "Moulinex Companion XL HF80CB10 joint de couvercle MS-0698080",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Mini-découpeur / Couteau hachoir ultra-blade",
+          "part_number": "MS-651566",
+          "frequency": "Tous les 24 mois selon l'usure du tranchant",
+          "why_replace": "L'émoussement des lames réduit l'efficacité du hachage et surcharge le moteur du robot cuiseur.",
+          "search_keywords": "Moulinex Companion couteau hachoir ultra blade MS-651566",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Joint d'axe de fond de bol",
+          "part_number": "Réf. constructeur adaptable XF3831",
+          "frequency": "Tous les 18 mois",
+          "why_replace": "Empêche l'infiltration de liquides dans le bloc moteur par le fond du bol amovible.",
+          "search_keywords": "Moulinex Companion joint fond de bol axe couteaux",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Companion+joint+fond+de+bol+axe+couteaux&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment enlever les taches jaunâtres au fond du bol en inox ?",
+          "answer": "Faites tremper le bol avec de l'eau chaude et du percarbonate de soude ou du vinaigre blanc chaud pendant une heure avant de frotter doucement."
+        },
+        {
+          "question": "Le bol passe-t-il au lave-vaisselle ?",
+          "answer": "Oui, le bol en inox, le couvercle et les accessoires passent au lave-vaisselle, mais il est recommandé de laver le fond du bol à la main pour préserver le mécanisme d'entraînement."
+        },
+        {
+          "question": "Que faire si le robot affiche une erreur systématique à l'allumage ?",
+          "answer": "Vérifiez que les broches situées sous le bol sont parfaitement propres et sèches, puis nettoyez-les avec un chiffon microfibre sec."
         }
       ]
     }

@@ -2,7 +2,7 @@
 title: "Philips Philips Série 3200 LatteGo (EP2231/40): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Philips Philips Série 3200 LatteGo (EP2231/40)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

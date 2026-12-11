@@ -2,7 +2,7 @@
 title: "Ninja Ninja Combi 12-en-1 (SF0100EU): Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Ninja Ninja Combi 12-en-1 (SF0100EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

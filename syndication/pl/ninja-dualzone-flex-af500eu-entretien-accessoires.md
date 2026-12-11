@@ -2,7 +2,7 @@
 title: "Ninja Foodi FlexDrawer AF500EU: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Ninja Foodi FlexDrawer AF500EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

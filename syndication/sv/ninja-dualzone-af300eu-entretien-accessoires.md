@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi DualZone (AF300EU): Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Ninja Ninja Foodi DualZone (AF300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-af300eu-entretien-accessoires.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

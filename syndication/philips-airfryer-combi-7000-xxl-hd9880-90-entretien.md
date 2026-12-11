@@ -2,7 +2,7 @@
 title: "Entretien Philips Airfryer Combi Série 7000 XXL (HD9880/90) : Filtres et Accessoires"
 description: "Guide d'entretien pour Philips Airfryer Combi Série 7000 XXL HD9880/90. Nettoyage, accessoires d'origine, sonde de cuisson et résolution des voyants."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

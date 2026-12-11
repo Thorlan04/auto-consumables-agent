@@ -2,7 +2,7 @@
 title: "Philips Airfryer Combi Série 7000 XXL (HD9880/90): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Philips Airfryer Combi Série 7000 XXL (HD9880/90)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

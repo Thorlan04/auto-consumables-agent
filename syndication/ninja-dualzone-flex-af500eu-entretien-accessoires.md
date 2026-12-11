@@ -2,7 +2,7 @@
 title: "Entretien Ninja Foodi FlexDrawer AF500EU : Guide des accessoires et nettoyage"
 description: "Guide d'entretien pour Ninja Foodi FlexDrawer AF500EU. Trouvez les bacs antiadhésifs de rechange, plaques croustillantes et conseils de nettoyage sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-af500eu-entretien-accessoires.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

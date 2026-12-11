@@ -2,7 +2,7 @@
 title: "Philips Philips Série 3200 LatteGo (EP2231/40): 交換部品・フィルター・エラーコード解説"
 description: "Philips Philips Série 3200 LatteGo (EP2231/40) の純正交換用フィルター、ブラシ、除石灰カートリッジおよび日常エラーコードの解説ガイド。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "ja"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

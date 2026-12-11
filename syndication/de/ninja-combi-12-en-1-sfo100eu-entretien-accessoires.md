@@ -2,7 +2,7 @@
 title: "Ninja Ninja Combi 12-en-1 (SF0100EU): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Ninja Ninja Combi 12-en-1 (SF0100EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
-published_at: "2026-12-10"
+published_at: "2026-12-11"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
