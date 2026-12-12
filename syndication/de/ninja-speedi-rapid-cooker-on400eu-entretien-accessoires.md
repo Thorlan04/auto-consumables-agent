@@ -2,7 +2,7 @@
 title: "Ninja Speedi Rapid Cooker ON400EU: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Ninja Speedi Rapid Cooker ON400EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

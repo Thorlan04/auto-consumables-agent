@@ -2,7 +2,7 @@
 title: "Roborock Roborock Saros 10 Ultra (SR10-00): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Roborock Roborock Saros 10 Ultra (SR10-00)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

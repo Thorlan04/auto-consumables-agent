@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-11
-> Total appareils répertoriés : 84
+> Horodatage de génération : 2026-12-12
+> Total appareils répertoriés : 85
 
 ---
 
@@ -3399,5 +3399,45 @@
   **R :** Oui, le bol en inox, le couvercle et les accessoires passent au lave-vaisselle, mais il est recommandé de laver le fond du bol à la main pour préserver le mécanisme d'entraînement.
 - **Q : Que faire si le robot affiche une erreur systématique à l'allumage ?**
   **R :** Vérifiez que les broches situées sous le bol sont parfaitement propres et sèches, puis nettoyez-les avec un chiffon microfibre sec.
+
+---
+
+## Ninja Ninja Foodi Max DualZone AF450EU
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien pour Ninja Foodi Max DualZone AF450EU. Retrouvez les bacs, plaques antiadhésives et conseils de nettoyage sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Erreur Panneau de Contrôle | Surcharge thermique ou capteur de température bloqué suite à des résidus de graisse. | Débrancher l'appareil, laisser refroidir 30 minutes, puis nettoyer les résistances et le panneau avec un chiffon doux légèrement humide. |
+| Indicateur de Cuisson 'SHAKE' permanent | Rappel de secouer les tiroirs non validé par l'appareil suite à un mauvais enclenchement. | Retirer et réinsérer fermement les deux tiroirs tiroirs bacs pour réinitialiser les micro-switchs de présence. |
+| Code Foyer Chaud 'HOT' | La ventilation post-cuisson continue pour abaisser la température interne de sécurité. | Ne pas débrancher l'appareil immédiatement. Attendre l'arrêt automatique de la ventilation avant le nettoyage. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaques de cuisson antiadhésives de rechange | AF-400-PLATE | Remplacement tous les 12 à 18 mois selon l'usure du revêtement | L'usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage manuel. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21) |
+| Lot de feuilles de cuisson en silicone compatibles | Réf. constructeur adaptable | Remplacement tous les 6 mois | Évite l'encrassement direct des fonds de bacs par les graisses de cuisson et prolonge la durée de vie des tiroirs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21) |
+| Tiroirs bacs de cuisson complets d'origine | AF450-DRAWER-FR | Remplacement en cas de choc ou déformation thermique | Une fissure ou une déformation du bac empêche l'étanchéité thermique et bloque le bon fonctionnement. | [Amazon.fr ↗](https://www.amazon.fr/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les bacs antiadhésifs du Ninja AF450EU ?**
+  **R :** Laissez tremper les bacs tièdes dans de l'eau chaude savonneuse pendant 15 minutes, puis nettoyez-les avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement.
+- **Q : Peut-on utiliser du papier sulfurisé dans le Ninja Foodi Max DualZone ?**
+  **R :** Oui, mais veillez à ce que le papier ne touche jamais les résistances chauffantes situées en haut du tiroir pour éviter tout risque de fumée ou d'incendie.
+- **Q : Pourquoi mes aliments collent-ils dans les tiroirs ?**
+  **R :** Cela indique généralement que le revêtement antiadhésif commence à s'user ou qu'un résidu invisible de graisse s'est accumulé. Nettoyez avec un dégraissant doux ou remplacez les plaques crispers.
 
 ---

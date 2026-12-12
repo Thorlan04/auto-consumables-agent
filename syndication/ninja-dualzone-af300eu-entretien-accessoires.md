@@ -2,7 +2,7 @@
 title: "Guide d'entretien et consommables Ninja Foodi DualZone AF300EU"
 description: "Optimisez votre Ninja Foodi DualZone AF300EU : découvrez nos conseils d'entretien, bacs antiadhésifs et accessoires de remplacement d'origine."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af300eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

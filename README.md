@@ -38,8 +38,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (84 Modèles Référencés)
-*Dernière synchronisation automatique : 2026-12-11 via GitHub Actions.*
+## 📋 Répertoire des Appareils Traités (85 Modèles Référencés)
+*Dernière synchronisation automatique : 2026-12-12 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
 |---|---|---|---|---|
@@ -127,6 +127,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Philips Philips Série 3200 LatteGo (EP2231/40)** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Philips-Série-3200-LatteGo-EP223140---Pièces--Entretien-12-10) | • [Filtre à eau AquaClean pour cafetière](https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+cafeti%C3%A8re&tag=autoconsom-21)<br>• [Solution de détartrage expresso Philips](https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+d%C3%A9tartrant+machine+%C3%A0+caf%C3%A9&tag=autoconsom-21) |
 | **Ninja Foodi Max DualZone AF450EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Foodi-Max-DualZone-AF450EU---Pièces--Entretien-12-11) | • [Paire de tiroirs bacs de cuisson antiadhésifs](https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+bac+tiroir+antiadh%C3%A9sif+de+rechange&tag=autoconsom-21)<br>• [Plaques de croustillant amovibles (Crisper plates)](https://www.amazon.fr/s?k=Ninja+AF450EU+grille+plaque+croustillant+crispy+tray&tag=autoconsom-21) |
 | **Moulinex Companion XL HF80CB10** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Moulinex-Companion-XL-HF80CB10---Pièces--Entretien-12-11) | • [Joint d'étanchéité de couvercle amovible](https://www.amazon.fr/s?k=Moulinex+Companion+XL+HF80CB10+joint+de+couvercle+MS-0698080&tag=autoconsom-21)<br>• [Mini-découpeur / Couteau hachoir ultra-blade](https://www.amazon.fr/s?k=Moulinex+Companion+couteau+hachoir+ultra+blade+MS-651566&tag=autoconsom-21) |
+| **Ninja Ninja Foodi Max DualZone AF450EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF450EU---Pièces--Entretien-12-12) | • [Plaques de cuisson antiadhésives de rechange](https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21)<br>• [Lot de feuilles de cuisson en silicone compatibles](https://www.amazon.fr/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21) |
 
 ---
 

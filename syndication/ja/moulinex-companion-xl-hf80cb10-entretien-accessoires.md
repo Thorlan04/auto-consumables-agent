@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: 交換部品・フィルター・エラーコード解説"
 description: "Moulinex Companion XL HF80CB10 の純正交換用フィルター、ブラシ、除石灰カートリッジおよび日常エラーコードの解説ガイド。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ja/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "ja"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

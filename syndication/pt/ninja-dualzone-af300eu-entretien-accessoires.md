@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi DualZone (AF300EU): Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Ninja Ninja Foodi DualZone (AF300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-af300eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

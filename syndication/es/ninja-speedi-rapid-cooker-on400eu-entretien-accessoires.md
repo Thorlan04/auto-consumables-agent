@@ -2,7 +2,7 @@
 title: "Ninja Speedi Rapid Cooker ON400EU: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Ninja Speedi Rapid Cooker ON400EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

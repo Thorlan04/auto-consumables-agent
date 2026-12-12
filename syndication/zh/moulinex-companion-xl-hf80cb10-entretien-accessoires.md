@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: 耗材配件、滤网更换与故障代码指南"
 description: "Moulinex Companion XL HF80CB10 正品替换滤网、滚刷、除垢滤芯及常见故障报警代码对照指南。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "zh"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

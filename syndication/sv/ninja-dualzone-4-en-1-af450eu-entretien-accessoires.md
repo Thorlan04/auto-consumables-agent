@@ -2,7 +2,7 @@
 title: "Ninja Foodi Max DualZone AF450EU: Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Ninja Foodi Max DualZone AF450EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

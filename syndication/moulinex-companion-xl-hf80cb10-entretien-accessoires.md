@@ -2,7 +2,7 @@
 title: "Guide d'entretien et pièces détachées Moulinex Companion XL HF80CB10"
 description: "Entretenez votre robot cuiseur Moulinex Companion XL HF80CB10 : découvrez les joints d'étanchéité, accessoires et solutions aux codes erreurs."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

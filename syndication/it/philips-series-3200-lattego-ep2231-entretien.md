@@ -2,7 +2,7 @@
 title: "Philips Philips Série 3200 LatteGo (EP2231/40): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Philips Philips Série 3200 LatteGo (EP2231/40)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Moulinex Companion XL HF80CB10."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

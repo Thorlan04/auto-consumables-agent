@@ -2,7 +2,7 @@
 title: "Ninja Speedi Rapid Cooker ON400EU: Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Ninja Speedi Rapid Cooker ON400EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-speedi-rapid-cooker-on400eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

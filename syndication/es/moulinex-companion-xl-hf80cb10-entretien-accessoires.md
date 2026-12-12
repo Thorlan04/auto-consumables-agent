@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Moulinex Companion XL HF80CB10."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

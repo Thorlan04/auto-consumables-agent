@@ -2,7 +2,7 @@
 title: "Guide d'entretien et filtres Philips Série 3200 LatteGo EP2231/40"
 description: "Entretenez votre Philips Série 3200 LatteGo EP2231/40 : filtres AquaClean, détartrant et pièces amovibles pour un café parfait au quotidien."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

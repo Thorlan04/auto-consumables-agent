@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-11T09:02:09.421906+00:00",
-  "total_guides": 84,
+  "last_updated": "2026-12-12T05:33:00.558425+00:00",
+  "total_guides": 85,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -5778,6 +5778,72 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Moulinex-Companion-XL-HF80CB10---Pièces--Entretien-12-11"
+    },
+    {
+      "slug": "ninja-foodi-max-dualzone-af450eu-entretien-accessoires",
+      "title": "Entretien Ninja Foodi Max DualZone AF450EU : Guide des Consommables",
+      "brand": "Ninja",
+      "model": "Ninja Foodi Max DualZone AF450EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Ninja Foodi Max DualZone AF450EU. Retrouvez les bacs, plaques antiadhésives et conseils de nettoyage sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant Erreur Panneau de Contrôle",
+          "meaning": "Surcharge thermique ou capteur de température bloqué suite à des résidus de graisse.",
+          "solution": "Débrancher l'appareil, laisser refroidir 30 minutes, puis nettoyer les résistances et le panneau avec un chiffon doux légèrement humide."
+        },
+        {
+          "code": "Indicateur de Cuisson 'SHAKE' permanent",
+          "meaning": "Rappel de secouer les tiroirs non validé par l'appareil suite à un mauvais enclenchement.",
+          "solution": "Retirer et réinsérer fermement les deux tiroirs tiroirs bacs pour réinitialiser les micro-switchs de présence."
+        },
+        {
+          "code": "Code Foyer Chaud 'HOT'",
+          "meaning": "La ventilation post-cuisson continue pour abaisser la température interne de sécurité.",
+          "solution": "Ne pas débrancher l'appareil immédiatement. Attendre l'arrêt automatique de la ventilation avant le nettoyage."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson antiadhésives de rechange",
+          "part_number": "AF-400-PLATE",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage manuel.",
+          "search_keywords": "Ninja Foodi Max DualZone AF450EU plaque crisper bac de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Lot de feuilles de cuisson en silicone compatibles",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Évite l'encrassement direct des fonds de bacs par les graisses de cuisson et prolonge la durée de vie des tiroirs.",
+          "search_keywords": "accessoire bac silicone Ninja Foodi AF450EU double zone",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroirs bacs de cuisson complets d'origine",
+          "part_number": "AF450-DRAWER-FR",
+          "frequency": "Remplacement en cas de choc ou déformation thermique",
+          "why_replace": "Une fissure ou une déformation du bac empêche l'étanchéité thermique et bloque le bon fonctionnement.",
+          "search_keywords": "bac tiroir de remplacement Ninja Foodi Max DualZone AF450EU",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les bacs antiadhésifs du Ninja AF450EU ?",
+          "answer": "Laissez tremper les bacs tièdes dans de l'eau chaude savonneuse pendant 15 minutes, puis nettoyez-les avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement."
+        },
+        {
+          "question": "Peut-on utiliser du papier sulfurisé dans le Ninja Foodi Max DualZone ?",
+          "answer": "Oui, mais veillez à ce que le papier ne touche jamais les résistances chauffantes situées en haut du tiroir pour éviter tout risque de fumée ou d'incendie."
+        },
+        {
+          "question": "Pourquoi mes aliments collent-ils dans les tiroirs ?",
+          "answer": "Cela indique généralement que le revêtement antiadhésif commence à s'user ou qu'un résidu invisible de graisse s'est accumulé. Nettoyez avec un dégraissant doux ou remplacez les plaques crispers."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF450EU---Pièces--Entretien-12-12"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

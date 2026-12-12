@@ -2,7 +2,7 @@
 title: "Philips Airfryer Combi Série 7000 XXL (HD9880/90): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Philips Airfryer Combi Série 7000 XXL (HD9880/90)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

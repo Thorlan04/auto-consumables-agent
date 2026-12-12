@@ -2,7 +2,7 @@
 title: "Guide d'entretien et consommables Ninja Combi 12-en-1 (SF0100EU)"
 description: "Maximisez la durée de vie de votre Ninja Combi SF0100EU : guide des accessoires officiels, nettoyage des plaques antiadhésives et codes d'erreur."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-combi-12-en-1-sfo100eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

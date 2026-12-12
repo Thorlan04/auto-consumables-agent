@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Moulinex Companion XL HF80CB10."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

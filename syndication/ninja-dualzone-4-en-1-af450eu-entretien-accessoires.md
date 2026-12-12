@@ -2,7 +2,7 @@
 title: "Guide d'entretien et consommables Ninja Foodi Max DualZone AF450EU"
 description: "Optimisez votre Air Fryer Ninja AF450EU : découvrez nos conseils d'entretien, codes erreurs et pièces d'usure officielles (bacs antiadhésifs, grilles)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

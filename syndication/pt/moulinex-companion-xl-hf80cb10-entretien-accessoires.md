@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Moulinex Companion XL HF80CB10."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

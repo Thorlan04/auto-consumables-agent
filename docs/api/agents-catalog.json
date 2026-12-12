@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-11T09:02:10.642463+00:00",
-  "total_appliances": 84,
+  "generated_at": "2026-12-12T05:33:01.933494+00:00",
+  "total_appliances": 85,
   "supported_languages": [
     "fr",
     "en",
@@ -13660,7 +13660,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Foodi-Max-DualZone-AF450EU---Pièces--Entretien-12-11",
       "common_codes": [
         {
           "code": "Voyant Préchauffage (PRE)",
@@ -13813,7 +13813,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Moulinex-Companion-XL-HF80CB10---Pièces--Entretien-12-11",
       "common_codes": [
         {
           "code": "Code Erreur Lid (Couvercle mal verrouillé)",
@@ -13941,6 +13941,159 @@
         {
           "question": "Que faire si le robot affiche une erreur systématique à l'allumage ?",
           "answer": "Vérifiez que les broches situées sous le bol sont parfaitement propres et sèches, puis nettoyez-les avec un chiffon microfibre sec."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-foodi-max-dualzone-af450eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja Foodi Max DualZone AF450EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Ninja Foodi Max DualZone AF450EU. Retrouvez les bacs, plaques antiadhésives et conseils de nettoyage sans outil.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Erreur Panneau de Contrôle",
+          "meaning": "Surcharge thermique ou capteur de température bloqué suite à des résidus de graisse.",
+          "solution": "Débrancher l'appareil, laisser refroidir 30 minutes, puis nettoyer les résistances et le panneau avec un chiffon doux légèrement humide."
+        },
+        {
+          "code": "Indicateur de Cuisson 'SHAKE' permanent",
+          "meaning": "Rappel de secouer les tiroirs non validé par l'appareil suite à un mauvais enclenchement.",
+          "solution": "Retirer et réinsérer fermement les deux tiroirs tiroirs bacs pour réinitialiser les micro-switchs de présence."
+        },
+        {
+          "code": "Code Foyer Chaud 'HOT'",
+          "meaning": "La ventilation post-cuisson continue pour abaisser la température interne de sécurité.",
+          "solution": "Ne pas débrancher l'appareil immédiatement. Attendre l'arrêt automatique de la ventilation avant le nettoyage."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson antiadhésives de rechange",
+          "part_number": "AF-400-PLATE",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage manuel.",
+          "search_keywords": "Ninja Foodi Max DualZone AF450EU plaque crisper bac de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Lot de feuilles de cuisson en silicone compatibles",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Évite l'encrassement direct des fonds de bacs par les graisses de cuisson et prolonge la durée de vie des tiroirs.",
+          "search_keywords": "accessoire bac silicone Ninja Foodi AF450EU double zone",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tiroirs bacs de cuisson complets d'origine",
+          "part_number": "AF450-DRAWER-FR",
+          "frequency": "Remplacement en cas de choc ou déformation thermique",
+          "why_replace": "Une fissure ou une déformation du bac empêche l'étanchéité thermique et bloque le bon fonctionnement.",
+          "search_keywords": "bac tiroir de remplacement Ninja Foodi Max DualZone AF450EU",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=bac+tiroir+de+remplacement+Ninja+Foodi+Max+DualZone+AF450EU&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les bacs antiadhésifs du Ninja AF450EU ?",
+          "answer": "Laissez tremper les bacs tièdes dans de l'eau chaude savonneuse pendant 15 minutes, puis nettoyez-les avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement."
+        },
+        {
+          "question": "Peut-on utiliser du papier sulfurisé dans le Ninja Foodi Max DualZone ?",
+          "answer": "Oui, mais veillez à ce que le papier ne touche jamais les résistances chauffantes situées en haut du tiroir pour éviter tout risque de fumée ou d'incendie."
+        },
+        {
+          "question": "Pourquoi mes aliments collent-ils dans les tiroirs ?",
+          "answer": "Cela indique généralement que le revêtement antiadhésif commence à s'user ou qu'un résidu invisible de graisse s'est accumulé. Nettoyez avec un dégraissant doux ou remplacez les plaques crispers."
         }
       ]
     }

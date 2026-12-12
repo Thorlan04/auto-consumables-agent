@@ -2,7 +2,7 @@
 title: "Philips Airfryer Combi Série 7000 XXL (HD9880/90): Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Philips Airfryer Combi Série 7000 XXL (HD9880/90)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

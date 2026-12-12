@@ -69,6 +69,7 @@
 - [Philips Airfryer Combi Série 7000 XXL (HD9880/90)](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-combi-7000-xxl-hd9880-90-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ninja Ninja Foodi DualZone (AF300EU)](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af300eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ninja Foodi Max DualZone AF450EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-4-en-1-af450eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Ninja Ninja Foodi Max DualZone AF450EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ### Machines à Café à Grains
 - [De'Longhi Magnifica S (ECAM 22.110.B / 22.110.SB)](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-magnifica-s-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.

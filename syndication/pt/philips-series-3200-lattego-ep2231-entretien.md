@@ -2,7 +2,7 @@
 title: "Philips Philips Série 3200 LatteGo (EP2231/40): Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Philips Philips Série 3200 LatteGo (EP2231/40)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-series-3200-lattego-ep2231-entretien.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

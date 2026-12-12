@@ -2,7 +2,7 @@
 title: "Moulinex Companion XL HF80CB10: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Moulinex Companion XL HF80CB10."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-companion-xl-hf80cb10-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

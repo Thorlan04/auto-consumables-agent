@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi DualZone (AF300EU): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Ninja Ninja Foodi DualZone (AF300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-af300eu-entretien-accessoires.html"
-published_at: "2026-12-11"
+published_at: "2026-12-12"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
