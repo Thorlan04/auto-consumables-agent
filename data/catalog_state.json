@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-12T05:33:00.558425+00:00",
-  "total_guides": 85,
+  "last_updated": "2026-12-12T21:51:26.111034+00:00",
+  "total_guides": 87,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -5844,6 +5844,146 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF450EU---Pièces--Entretien-12-12"
+    },
+    {
+      "slug": "ninja-foodi-flexdrawer-af500eu-entretien-accessoires",
+      "title": "Entretien Ninja Foodi Flexdrawer AF500EU : Guide des accessoires et bacs de cuisson",
+      "brand": "Ninja",
+      "model": "Ninja Foodi FlexDrawer AF500EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et consommables pour Ninja Foodi FlexDrawer AF500EU. Retrouvez les bacs, plaques antiadhésives et astuces de nettoyage sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Pan",
+          "meaning": "Indique un résidu de graisse accumulé ou un panier mal inséré.",
+          "solution": "Retirez le bac de cuisson, lavez-le à l'eau chaude savonneuse avec une éponge non abrasive et réinsérez-le fermement jusqu'au clic."
+        },
+        {
+          "code": "Code E01",
+          "meaning": "Surchauffe ponctuelle de la résistance supérieure liée à un flux d'air obstrué.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes, retirez l'excès de graisse au fond de la cuve et vérifiez l'espace à l'arrière."
+        },
+        {
+          "code": "Voyant Prêt (Preheat clignotant)",
+          "meaning": "L'appareil maintient sa phase de préchauffage ou la sonde de température détecte une porte entrouverte.",
+          "solution": "Assurez-vous que le séparateur (le cas échéant) ou le grand bac est parfaitement enclenché pour fermer le micro-switch de sécurité."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson antiadhésives Crisp",
+          "part_number": "Réf. constructeur adaptable AF500-PLATE",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'usure du revêtement téflon entraîne l'accrochage des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU plaque crisp bac antiadhésif",
+          "affiliate_url": null
+        },
+        {
+          "name": "Séparateur de tiroir amovible",
+          "part_number": "Réf. constructeur adaptable AF500-DIVIDER",
+          "frequency": "Remplacement en cas de perte ou de déformation thermique",
+          "why_replace": "Permet de diviser la grande zone de 10,4L en deux compartiments étanches.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU separateur tiroir",
+          "affiliate_url": null
+        },
+        {
+          "name": "Papier cuisson spécifique Air Fryer perforé",
+          "part_number": "Universel format rectangulaire FlexDrawer",
+          "frequency": "Utilisation à chaque cuisson grasse",
+          "why_replace": "Protège le revêtement d'origine des projections et simplifie le nettoyage quotidien.",
+          "search_keywords": "papier cuisson ninja af500eu rectangulaire perfore",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les plaques crisp sans abîmer le revêtement ?",
+          "answer": "Laissez tremper les plaques dans de l'eau chaude savonneuse pendant 15 minutes, puis nettoyez-les avec une éponge douce. N'utilisez jamais d'ustensiles métalliques ou de tampons à récurer."
+        },
+        {
+          "question": "Puis-je passer le bac du Ninja AF500EU au lave-vaisselle ?",
+          "answer": "Oui, le grand tiroir et les plaques croustillantes possèdent un revêtement compatible lave-vaisselle, mais un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Comment éliminer les odeurs tenaces de cuisson dans la cuve ?",
+          "answer": "Faites fonctionner l'Air Fryer à vide à 200°C pendant 5 minutes avec un bol d'eau additionné de jus de citron dans la cuve pour neutraliser les graisses oxydées."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-FlexDrawer-AF500EU---Pièces--Entretien-12-12"
+    },
+    {
+      "slug": "roborock-s8-maxv-ultra-entretien-consommables",
+      "title": "Entretien Roborock S8 MaxV Ultra : Guide des filtres, brosses et sacs",
+      "brand": "Roborock",
+      "model": "Roborock S8 MaxV Ultra (SR8MV01)",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien complet pour Roborock S8 MaxV Ultra. Références des brosses DuoRoller, filtres HEPA et sacs à poussière d'origine.",
+      "common_codes": [
+        {
+          "code": "Erreur 1 : Capteur de distance laser (LDS)",
+          "meaning": "La tourelle laser tourne mal ou est bloquée par un corps étranger.",
+          "solution": "Soufflez délicatement pour dégager les poussières autour du dôme rotatif et vérifiez qu'aucun câble ne bloque la rotation."
+        },
+        {
+          "code": "Erreur 2 : Pare-chocs bloqué",
+          "meaning": "Le pare-chocs avant est coincé ou encrassé de poussière sur ses ressorts.",
+          "solution": "Tapez fermement mais délicatement plusieurs fois de chaque côté du pare-chocs pour le décoincer et éliminez les débris logés dans la fente."
+        },
+        {
+          "code": "Voyant Station : Vidage ou Remplissage eau",
+          "meaning": "Le sac à poussière de la station est plein ou le réservoir d'eau propre est vide.",
+          "solution": "Remplacez le sac jetable dans la base ou remplissez le bac d'eau propre. Nettoyez les contacts de charge dorés avec un chiffon sec."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable",
+          "part_number": "Réf. constructeur Roborock S8 MaxV Ultra HEPA",
+          "frequency": "Nettoyage toutes les 2 semaines, remplacement tous les 4 à 6 mois",
+          "why_replace": "Un filtre saturé réduit la puissance d'aspiration et laisse passer les micro-particules de poussière.",
+          "search_keywords": "Roborock S8 MaxV Ultra filtre HEPA lavable origine",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosses principales DuoRoller en caoutchouc",
+          "part_number": "Réf. constructeur Roborock DuoRoller R8",
+          "frequency": "Remplacement tous les 6 à 12 mois",
+          "why_replace": "L'usure des lamelles en caoutchouc diminue l'efficacité de ramassage des poils d'animaux et des tapis.",
+          "search_keywords": "Roborock S8 MaxV Ultra brosses principales DuoRoller caoutchouc",
+          "affiliate_url": null
+        },
+        {
+          "name": "Sacs à poussière auto-vidage station",
+          "part_number": "Réf. constructeur Roborock Station Sac Jetable",
+          "frequency": "Remplacement tous les 60 à 90 jours selon utilisation",
+          "why_replace": "Un sac trop plein bloque le système d'auto-vidage et provoque des odeurs de stagnations.",
+          "search_keywords": "Roborock S8 MaxV Ultra sacs station auto-vidage",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse latérale FlexiArm / Serpillière vibrante",
+          "part_number": "Réf. constructeur Roborock S8 MaxV Accessoires",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Les brins de la brosse latérale se tordent et la serpillière perd ses capacités d'absorption.",
+          "search_keywords": "Roborock S8 MaxV Ultra brosse laterale serpilliere",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence faut-il laver le filtre HEPA à l'eau ?",
+          "answer": "Lavez-le à l'eau claire toutes les deux semaines. Assurez-vous impérativement de le laisser sécher à l'air libre pendant au moins 24 heures avant de le réinsérer."
+        },
+        {
+          "question": "Comment nettoyer les rouleaux en caoutchouc emmêlés de cheveux ?",
+          "answer": "Déclipsez les embouts latéraux des brosses DuoRoller pour retirer facilement les cheveux et fils enroulés autour des axes, puis nettoyez les rouleaux à l'eau."
+        },
+        {
+          "question": "Pourquoi la station n'aspire-t-elle plus la poussière du robot ?",
+          "answer": "Vérifiez que le sac jetable est bien clipsé dans son logement et que le conduit d'aspiration sous la base n'est pas obstrué par un débris volumineux."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Roborock-Roborock-S8-MaxV-Ultra-SR8MV01---Pièces--Entretien-12-12"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
