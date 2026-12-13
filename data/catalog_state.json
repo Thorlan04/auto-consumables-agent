@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-12T21:51:26.111034+00:00",
-  "total_guides": 87,
+  "last_updated": "2026-12-13T12:39:34.543478+00:00",
+  "total_guides": 89,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -5984,6 +5984,138 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Roborock-Roborock-S8-MaxV-Ultra-SR8MV01---Pièces--Entretien-12-12"
+    },
+    {
+      "slug": "moulinex-clickchef-hf4fb110-entretien-accessoires",
+      "title": "Entretien et Consommables Moulinex ClickChef (HF4FB110)",
+      "brand": "Moulinex",
+      "model": "ClickChef (HF4FB110)",
+      "category": "Robots de Cuisine",
+      "meta_description": "Guide d'entretien et pièces d'usure pour Moulinex ClickChef HF4FB110. Joint de couteau, bol et accessoires d'origine.",
+      "common_codes": [
+        {
+          "code": "Erreur E01 / Surchauffe",
+          "meaning": "Le moteur a dépassé la température de sécurité suite à une préparation trop dense.",
+          "solution": "Débrancher l'appareil, le laisser refroidir pendant 30 minutes sur le plan de travail, puis réduire la quantité d'aliments."
+        },
+        {
+          "code": "Voyant couvercle clignotant",
+          "meaning": "Le système de sécurité détecte que le couvercle n'est pas verrouillé correctement.",
+          "solution": "Retirer le couvercle, vérifier l'absence de résidus alimentaires sur le rebord du bol et le clipser fermement jusqu'au clic."
+        },
+        {
+          "code": "Code E03 / Blocage lames",
+          "meaning": "Les lames du bloc couteaux sont bloquées par un morceau d'aliment trop dur.",
+          "solution": "Débrancher l'appareil, vider partiellement le bol, retirer le bloc couteaux par le fond et dégager l'obstruction à la main."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Joint d'étanchéité du bloc couteaux",
+          "part_number": "MS-0698123",
+          "frequency": "Tous les 12 mois",
+          "why_replace": "Un joint usé ou détendu provoque des fuites de liquide par le fond du bol lors des mixages.",
+          "search_keywords": "Moulinex ClickChef HF4FB110 joint couteaux MS-0698123",
+          "affiliate_url": null
+        },
+        {
+          "name": "Bloc couteaux 4 lames inox",
+          "part_number": "SS-722145",
+          "frequency": "Tous les 24 mois",
+          "why_replace": "L'émoussement des lames réduit l'efficacité du hachage et de la mouture.",
+          "search_keywords": "Moulinex ClickChef HF4FB110 bloc couteaux d'origine",
+          "affiliate_url": null
+        },
+        {
+          "name": "Bouchon doseur transparent",
+          "part_number": "MS-0698125",
+          "frequency": "En cas de perte ou de fissure",
+          "why_replace": "Indispensable pour fermer le couvercle hermétiquement et doser les ingrédients en cours de recette.",
+          "search_keywords": "Moulinex ClickChef bouchon doseur couvercle",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement le bol en inox du ClickChef ?",
+          "answer": "Versez 1 litre d'eau tiède avec une goutte de liquide vaisselle et une cuillère à soupe de vinaigre blanc dans le bol. Lancez un cycle de mixage rapide vitesse 6 pendant 30 secondes, puis rincez."
+        },
+        {
+          "question": "Peut-on mettre les accessoires au lave-vaisselle ?",
+          "answer": "Oui, le bol en inox, le panier vapeur, le fouet et le couvercle sont compatibles avec le lave-vaisselle en panier supérieur. Le bloc couteaux doit en revanche être lavé à la main."
+        },
+        {
+          "question": "Pourquoi mon robot vibre-t-il excessivement en vitesse maximale ?",
+          "answer": "Vérifiez que l'appareil est posé sur une surface plane, propre et sèche. Les ventouses sous l'appareil doivent adhérer parfaitement au plan de travail."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Moulinex-ClickChef-HF4FB110---Pièces--Entretien-12-13"
+    },
+    {
+      "slug": "tefal-easy-fry-mega-9l-ey85580-entretien",
+      "title": "Entretien et Accessoires Tefal Easy Fry Mega 9L (EY85580)",
+      "brand": "Tefal",
+      "model": "Easy Fry Mega 9L (EY85580)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Conseils d'entretien, grilles et pièces détachées pour votre friteuse sans huile Tefal Easy Fry Mega 9L EY85580.",
+      "common_codes": [
+        {
+          "code": "Message E1 / Erreur Sonde",
+          "meaning": "Anomalie de lecture de la température interne par la sonde thermique.",
+          "solution": "Débrancher l'appareil, laisser refroidir complètement, nettoyer les parois internes de la cuve avec un chiffon humide."
+        },
+        {
+          "code": "Voyant filtre / Fumées",
+          "meaning": "Accumulation de graisses carbonisées sur la résistance chauffante supérieure.",
+          "solution": "Débrancher l'appareil, le retourner délicatement une fois refroidi et nettoyer la résistance avec une éponge douce non abrasive."
+        },
+        {
+          "code": "Panier mal enclenché",
+          "meaning": "Le tiroir de 9L n'est pas inséré correctement dans les glissières du corps de l'appareil.",
+          "solution": "Retirer le tiroir, vérifier l'absence d'obstruction dans le fond du logement et réinsérer fermement jusqu'au verrouillage."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque grill anti-adhésive amovible",
+          "part_number": "CS-00142890",
+          "frequency": "Tous les 18 à 24 mois",
+          "why_replace": "L'altération du revêtement anti-adhésif entraîne l'adhérence des aliments et un nettoyage difficile.",
+          "search_keywords": "Tefal Easy Fry Mega 9L EY85580 plaque grill grille",
+          "affiliate_url": null
+        },
+        {
+          "name": "Kit de patins en silicone pour grille",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Tous les 12 mois",
+          "why_replace": "L'usure des embouts en silicone provoque des rayures sur le revêtement de la cuve principale.",
+          "search_keywords": "Tefal Easy Fry Mega patins silicone grille de protection",
+          "affiliate_url": null
+        },
+        {
+          "name": "Filtre anti-odeurs amovible",
+          "part_number": "TS-0158420",
+          "frequency": "Tous les 12 mois",
+          "why_replace": "Saturation du filtre entraînant des émanations de graisses et d'odeurs désagréables en cuisson.",
+          "search_keywords": "Tefal Easy Fry Mega 9L filtre anti-odeurs",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment éliminer les odeurs tenaces de cuisson dans la cuve ?",
+          "answer": "Placez un demi-citron dans le tiroir de 9L avec un fond d'eau, puis lancez un programme à 180°C pendant 10 minutes. Laissez agir avant de rincer à l'eau chaude."
+        },
+        {
+          "question": "Peut-on utiliser du papier cuisson jetable dans l'Easy Fry Mega ?",
+          "answer": "Oui, à condition d'utiliser du papier sulfurisé perforé adapté et de toujours poser des aliments dessus pour éviter qu'il ne s'envole contre la résistance chauffante."
+        },
+        {
+          "question": "Comment nettoyer la résistance chauffante sans l'endommager ?",
+          "answer": "Attendez que l'appareil soit froid, vaporisez un peu de vinaigre blanc ou de savon doux sur une éponge non abrasive, frottez délicatement puis essuyez avec un chiffon microfibre."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Tefal-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-13"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

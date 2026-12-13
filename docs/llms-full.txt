@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-12
-> Total appareils répertoriés : 87
+> Horodatage de génération : 2026-12-13
+> Total appareils répertoriés : 89
 
 ---
 
@@ -3520,5 +3520,85 @@
   **R :** Déclipsez les embouts latéraux des brosses DuoRoller pour retirer facilement les cheveux et fils enroulés autour des axes, puis nettoyez les rouleaux à l'eau.
 - **Q : Pourquoi la station n'aspire-t-elle plus la poussière du robot ?**
   **R :** Vérifiez que le sac jetable est bien clipsé dans son logement et que le conduit d'aspiration sous la base n'est pas obstrué par un débris volumineux.
+
+---
+
+## Moulinex ClickChef (HF4FB110)
+- **Catégorie :** Robots de Cuisine
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien et pièces d'usure pour Moulinex ClickChef HF4FB110. Joint de couteau, bol et accessoires d'origine.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Erreur E01 / Surchauffe | Le moteur a dépassé la température de sécurité suite à une préparation trop dense. | Débrancher l'appareil, le laisser refroidir pendant 30 minutes sur le plan de travail, puis réduire la quantité d'aliments. |
+| Voyant couvercle clignotant | Le système de sécurité détecte que le couvercle n'est pas verrouillé correctement. | Retirer le couvercle, vérifier l'absence de résidus alimentaires sur le rebord du bol et le clipser fermement jusqu'au clic. |
+| Code E03 / Blocage lames | Les lames du bloc couteaux sont bloquées par un morceau d'aliment trop dur. | Débrancher l'appareil, vider partiellement le bol, retirer le bloc couteaux par le fond et dégager l'obstruction à la main. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Joint d'étanchéité du bloc couteaux | MS-0698123 | Tous les 12 mois | Un joint usé ou détendu provoque des fuites de liquide par le fond du bol lors des mixages. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Moulinex+ClickChef+HF4FB110+joint+couteaux+MS-0698123&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Moulinex+ClickChef+HF4FB110+joint+couteaux+MS-0698123&tag=autoconsom-21) |
+| Bloc couteaux 4 lames inox | SS-722145 | Tous les 24 mois | L'émoussement des lames réduit l'efficacité du hachage et de la mouture. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Moulinex+ClickChef+HF4FB110+bloc+couteaux+d%27origine&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Moulinex+ClickChef+HF4FB110+bloc+couteaux+d%27origine&tag=autoconsom-21) |
+| Bouchon doseur transparent | MS-0698125 | En cas de perte ou de fissure | Indispensable pour fermer le couvercle hermétiquement et doser les ingrédients en cours de recette. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Moulinex+ClickChef+bouchon+doseur+couvercle&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Moulinex+ClickChef+bouchon+doseur+couvercle&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement le bol en inox du ClickChef ?**
+  **R :** Versez 1 litre d'eau tiède avec une goutte de liquide vaisselle et une cuillère à soupe de vinaigre blanc dans le bol. Lancez un cycle de mixage rapide vitesse 6 pendant 30 secondes, puis rincez.
+- **Q : Peut-on mettre les accessoires au lave-vaisselle ?**
+  **R :** Oui, le bol en inox, le panier vapeur, le fouet et le couvercle sont compatibles avec le lave-vaisselle en panier supérieur. Le bloc couteaux doit en revanche être lavé à la main.
+- **Q : Pourquoi mon robot vibre-t-il excessivement en vitesse maximale ?**
+  **R :** Vérifiez que l'appareil est posé sur une surface plane, propre et sèche. Les ventouses sous l'appareil doivent adhérer parfaitement au plan de travail.
+
+---
+
+## Tefal Easy Fry Mega 9L (EY85580)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html
+- **Résumé d'Entretien :** Conseils d'entretien, grilles et pièces détachées pour votre friteuse sans huile Tefal Easy Fry Mega 9L EY85580.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Message E1 / Erreur Sonde | Anomalie de lecture de la température interne par la sonde thermique. | Débrancher l'appareil, laisser refroidir complètement, nettoyer les parois internes de la cuve avec un chiffon humide. |
+| Voyant filtre / Fumées | Accumulation de graisses carbonisées sur la résistance chauffante supérieure. | Débrancher l'appareil, le retourner délicatement une fois refroidi et nettoyer la résistance avec une éponge douce non abrasive. |
+| Panier mal enclenché | Le tiroir de 9L n'est pas inséré correctement dans les glissières du corps de l'appareil. | Retirer le tiroir, vérifier l'absence d'obstruction dans le fond du logement et réinsérer fermement jusqu'au verrouillage. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaque grill anti-adhésive amovible | CS-00142890 | Tous les 18 à 24 mois | L'altération du revêtement anti-adhésif entraîne l'adhérence des aliments et un nettoyage difficile. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+9L+EY85580+plaque+grill+grille&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tefal+Easy+Fry+Mega+9L+EY85580+plaque+grill+grille&tag=autoconsom-21) |
+| Kit de patins en silicone pour grille | Réf. constructeur adaptable | Tous les 12 mois | L'usure des embouts en silicone provoque des rayures sur le revêtement de la cuve principale. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+patins+silicone+grille+de+protection&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tefal+Easy+Fry+Mega+patins+silicone+grille+de+protection&tag=autoconsom-21) |
+| Filtre anti-odeurs amovible | TS-0158420 | Tous les 12 mois | Saturation du filtre entraînant des émanations de graisses et d'odeurs désagréables en cuisson. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+9L+filtre+anti-odeurs&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tefal+Easy+Fry+Mega+9L+filtre+anti-odeurs&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment éliminer les odeurs tenaces de cuisson dans la cuve ?**
+  **R :** Placez un demi-citron dans le tiroir de 9L avec un fond d'eau, puis lancez un programme à 180°C pendant 10 minutes. Laissez agir avant de rincer à l'eau chaude.
+- **Q : Peut-on utiliser du papier cuisson jetable dans l'Easy Fry Mega ?**
+  **R :** Oui, à condition d'utiliser du papier sulfurisé perforé adapté et de toujours poser des aliments dessus pour éviter qu'il ne s'envole contre la résistance chauffante.
+- **Q : Comment nettoyer la résistance chauffante sans l'endommager ?**
+  **R :** Attendez que l'appareil soit froid, vaporisez un peu de vinaigre blanc ou de savon doux sur une éponge non abrasive, frottez délicatement puis essuyez avec un chiffon microfibre.
 
 ---

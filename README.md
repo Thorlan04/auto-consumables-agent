@@ -38,8 +38,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (87 Modèles Référencés)
-*Dernière synchronisation automatique : 2026-12-12 via GitHub Actions.*
+## 📋 Répertoire des Appareils Traités (89 Modèles Référencés)
+*Dernière synchronisation automatique : 2026-12-13 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
 |---|---|---|---|---|
@@ -130,6 +130,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Ninja Ninja Foodi Max DualZone AF450EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF450EU---Pièces--Entretien-12-12) | • [Plaques de cuisson antiadhésives de rechange](https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF450EU+plaque+crisper+bac+de+rechange&tag=autoconsom-21)<br>• [Lot de feuilles de cuisson en silicone compatibles](https://www.amazon.fr/s?k=accessoire+bac+silicone+Ninja+Foodi+AF450EU+double+zone&tag=autoconsom-21) |
 | **Ninja Ninja Foodi FlexDrawer AF500EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-flexdrawer-af500eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-FlexDrawer-AF500EU---Pièces--Entretien-12-12) | • [Plaques de cuisson antiadhésives Crisp](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisp+bac+antiadh%C3%A9sif&tag=autoconsom-21)<br>• [Séparateur de tiroir amovible](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+separateur+tiroir&tag=autoconsom-21) |
 | **Roborock Roborock S8 MaxV Ultra (SR8MV01)** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/roborock-s8-maxv-ultra-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Roborock-Roborock-S8-MaxV-Ultra-SR8MV01---Pièces--Entretien-12-12) | • [Filtre HEPA lavable](https://www.amazon.fr/s?k=Roborock+S8+MaxV+Ultra+filtre+HEPA+lavable+origine&tag=autoconsom-21)<br>• [Brosses principales DuoRoller en caoutchouc](https://www.amazon.fr/s?k=Roborock+S8+MaxV+Ultra+brosses+principales+DuoRoller+caoutchouc&tag=autoconsom-21) |
+| **Moulinex ClickChef (HF4FB110)** | Robots de Cuisine | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Moulinex-ClickChef-HF4FB110---Pièces--Entretien-12-13) | • [Joint d'étanchéité du bloc couteaux](https://www.amazon.fr/s?k=Moulinex+ClickChef+HF4FB110+joint+couteaux+MS-0698123&tag=autoconsom-21)<br>• [Bloc couteaux 4 lames inox](https://www.amazon.fr/s?k=Moulinex+ClickChef+HF4FB110+bloc+couteaux+d%27origine&tag=autoconsom-21) |
+| **Tefal Easy Fry Mega 9L (EY85580)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Tefal-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-13) | • [Plaque grill anti-adhésive amovible](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+9L+EY85580+plaque+grill+grille&tag=autoconsom-21)<br>• [Kit de patins en silicone pour grille](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+patins+silicone+grille+de+protection&tag=autoconsom-21) |
 
 ---
 
