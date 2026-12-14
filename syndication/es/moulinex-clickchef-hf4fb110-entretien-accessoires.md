@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-13"
+published_at: "2026-12-14"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

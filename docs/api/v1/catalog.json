@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-13T12:39:35.440090+00:00",
+  "generated_at": "2026-12-14T07:32:16.970810+00:00",
   "total_appliances": 89,
   "supported_languages": [
     "fr",
@@ -14457,7 +14457,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Moulinex-ClickChef-HF4FB110---Pièces--Entretien-12-13",
       "common_codes": [
         {
           "code": "Erreur E01 / Surchauffe",
@@ -14610,7 +14610,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Tefal-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-13",
       "common_codes": [
         {
           "code": "Message E1 / Erreur Sonde",

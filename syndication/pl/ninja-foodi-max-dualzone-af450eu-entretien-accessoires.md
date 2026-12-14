@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone AF450EU: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Ninja Ninja Foodi Max DualZone AF450EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html"
-published_at: "2026-12-13"
+published_at: "2026-12-14"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
