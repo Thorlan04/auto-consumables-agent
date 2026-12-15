@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-14"
+published_at: "2026-12-15"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

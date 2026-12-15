@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-14T07:32:15.804526+00:00",
-  "total_guides": 89,
+  "last_updated": "2026-12-15T09:50:34.551920+00:00",
+  "total_guides": 91,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -6116,6 +6116,138 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Tefal-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-13"
+    },
+    {
+      "slug": "philips-airfryer-na352-00-entretien-accessoires",
+      "title": "Entretien et Consommables Philips Airfryer Série 3000 Dual Zone NA352/00",
+      "brand": "Philips",
+      "model": "Airfryer Série 3000 Dual Zone NA352/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et consommables pour Philips Airfryer Série 3000 Dual Zone NA352/00. Paniers antiadhésifs, accessoires et nettoyage sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Panier clignotant",
+          "meaning": "Rappel de nettoyage après cuisson grasse ou utilisation prolongée.",
+          "solution": "Retirez les tiroirs et la grille amovible, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive."
+        },
+        {
+          "code": "Code E1 (Sonde thermique)",
+          "meaning": "La sonde de température détecte une anomalie ou un encrassement par projection de graisse.",
+          "solution": "Laissez refroidir l'appareil, débranchez-le et nettoyez délicatement la résistance supérieure avec une éponge humide non abrasive."
+        },
+        {
+          "code": "Absence de chauffe",
+          "meaning": "Les tiroirs double zone ne sont pas correctement enclenchés sur les micro-switchs de sécurité.",
+          "solution": "Retirez les deux tiroirs, vérifiez l'absence de résidus alimentaires dans les rails et réinsérez-les fermement jusqu'au clic."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille antiadhésive de rechange NA352",
+          "part_number": "Réf. constructeur adaptable Philips NA352",
+          "frequency": "Remplacement tous les 12 à 18 mois selon usure du revêtement",
+          "why_replace": "L'usure du revêtement antiadhésif entraîne l'adhérence des aliments et rend le nettoyage difficile.",
+          "search_keywords": "Philips Airfryer NA352 grille de rechange accessoire",
+          "affiliate_url": null
+        },
+        {
+          "name": "Papier cuisson jetable perforé pour Airfryer double bac",
+          "part_number": "Universel 21x14cm pour double zone",
+          "frequency": "À chaque utilisation (optionnel)",
+          "why_replace": "Évite les projections directes de graisse au fond du panier et simplifie le nettoyage quotidien.",
+          "search_keywords": "papier cuisson jetable Airfryer double bac NA352",
+          "affiliate_url": null
+        },
+        {
+          "name": "Lot de 2 pinces en silicone alimentaire",
+          "part_number": "Universel cuisine",
+          "frequency": "Remplacement en cas de déchirure",
+          "why_replace": "Permet de manipuler les aliments sans rayer le revêtement antiadhésif fragile des paniers.",
+          "search_keywords": "pince silicone alimentaire Airfryer anti-rayure",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les tiroirs double zone du Philips NA352/00 ?",
+          "answer": "Laissez tremper les tiroirs dans de l'eau chaude savonneuse pendant 10 minutes pour dissoudre les graisses, puis nettoyez avec une éponge douce sans grattoir."
+        },
+        {
+          "question": "Peut-on mettre les paniers du NA352/00 au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les grilles amovibles sont compatibles lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement antiadhésif."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson tenaces dans l'Airfryer ?",
+          "answer": "Placez un bol adapté rempli d'eau et de jus de citron dans l'appareil, puis faites chauffer 5 minutes à 180°C pour neutraliser les odeurs de graisses cuites."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Philips-Airfryer-Série-3000-Dual-Zone-NA35200---Pièces--Entretien-12-15"
+    },
+    {
+      "slug": "tineco-floor-one-stretch-s6-entretien-consommables",
+      "title": "Entretien et Consommables Tineco Floor One Stretch S6",
+      "brand": "Tineco",
+      "model": "Floor One Stretch S6",
+      "category": "Aspirateurs Laveurs",
+      "meta_description": "Guide d'entretien complet pour Tineco Floor One Stretch S6. Rouleau brosse, filtre HEPA, solution nettoyante et astuces anti-odeur sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant Réservoir d'eau usée plein (DWT)",
+          "meaning": "Le bac de récupération d'eau sale a atteint son niveau maximal ou le flotteur est bloqué.",
+          "solution": "Videz le bac d'eau usée, rincez le filtre à l'intérieur et vérifiez que le flotteur mobile oscille librement."
+        },
+        {
+          "code": "Voyant Rouleau bloqué / Erreur brosse",
+          "meaning": "Des cheveux ou des débris bloquent la rotation du rouleau microfibre ou du canal d'aspiration.",
+          "solution": "Retirez le couvercle de la brosse, extrayez le rouleau, enlevez les cheveux enroulés et lancez le cycle d'autonettoyage."
+        },
+        {
+          "code": "Alerte Filtre HEPA encrassé",
+          "meaning": "Le filtre à air est saturé de poussière fine, ce qui réduit la puissance d'aspiration et provoque des odeurs.",
+          "solution": "Retirez le filtre du bac, tapotez-le pour enlever les poussières, rincez-le à l'eau claire et séchez-le 24h avant réutilisation."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Rouleau brosse microfibre Tineco Stretch S6",
+          "part_number": "Réf. constructeur Tineco Stretch S6",
+          "frequency": "Remplacement tous les 4 à 6 mois",
+          "why_replace": "Un rouleau usé perd sa capacité d'absorption, laisse des traces au sol et peut générer des mauvaises odeurs.",
+          "search_keywords": "Tineco Floor One Stretch S6 rouleau brosse de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Filtre HEPA lavable Tineco Stretch S6",
+          "part_number": "Réf. constructeur Tineco Stretch S6 HEPA",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Un filtre encrassé ou lavé trop souvent finit par colmater et réduit drastiquement la puissance d'aspiration.",
+          "search_keywords": "Tineco Floor One Stretch S6 filtre HEPA de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Solution de nettoyage parfumée Tineco Floor Line",
+          "part_number": "Tineco Solution Détergente Concentrée 1L",
+          "frequency": "À chaque remplissage du bac d'eau propre (un bouchon par bac)",
+          "why_replace": "Garantit un nettoyage dégraissant optimal sans endommager les joints ni mousser excessivement dans le circuit.",
+          "search_keywords": "Tineco solution de nettoyage sol de rechange",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment éviter les mauvaises odeurs dans le Tineco Floor One Stretch S6 ?",
+          "answer": "Videz et rincez systématiquement le bac d'eau usée après chaque utilisation, retirez le rouleau pour le faire sécher à l'air libre et lancez l'autonettoyage sur sa base."
+        },
+        {
+          "question": "Le filtre HEPA du Tineco Stretch S6 peut-il être remis humide ?",
+          "answer": "Non, le filtre doit impérativement sécher à l'air libre pendant 24 heures minimum avant d'être replacé dans l'appareil pour éviter d'endommager le moteur."
+        },
+        {
+          "question": "Quelle quantité de produit nettoyant faut-il verser dans le réservoir ?",
+          "answer": "Utilisez exclusivement le bouchon doseur fourni (généralement un bouchon rempli jusqu'au trait) complété par de l'eau claire du robinet."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Tineco-Floor-One-Stretch-S6---Pièces--Entretien-12-15"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

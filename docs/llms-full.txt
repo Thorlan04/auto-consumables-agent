@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-14
-> Total appareils répertoriés : 89
+> Horodatage de génération : 2026-12-15
+> Total appareils répertoriés : 91
 
 ---
 
@@ -3600,5 +3600,85 @@
   **R :** Oui, à condition d'utiliser du papier sulfurisé perforé adapté et de toujours poser des aliments dessus pour éviter qu'il ne s'envole contre la résistance chauffante.
 - **Q : Comment nettoyer la résistance chauffante sans l'endommager ?**
   **R :** Attendez que l'appareil soit froid, vaporisez un peu de vinaigre blanc ou de savon doux sur une éponge non abrasive, frottez délicatement puis essuyez avec un chiffon microfibre.
+
+---
+
+## Philips Airfryer Série 3000 Dual Zone NA352/00
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-na352-00-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien et consommables pour Philips Airfryer Série 3000 Dual Zone NA352/00. Paniers antiadhésifs, accessoires et nettoyage sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Clean / Panier clignotant | Rappel de nettoyage après cuisson grasse ou utilisation prolongée. | Retirez les tiroirs et la grille amovible, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive. |
+| Code E1 (Sonde thermique) | La sonde de température détecte une anomalie ou un encrassement par projection de graisse. | Laissez refroidir l'appareil, débranchez-le et nettoyez délicatement la résistance supérieure avec une éponge humide non abrasive. |
+| Absence de chauffe | Les tiroirs double zone ne sont pas correctement enclenchés sur les micro-switchs de sécurité. | Retirez les deux tiroirs, vérifiez l'absence de résidus alimentaires dans les rails et réinsérez-les fermement jusqu'au clic. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Grille antiadhésive de rechange NA352 | Réf. constructeur adaptable Philips NA352 | Remplacement tous les 12 à 18 mois selon usure du revêtement | L'usure du revêtement antiadhésif entraîne l'adhérence des aliments et rend le nettoyage difficile. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21) |
+| Papier cuisson jetable perforé pour Airfryer double bac | Universel 21x14cm pour double zone | À chaque utilisation (optionnel) | Évite les projections directes de graisse au fond du panier et simplifie le nettoyage quotidien. | [Amazon.fr ↗](https://www.amazon.fr/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21) |
+| Lot de 2 pinces en silicone alimentaire | Universel cuisine | Remplacement en cas de déchirure | Permet de manipuler les aliments sans rayer le revêtement antiadhésif fragile des paniers. | [Amazon.fr ↗](https://www.amazon.fr/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les tiroirs double zone du Philips NA352/00 ?**
+  **R :** Laissez tremper les tiroirs dans de l'eau chaude savonneuse pendant 10 minutes pour dissoudre les graisses, puis nettoyez avec une éponge douce sans grattoir.
+- **Q : Peut-on mettre les paniers du NA352/00 au lave-vaisselle ?**
+  **R :** Oui, les tiroirs et les grilles amovibles sont compatibles lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement antiadhésif.
+- **Q : Comment éliminer les odeurs de cuisson tenaces dans l'Airfryer ?**
+  **R :** Placez un bol adapté rempli d'eau et de jus de citron dans l'appareil, puis faites chauffer 5 minutes à 180°C pour neutraliser les odeurs de graisses cuites.
+
+---
+
+## Tineco Floor One Stretch S6
+- **Catégorie :** Aspirateurs Laveurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/tineco-floor-one-stretch-s6-entretien-consommables.html
+- **Résumé d'Entretien :** Guide d'entretien complet pour Tineco Floor One Stretch S6. Rouleau brosse, filtre HEPA, solution nettoyante et astuces anti-odeur sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Réservoir d'eau usée plein (DWT) | Le bac de récupération d'eau sale a atteint son niveau maximal ou le flotteur est bloqué. | Videz le bac d'eau usée, rincez le filtre à l'intérieur et vérifiez que le flotteur mobile oscille librement. |
+| Voyant Rouleau bloqué / Erreur brosse | Des cheveux ou des débris bloquent la rotation du rouleau microfibre ou du canal d'aspiration. | Retirez le couvercle de la brosse, extrayez le rouleau, enlevez les cheveux enroulés et lancez le cycle d'autonettoyage. |
+| Alerte Filtre HEPA encrassé | Le filtre à air est saturé de poussière fine, ce qui réduit la puissance d'aspiration et provoque des odeurs. | Retirez le filtre du bac, tapotez-le pour enlever les poussières, rincez-le à l'eau claire et séchez-le 24h avant réutilisation. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Rouleau brosse microfibre Tineco Stretch S6 | Réf. constructeur Tineco Stretch S6 | Remplacement tous les 4 à 6 mois | Un rouleau usé perd sa capacité d'absorption, laisse des traces au sol et peut générer des mauvaises odeurs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21) |
+| Filtre HEPA lavable Tineco Stretch S6 | Réf. constructeur Tineco Stretch S6 HEPA | Remplacement tous les 6 mois | Un filtre encrassé ou lavé trop souvent finit par colmater et réduit drastiquement la puissance d'aspiration. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21) |
+| Solution de nettoyage parfumée Tineco Floor Line | Tineco Solution Détergente Concentrée 1L | À chaque remplissage du bac d'eau propre (un bouchon par bac) | Garantit un nettoyage dégraissant optimal sans endommager les joints ni mousser excessivement dans le circuit. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment éviter les mauvaises odeurs dans le Tineco Floor One Stretch S6 ?**
+  **R :** Videz et rincez systématiquement le bac d'eau usée après chaque utilisation, retirez le rouleau pour le faire sécher à l'air libre et lancez l'autonettoyage sur sa base.
+- **Q : Le filtre HEPA du Tineco Stretch S6 peut-il être remis humide ?**
+  **R :** Non, le filtre doit impérativement sécher à l'air libre pendant 24 heures minimum avant d'être replacé dans l'appareil pour éviter d'endommager le moteur.
+- **Q : Quelle quantité de produit nettoyant faut-il verser dans le réservoir ?**
+  **R :** Utilisez exclusivement le bouchon doseur fourni (généralement un bouchon rempli jusqu'au trait) complété par de l'eau claire du robinet.
 
 ---

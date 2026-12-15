@@ -2,7 +2,7 @@
 title: "Entretien Roborock S8 MaxV Ultra : Guide des filtres, brosses et sacs"
 description: "Guide d'entretien complet pour Roborock S8 MaxV Ultra. Références des brosses DuoRoller, filtres HEPA et sacs à poussière d'origine."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/roborock-s8-maxv-ultra-entretien-consommables.html"
-published_at: "2026-12-14"
+published_at: "2026-12-15"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

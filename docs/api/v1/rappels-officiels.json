@@ -1,9 +1,31 @@
 {
   "api_version": "1.0",
   "source": "RappelConso - République Française (data.economie.gouv.fr)",
-  "retrieved_at": "2026-12-14T07:32:16.970810+00:00",
+  "retrieved_at": "2026-12-15T09:50:35.436409+00:00",
   "total_recalls": 10,
   "recalls": [
+    {
+      "brand": "bose",
+      "model": "batterie pour système bose s1 pro et s1 pro +",
+      "category": "appareils électriques, électroménager",
+      "publication_date": "2026-12-14T14:42:14+00:00",
+      "reason": "les batteries s1 pro et s1 pro+ concernées (fournies avec les systèmes d'enceintes portables s1 pro et s1 pro+ et vendues séparément en tant qu'accessoires ou pièces de rechange) peuvent surchauffer et présenter un risque d'incendie.",
+      "risks": "incendie",
+      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24391/interne",
+      "safe_replacement_search": "appareils électriques, électroménager bose certifie conforme sans danger",
+      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+bose+certifie+conforme+sans+danger&tag=autoconsom-21"
+    },
+    {
+      "brand": "formula baby",
+      "model": "441056",
+      "category": "appareils électriques, électroménager",
+      "publication_date": "2026-12-14T08:51:35+00:00",
+      "reason": "défaut de résistance mécanique de l'enveloppe de protection pouvant entraîner un risque de choc électrique",
+      "risks": "choc électrique",
+      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24370/interne",
+      "safe_replacement_search": "appareils électriques, électroménager formula baby certifie conforme sans danger",
+      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+formula+baby+certifie+conforme+sans+danger&tag=autoconsom-21"
+    },
     {
       "brand": "facom",
       "model": "at5.5x150",
@@ -89,28 +111,6 @@
       "reason": "le produit présente un défaut de fabrication pouvant entraîner la rupture du verre après installation. ce risque survient lorsque le serrage appliqué lors du montage dépasse le niveau recommandé.",
       "risks": "blessures",
       "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24057/interne",
-      "safe_replacement_search": "appareils électriques, électroménager eglo certifie conforme sans danger",
-      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+eglo+certifie+conforme+sans+danger&tag=autoconsom-21"
-    },
-    {
-      "brand": "kryolights",
-      "model": "référence zx-8736-675 n° lot 188766",
-      "category": "appareils électriques, électroménager",
-      "publication_date": "2026-11-04T15:33:35+00:00",
-      "reason": "puissance du pointeur laser correspondant à la classe 3r, supérieure à la classe 1 indiquée sur le produit. cette situation peut entraîner un risque de lésions oculaires et d'éblouissement pouvant provoquer un accident.",
-      "risks": "dommage à la vue",
-      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23990/interne",
-      "safe_replacement_search": "appareils électriques, électroménager kryolights certifie conforme sans danger",
-      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+kryolights+certifie+conforme+sans+danger&tag=autoconsom-21"
-    },
-    {
-      "brand": "eglo",
-      "model": "301303 - mandroni ambre¤301304 - mandroni noir fume¤301305 - mandroni vert",
-      "category": "appareils électriques, électroménager",
-      "publication_date": "2026-11-04T13:27:52+00:00",
-      "reason": "le produit présente un défaut de fabrication pouvant entraîner la rupture du verre après installation. ce risque survient lorsque le serrage appliqué lors du montage dépasse le niveau recommandé.",
-      "risks": "blessures",
-      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/23998/interne",
       "safe_replacement_search": "appareils électriques, électroménager eglo certifie conforme sans danger",
       "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+eglo+certifie+conforme+sans+danger&tag=autoconsom-21"
     }

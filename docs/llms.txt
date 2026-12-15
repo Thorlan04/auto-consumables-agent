@@ -44,6 +44,7 @@
 - [Kärcher FC 7 Cordless (1.055-700.0)](https://thorlan04.github.io/auto-consumables-agent/guides/karcher-fc7-cordless-1055-700-0-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Shark HydroVac Cordless Pro XL (WD210EU)](https://thorlan04.github.io/auto-consumables-agent/guides/shark-hydrovac-cordless-pro-xl-wd210eu-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Rowenta X-Force Flex 14.60 (RH9958WO)](https://thorlan04.github.io/auto-consumables-agent/guides/rowenta-x-force-flex-14-60-rh9958wo-entretien-filtre.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Tineco Floor One Stretch S6](https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ### Centrales Vapeur
 - [Calor Pro Express Ultimate GV9720C0](https://thorlan04.github.io/auto-consumables-agent/guides/calor-pro-express-ultimate-gv9720c0-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
@@ -72,6 +73,7 @@
 - [Ninja Ninja Foodi Max DualZone AF450EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Ninja Ninja Foodi FlexDrawer AF500EU](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-flexdrawer-af500eu-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 - [Tefal Easy Fry Mega 9L (EY85580)](https://thorlan04.github.io/auto-consumables-agent/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
+- [Philips Airfryer Série 3000 Dual Zone NA352/00](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na352-00-entretien-accessoires.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.
 
 ### Machines à Café à Grains
 - [De'Longhi Magnifica S (ECAM 22.110.B / 22.110.SB)](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-magnifica-s-entretien-consommables.html): Pièces d'usure certifiées, filtres, joints et codes de diagnostic.

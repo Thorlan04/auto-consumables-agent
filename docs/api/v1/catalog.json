@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-14T07:32:16.970810+00:00",
-  "total_appliances": 89,
+  "generated_at": "2026-12-15T09:50:35.436409+00:00",
+  "total_appliances": 91,
   "supported_languages": [
     "fr",
     "en",
@@ -14738,6 +14738,312 @@
         {
           "question": "Comment nettoyer la résistance chauffante sans l'endommager ?",
           "answer": "Attendez que l'appareil soit froid, vaporisez un peu de vinaigre blanc ou de savon doux sur une éponge non abrasive, frottez délicatement puis essuyez avec un chiffon microfibre."
+        }
+      ]
+    },
+    {
+      "slug": "philips-airfryer-na352-00-entretien-accessoires",
+      "brand": "Philips",
+      "model": "Airfryer Série 3000 Dual Zone NA352/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et consommables pour Philips Airfryer Série 3000 Dual Zone NA352/00. Paniers antiadhésifs, accessoires et nettoyage sans outil.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-na352-00-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-na352-00-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Panier clignotant",
+          "meaning": "Rappel de nettoyage après cuisson grasse ou utilisation prolongée.",
+          "solution": "Retirez les tiroirs et la grille amovible, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive."
+        },
+        {
+          "code": "Code E1 (Sonde thermique)",
+          "meaning": "La sonde de température détecte une anomalie ou un encrassement par projection de graisse.",
+          "solution": "Laissez refroidir l'appareil, débranchez-le et nettoyez délicatement la résistance supérieure avec une éponge humide non abrasive."
+        },
+        {
+          "code": "Absence de chauffe",
+          "meaning": "Les tiroirs double zone ne sont pas correctement enclenchés sur les micro-switchs de sécurité.",
+          "solution": "Retirez les deux tiroirs, vérifiez l'absence de résidus alimentaires dans les rails et réinsérez-les fermement jusqu'au clic."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille antiadhésive de rechange NA352",
+          "part_number": "Réf. constructeur adaptable Philips NA352",
+          "frequency": "Remplacement tous les 12 à 18 mois selon usure du revêtement",
+          "why_replace": "L'usure du revêtement antiadhésif entraîne l'adhérence des aliments et rend le nettoyage difficile.",
+          "search_keywords": "Philips Airfryer NA352 grille de rechange accessoire",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Papier cuisson jetable perforé pour Airfryer double bac",
+          "part_number": "Universel 21x14cm pour double zone",
+          "frequency": "À chaque utilisation (optionnel)",
+          "why_replace": "Évite les projections directes de graisse au fond du panier et simplifie le nettoyage quotidien.",
+          "search_keywords": "papier cuisson jetable Airfryer double bac NA352",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Lot de 2 pinces en silicone alimentaire",
+          "part_number": "Universel cuisine",
+          "frequency": "Remplacement en cas de déchirure",
+          "why_replace": "Permet de manipuler les aliments sans rayer le revêtement antiadhésif fragile des paniers.",
+          "search_keywords": "pince silicone alimentaire Airfryer anti-rayure",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=pince+silicone+alimentaire+Airfryer+anti-rayure&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les tiroirs double zone du Philips NA352/00 ?",
+          "answer": "Laissez tremper les tiroirs dans de l'eau chaude savonneuse pendant 10 minutes pour dissoudre les graisses, puis nettoyez avec une éponge douce sans grattoir."
+        },
+        {
+          "question": "Peut-on mettre les paniers du NA352/00 au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les grilles amovibles sont compatibles lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement antiadhésif."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson tenaces dans l'Airfryer ?",
+          "answer": "Placez un bol adapté rempli d'eau et de jus de citron dans l'appareil, puis faites chauffer 5 minutes à 180°C pour neutraliser les odeurs de graisses cuites."
+        }
+      ]
+    },
+    {
+      "slug": "tineco-floor-one-stretch-s6-entretien-consommables",
+      "brand": "Tineco",
+      "model": "Floor One Stretch S6",
+      "category": "Aspirateurs Laveurs",
+      "meta_description": "Guide d'entretien complet pour Tineco Floor One Stretch S6. Rouleau brosse, filtre HEPA, solution nettoyante et astuces anti-odeur sans outil.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/tineco-floor-one-stretch-s6-entretien-consommables.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/tineco-floor-one-stretch-s6-entretien-consommables.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Réservoir d'eau usée plein (DWT)",
+          "meaning": "Le bac de récupération d'eau sale a atteint son niveau maximal ou le flotteur est bloqué.",
+          "solution": "Videz le bac d'eau usée, rincez le filtre à l'intérieur et vérifiez que le flotteur mobile oscille librement."
+        },
+        {
+          "code": "Voyant Rouleau bloqué / Erreur brosse",
+          "meaning": "Des cheveux ou des débris bloquent la rotation du rouleau microfibre ou du canal d'aspiration.",
+          "solution": "Retirez le couvercle de la brosse, extrayez le rouleau, enlevez les cheveux enroulés et lancez le cycle d'autonettoyage."
+        },
+        {
+          "code": "Alerte Filtre HEPA encrassé",
+          "meaning": "Le filtre à air est saturé de poussière fine, ce qui réduit la puissance d'aspiration et provoque des odeurs.",
+          "solution": "Retirez le filtre du bac, tapotez-le pour enlever les poussières, rincez-le à l'eau claire et séchez-le 24h avant réutilisation."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Rouleau brosse microfibre Tineco Stretch S6",
+          "part_number": "Réf. constructeur Tineco Stretch S6",
+          "frequency": "Remplacement tous les 4 à 6 mois",
+          "why_replace": "Un rouleau usé perd sa capacité d'absorption, laisse des traces au sol et peut générer des mauvaises odeurs.",
+          "search_keywords": "Tineco Floor One Stretch S6 rouleau brosse de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Filtre HEPA lavable Tineco Stretch S6",
+          "part_number": "Réf. constructeur Tineco Stretch S6 HEPA",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Un filtre encrassé ou lavé trop souvent finit par colmater et réduit drastiquement la puissance d'aspiration.",
+          "search_keywords": "Tineco Floor One Stretch S6 filtre HEPA de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Solution de nettoyage parfumée Tineco Floor Line",
+          "part_number": "Tineco Solution Détergente Concentrée 1L",
+          "frequency": "À chaque remplissage du bac d'eau propre (un bouchon par bac)",
+          "why_replace": "Garantit un nettoyage dégraissant optimal sans endommager les joints ni mousser excessivement dans le circuit.",
+          "search_keywords": "Tineco solution de nettoyage sol de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Tineco+solution+de+nettoyage+sol+de+rechange&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment éviter les mauvaises odeurs dans le Tineco Floor One Stretch S6 ?",
+          "answer": "Videz et rincez systématiquement le bac d'eau usée après chaque utilisation, retirez le rouleau pour le faire sécher à l'air libre et lancez l'autonettoyage sur sa base."
+        },
+        {
+          "question": "Le filtre HEPA du Tineco Stretch S6 peut-il être remis humide ?",
+          "answer": "Non, le filtre doit impérativement sécher à l'air libre pendant 24 heures minimum avant d'être replacé dans l'appareil pour éviter d'endommager le moteur."
+        },
+        {
+          "question": "Quelle quantité de produit nettoyant faut-il verser dans le réservoir ?",
+          "answer": "Utilisez exclusivement le bouchon doseur fourni (généralement un bouchon rempli jusqu'au trait) complété par de l'eau claire du robinet."
         }
       ]
     }

@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-14"
+published_at: "2026-12-15"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
