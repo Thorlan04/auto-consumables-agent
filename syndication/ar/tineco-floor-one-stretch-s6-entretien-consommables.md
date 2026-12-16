@@ -2,7 +2,7 @@
 title: "Tineco Floor One Stretch S6: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Tineco Floor One Stretch S6."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/tineco-floor-one-stretch-s6-entretien-consommables.html"
-published_at: "2026-12-15"
+published_at: "2026-12-16"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

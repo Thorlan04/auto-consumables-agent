@@ -38,8 +38,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (91 Modèles Référencés)
-*Dernière synchronisation automatique : 2026-12-15 via GitHub Actions.*
+## 📋 Répertoire des Appareils Traités (93 Modèles Référencés)
+*Dernière synchronisation automatique : 2026-12-16 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
 |---|---|---|---|---|
@@ -134,6 +134,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Tefal Easy Fry Mega 9L (EY85580)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Tefal-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-13) | • [Plaque grill anti-adhésive amovible](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+9L+EY85580+plaque+grill+grille&tag=autoconsom-21)<br>• [Kit de patins en silicone pour grille](https://www.amazon.fr/s?k=Tefal+Easy+Fry+Mega+patins+silicone+grille+de+protection&tag=autoconsom-21) |
 | **Philips Airfryer Série 3000 Dual Zone NA352/00** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na352-00-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Airfryer-Série-3000-Dual-Zone-NA35200---Pièces--Entretien-12-15) | • [Grille antiadhésive de rechange NA352](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+de+rechange+accessoire&tag=autoconsom-21)<br>• [Papier cuisson jetable perforé pour Airfryer double bac](https://www.amazon.fr/s?k=papier+cuisson+jetable+Airfryer+double+bac+NA352&tag=autoconsom-21) |
 | **Tineco Floor One Stretch S6** | Aspirateurs Laveurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Tineco-Floor-One-Stretch-S6---Pièces--Entretien-12-15) | • [Rouleau brosse microfibre Tineco Stretch S6](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+rouleau+brosse+de+rechange&tag=autoconsom-21)<br>• [Filtre HEPA lavable Tineco Stretch S6](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+filtre+HEPA+de+rechange&tag=autoconsom-21) |
+| **Ninja Ninja Foodi DualZone AF400EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af400eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-DualZone-AF400EU---Pièces--Entretien-12-16) | • [Plaques de cuisson antiadhésives de remplacement](https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF400EU+plaque+crisp+bac+de+remplacement+antiadh%C3%A9sif&tag=autoconsom-21)<br>• [Paniers tiroirs complets 9,5L](https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF400EU+tiroir+bac+panier+de+rechange&tag=autoconsom-21) |
+| **Philips Philips Série 3200 LatteGo EP2231/40** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Philips-Série-3200-LatteGo-EP223140---Pièces--Entretien-12-16) | • [Filtre à eau AquaClean](https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+anti-tartre+cafetiere&tag=autoconsom-21)<br>• [Solution de détartrage Philips](https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+detartrant+machine+a+cafe&tag=autoconsom-21) |
 
 ---
 

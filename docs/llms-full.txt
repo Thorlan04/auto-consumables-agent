@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-15
-> Total appareils répertoriés : 91
+> Horodatage de génération : 2026-12-16
+> Total appareils répertoriés : 93
 
 ---
 
@@ -3680,5 +3680,86 @@
   **R :** Non, le filtre doit impérativement sécher à l'air libre pendant 24 heures minimum avant d'être replacé dans l'appareil pour éviter d'endommager le moteur.
 - **Q : Quelle quantité de produit nettoyant faut-il verser dans le réservoir ?**
   **R :** Utilisez exclusivement le bouchon doseur fourni (généralement un bouchon rempli jusqu'au trait) complété par de l'eau claire du robinet.
+
+---
+
+## Ninja Ninja Foodi DualZone AF400EU
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-af400eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Maximisez la durée de vie de votre friteuse Ninja AF400EU : découvrez les bacs, plaques antiadhésives officielles, codes erreurs et conseils d'entretien.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| HOT | L'appareil est encore chaud après utilisation et la ventilation de refroidissement fonctionne. | Attendez que l'affichage indique OFF ou débranchez l'appareil après complet refroidissement avant de nettoyer. |
+| E01 | Erreur de sonde thermique ou surchauffe détectée dans l'un des compartiments. | Débranchez l'appareil pendant 10 minutes, vérifiez qu'aucun résidu d'aliment ne bloque les résistances, puis relancez. |
+| PrE | Phase de préchauffage en cours avant la cuisson programmée. | Aucune action requise. L'appareil bipera et lancera la cuisson automatiquement dès que la température sera atteinte. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaques de cuisson antiadhésives de remplacement | Réf. constructeur adaptable Ninja AF400-PLATE | Tous les 12 à 18 mois selon l'usure du revêtement | Un revêtement écaillé entraîne l'adhésion des aliments et complique le nettoyage des bacs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF400EU+plaque+crisp+bac+de+remplacement+antiadh%C3%A9sif&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF400EU+plaque+crisp+bac+de+remplacement+antiadh%C3%A9sif&tag=autoconsom-21) |
+| Paniers tiroirs complets 9,5L | Réf. constructeur adaptable Ninja AF400-DRAWER | En cas de choc thermique ou de fissure du plastique | Une fissure compromet l'étanchéité à l'air chaud et réduit l'efficacité de cuisson. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+DualZone+AF400EU+tiroir+bac+panier+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+DualZone+AF400EU+tiroir+bac+panier+de+rechange&tag=autoconsom-21) |
+| Spray de nettoyage doux biodégradable pour Air Fryer | Réf. universelle cuisine sans résidu | Utilisation après chaque cuisson | L'accumulation de graisses carbonisées produit des fumées désagréables et altère le goût. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Spray+nettoyant+d%C3%A9graissant+doux+Ninja+Air+Fryer+sans+r%C3%A9sidu&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Spray+nettoyant+d%C3%A9graissant+doux+Ninja+Air+Fryer+sans+r%C3%A9sidu&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les plaques crisp de mon AF400EU ?**
+  **R :** Laissez-les tremper dans de l'eau chaude savonneuse pendant 15 minutes, puis frottez délicatement avec une éponge non abrasive. Évitez absolument les tampons à récurer métalliques.
+- **Q : Puis-je passer les tiroirs au lave-vaisselle ?**
+  **R :** Oui, les tiroirs et les plaques sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge considérablement la durée de vie du revêtement antiadhésif.
+- **Q : Comment éliminer les odeurs persistantes de cuisson ?**
+  **R :** Placez un bol résistant à la chaleur rempli d'eau et de jus de citron dans les tiroirs, puis lancez un programme à 200°C pendant 5 minutes.
+
+---
+
+## Philips Philips Série 3200 LatteGo EP2231/40
+- **Catégorie :** Machines à Café à Grains
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html
+- **Résumé d'Entretien :** Guide d'entretien complet pour Philips EP2231/40 : filtres AquaClean CA6903/10, pastilles de détartrage, codes voyants et nettoyage du système LatteGo.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Détartrage fixe (Calc/Clean) | La machine a accumulé du tartre et nécessite un cycle de détartrage complet pour éviter la panne. | Lancez immédiatement le programme Calc/Clean avec le détartrant Philips CA6700 en suivant les instructions de l'écran. |
+| Voyant Alerte Filtre AquaClean clignotant | Le filtre à eau est saturé ou doit être remplacé pour garantir la pureté du café. | Remplacez le filtre AquaClean et réinitialisez le compteur via le menu de la machine. |
+| Voyant Bac à marc alloué / fixe | Le bac à marc de café est plein ou a été retiré trop longtemps hors de l'appareil. | Videz complètement le bac à marc tiroir de la machine en vous assurant qu'elle est sous tension lors de la manipulation. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre à eau AquaClean | CA6903/10 | Tous les 3 mois | Élimine le calcaire et purifie l'eau pour préserver les arômes du café et éviter les pannes de pompe. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+anti-tartre+cafetiere&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+anti-tartre+cafetiere&tag=autoconsom-21) |
+| Solution de détartrage Philips | CA6700/10 | Tous les 2 à 3 mois selon la dureté de l'eau | Dissout efficacement les dépôts calcaires accumulés dans le circuit hydraulique haute pression. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+detartrant+machine+a+cafe&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+CA6700%2F10+liquide+detartrant+machine+a+cafe&tag=autoconsom-21) |
+| Pastilles de dégraissage du groupe infuseur | CA6704/10 | Une fois par mois | Éliminent les résidus d'huiles de café incrustés dans le groupe percolateur pour garder un café savoureux. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+CA6704%2F10+pastilles+de+nettoyage+huile+de+cafe&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+CA6704%2F10+pastilles+de+nettoyage+huile+de+cafe&tag=autoconsom-21) |
+| Graisse silicone pour groupe infuseur | HD5061/01 | Tous les 6 mois | Lubrifie les mécanismes mobiles du groupe pour assurer une extraction fluide et sans à-coup. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+HD5061%2F01+graisse+silicone+lubrifiante+groupe+cafe&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+HD5061%2F01+graisse+silicone+lubrifiante+groupe+cafe&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : À quelle fréquence dois-je nettoyer le groupe infuseur de la Philips EP2231/40 ?**
+  **R :** Retirez et rincez le groupe infuseur sous l'eau tiède chaque semaine sans utiliser de produit vaisselle, puis graissez les joints tous les 6 mois.
+- **Q : Comment nettoyer le système à lait LatteGo ?**
+  **R :** Le système LatteGo se compose de seulement 2 pièces sans tube caché. Il se démonte en un geste et se nettoie en 10 secondes sous l'eau du robinet ou au lave-vaisselle.
+- **Q : Puis-je utiliser de l'eau du robinet sans filtre AquaClean ?**
+  **R :** Oui, mais vous devrez effectuer des cycles de détartrage beaucoup plus fréquents (tous les mois selon la dureté locale de l'eau) pour éviter l'entartrage de la chaudière.
 
 ---
