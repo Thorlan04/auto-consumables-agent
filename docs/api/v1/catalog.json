@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-17T05:17:40.677148+00:00",
+  "generated_at": "2026-12-17T12:41:33.606587+00:00",
   "total_appliances": 94,
   "supported_languages": [
     "fr",
@@ -15407,7 +15407,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20---Pièces--Entretien-12-17",
       "common_codes": [
         {
           "code": "Erreur 1 : Capteur LDS bloqué",
