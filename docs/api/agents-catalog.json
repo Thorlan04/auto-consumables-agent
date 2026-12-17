@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-17T12:41:33.606587+00:00",
-  "total_appliances": 94,
+  "generated_at": "2026-12-17T21:54:53.801923+00:00",
+  "total_appliances": 95,
   "supported_languages": [
     "fr",
     "en",
@@ -15567,6 +15567,159 @@
         {
           "question": "Le robot refuse de se recharger sur sa station, que faire ?",
           "answer": "Nettoyez les contacts de charge dorés situés sous le robot et sur la station à l'aide d'un chiffon sec pour enlever la fine couche de poussière."
+        }
+      ]
+    },
+    {
+      "slug": "moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires",
+      "brand": "Moulinex",
+      "model": "Easy Fry Mega 9L (EY85580)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien, pièces d'usure et accessoires pour friteuse sans huile Moulinex Easy Fry Mega 9L EY85580. Conseils et nettoyage sans outil.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Panier Ouvert",
+          "meaning": "Le tiroir de cuisson 9L n'est pas correctement enclenché dans son logement.",
+          "solution": "Retirez le bac, vérifiez qu'aucun résidu alimentaire ne bloque les rails, puis réinsérez-le fermement jusqu'au clic."
+        },
+        {
+          "code": "Alerte Nettoyage / Graisse",
+          "meaning": "Accumulation de graisses sur la résistance ou dans le fond du tiroir provoquant de petites fumées.",
+          "solution": "Laissez refroidir l'appareil, retirez la grille anti-adhésive amovible et nettoyez-la avec une éponge douce et du liquide vaisselle."
+        },
+        {
+          "code": "Code E01 / Erreur Sonde",
+          "meaning": "Problème de lecture de la température interne lié à un encrassement du thermostat.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes, puis nettoyez délicatement la zone de la sonde avec un chiffon sec et non pelucheux."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille de cuisson amovible anti-adhésive",
+          "part_number": "Réf. constructeur adaptable EY855",
+          "frequency": "Remplacement tous les 12 à 18 mois en cas de rayures",
+          "why_replace": "L'usure du revêtement anti-adhésif provoque l'attachement des aliments et rend le nettoyage difficile.",
+          "search_keywords": "Moulinex Easy Fry Mega 9L EY85580 grille de cuisson amovible",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Lot de feuilles de cuisson jetables en papier sulfurisé",
+          "part_number": "Réf. universelle Air Fryer 9L",
+          "frequency": "À chaque utilisation selon besoin",
+          "why_replace": "Évite l'encrassement direct du panier et prolonge la durée de vie du revêtement principal.",
+          "search_keywords": "Moulinex Easy Fry Mega 9L papier sulfurisé jetable air fryer",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Spray nettoyant dégraissant doux pour surfaces alimentaires",
+          "part_number": "Réf. universelle entretien cuisine",
+          "frequency": "Utilisation hebdomadaire",
+          "why_replace": "Élimine les films gras incrustés sans agresser les parois intérieures de la friteuse.",
+          "search_keywords": "spray nettoyant dégraissant air fryer moulinex",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=spray+nettoyant+d%C3%A9graissant+air+fryer+moulinex&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement la cuve de 9L sans abîmer le revêtement ?",
+          "answer": "Utilisez uniquement le côté doux d'une éponge, de l'eau tiède et du liquide vaisselle. Évitez absolument les tampons à récurer métalliques."
+        },
+        {
+          "question": "Puis-je passer la grille amovible au lave-vaisselle ?",
+          "answer": "Oui, la grille amovible passe au lave-vaisselle, mais un lavage à la main prolonge considérablement la durée de vie de son revêtement anti-adhésif."
+        },
+        {
+          "question": "Que faire si de la fumée blanche s'échappe de l'appareil pendant la cuisson ?",
+          "answer": "Cela provient généralement d'un excès de graisse accumulée au fond du tiroir après la cuisson d'aliments riches en lipides. Nettoyez soigneusement le bac après chaque utilisation."
         }
       ]
     }
