@@ -2,7 +2,7 @@
 title: "Philips Airfryer Série 3000 Dual Zone NA352/00: Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Philips Airfryer Série 3000 Dual Zone NA352/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-na352-00-entretien-accessoires.html"
-published_at: "2026-12-16"
+published_at: "2026-12-17"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

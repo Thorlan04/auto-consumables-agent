@@ -2,7 +2,7 @@
 title: "Tineco Floor One Stretch S6: Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Tineco Floor One Stretch S6."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/tineco-floor-one-stretch-s6-entretien-consommables.html"
-published_at: "2026-12-16"
+published_at: "2026-12-17"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Entretien Ninja Foodi Max DualZone AF450EU : Guide des Consommables"
 description: "Guide d'entretien pour Ninja Foodi Max DualZone AF450EU. Retrouvez les bacs, plaques antiadhésives et conseils de nettoyage sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html"
-published_at: "2026-12-16"
+published_at: "2026-12-17"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

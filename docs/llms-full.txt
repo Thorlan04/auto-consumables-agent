@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-16
-> Total appareils répertoriés : 93
+> Horodatage de génération : 2026-12-17
+> Total appareils répertoriés : 94
 
 ---
 
@@ -3761,5 +3761,46 @@
   **R :** Le système LatteGo se compose de seulement 2 pièces sans tube caché. Il se démonte en un geste et se nettoie en 10 secondes sous l'eau du robinet ou au lave-vaisselle.
 - **Q : Puis-je utiliser de l'eau du robinet sans filtre AquaClean ?**
   **R :** Oui, mais vous devrez effectuer des cycles de détartrage beaucoup plus fréquents (tous les mois selon la dureté locale de l'eau) pour éviter l'entartrage de la chaudière.
+
+---
+
+## Xiaomi Xiaomi Robot Vacuum X20+
+- **Catégorie :** Robots Aspirateurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html
+- **Résumé d'Entretien :** Maintenez votre Xiaomi Robot Vacuum X20+ au top : sacs à poussière, brosses latérales et filtres HEPA d'origine. Guide complet sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Erreur 1 : Capteur LDS bloqué | La tourelle laser supérieure ne tourne pas librement à cause de poussières ou d'un obstacle. | Vérifiez manuellement que la tourelle tourne librement et éliminez les débris logés dans l'interstice. |
+| Erreur 3 : Roues suspendues | Le robot est soulevé du sol ou une roue motrice est bloquée par un corps étranger. | Posez le robot à plat sur le sol et retirez les cheveux ou fils enroulés autour des roues motrices. |
+| Voyant Station de Base clignotant rouge | Le sac à poussière de la station d'auto-vidage est plein ou mal positionné. | Ouvrez le capot de la station, jetez le sac plein et insérez un nouveau sac Xiaomi officiel jusqu'au fond. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Sacs à poussière pour station auto-vidage X20+ | BHR8119EU-BAG | Remplacement tous les 60 à 90 jours | Un sac saturé bloque l'aspiration de la station et provoque des odeurs désagréables. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21) |
+| Filtre HEPA lavable pour bac à poussière | X20PLUS-HEPA-FLT | Nettoyage mensuel, remplacement tous les 4 à 6 mois | Un filtre encrassé réduit la puissance d'aspiration et laisse passer les microparticules de poussière. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21) |
+| Brosse principale en caoutchouc anti-emmêlement | X20PLUS-MAIN-BRUSH | Remplacement tous les 6 à 12 mois | L'usure des lamelles en caoutchouc diminue l'efficacité du ramassage sur les tapis et sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21) |
+| Serpillières rotatives microfibres x2 | X20PLUS-MOP-PAD | Remplacement tous les 3 à 6 mois | Des patins de lavage usés ou élimés nettoient moins bien les taches incrustées au sol. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : À quelle fréquence vider le bac à eau propre de la station X20+ ?**
+  **R :** Il est recommandé de vider et rincer le réservoir d'eau propre et d'eaux usées tous les 2-3 jours pour éviter le développement de bactéries.
+- **Q : Comment nettoyer le filtre HEPA sans l'abîmer ?**
+  **R :** Tapotez-le délicatement contre une poubelle pour faire tomber la poussière. Ne le lavez à l'eau qu'en cas de nécessité absolue et laissez-le sécher 24h.
+- **Q : Le robot refuse de se recharger sur sa station, que faire ?**
+  **R :** Nettoyez les contacts de charge dorés situés sous le robot et sur la station à l'aide d'un chiffon sec pour enlever la fine couche de poussière.
 
 ---

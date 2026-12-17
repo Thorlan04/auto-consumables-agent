@@ -2,7 +2,7 @@
 title: "Roborock Roborock S8 MaxV Ultra (SR8MV01): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Roborock Roborock S8 MaxV Ultra (SR8MV01)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/roborock-s8-maxv-ultra-entretien-consommables.html"
-published_at: "2026-12-16"
+published_at: "2026-12-17"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

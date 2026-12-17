@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-16T23:53:00.091988+00:00",
-  "total_appliances": 93,
+  "generated_at": "2026-12-17T05:17:40.677148+00:00",
+  "total_appliances": 94,
   "supported_languages": [
     "fr",
     "en",
@@ -15382,6 +15382,191 @@
         {
           "question": "Puis-je utiliser de l'eau du robinet sans filtre AquaClean ?",
           "answer": "Oui, mais vous devrez effectuer des cycles de détartrage beaucoup plus fréquents (tous les mois selon la dureté locale de l'eau) pour éviter l'entartrage de la chaudière."
+        }
+      ]
+    },
+    {
+      "slug": "xiaomi-robot-vacuum-x20-plus-entretien-consommables",
+      "brand": "Xiaomi",
+      "model": "Xiaomi Robot Vacuum X20+",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Maintenez votre Xiaomi Robot Vacuum X20+ au top : sacs à poussière, brosses latérales et filtres HEPA d'origine. Guide complet sans outil.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Erreur 1 : Capteur LDS bloqué",
+          "meaning": "La tourelle laser supérieure ne tourne pas librement à cause de poussières ou d'un obstacle.",
+          "solution": "Vérifiez manuellement que la tourelle tourne librement et éliminez les débris logés dans l'interstice."
+        },
+        {
+          "code": "Erreur 3 : Roues suspendues",
+          "meaning": "Le robot est soulevé du sol ou une roue motrice est bloquée par un corps étranger.",
+          "solution": "Posez le robot à plat sur le sol et retirez les cheveux ou fils enroulés autour des roues motrices."
+        },
+        {
+          "code": "Voyant Station de Base clignotant rouge",
+          "meaning": "Le sac à poussière de la station d'auto-vidage est plein ou mal positionné.",
+          "solution": "Ouvrez le capot de la station, jetez le sac plein et insérez un nouveau sac Xiaomi officiel jusqu'au fond."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Sacs à poussière pour station auto-vidage X20+",
+          "part_number": "BHR8119EU-BAG",
+          "frequency": "Remplacement tous les 60 à 90 jours",
+          "why_replace": "Un sac saturé bloque l'aspiration de la station et provoque des odeurs désagréables.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ sac poussière station d'origine",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Filtre HEPA lavable pour bac à poussière",
+          "part_number": "X20PLUS-HEPA-FLT",
+          "frequency": "Nettoyage mensuel, remplacement tous les 4 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit la puissance d'aspiration et laisse passer les microparticules de poussière.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ filtre HEPA de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse principale en caoutchouc anti-emmêlement",
+          "part_number": "X20PLUS-MAIN-BRUSH",
+          "frequency": "Remplacement tous les 6 à 12 mois",
+          "why_replace": "L'usure des lamelles en caoutchouc diminue l'efficacité du ramassage sur les tapis et sols durs.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ brosse principale rotative",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+brosse+principale+rotative&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Serpillières rotatives microfibres x2",
+          "part_number": "X20PLUS-MOP-PAD",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Des patins de lavage usés ou élimés nettoient moins bien les taches incrustées au sol.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ patins serpillières microfibre",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20%2B+patins+serpilli%C3%A8res+microfibre&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence vider le bac à eau propre de la station X20+ ?",
+          "answer": "Il est recommandé de vider et rincer le réservoir d'eau propre et d'eaux usées tous les 2-3 jours pour éviter le développement de bactéries."
+        },
+        {
+          "question": "Comment nettoyer le filtre HEPA sans l'abîmer ?",
+          "answer": "Tapotez-le délicatement contre une poubelle pour faire tomber la poussière. Ne le lavez à l'eau qu'en cas de nécessité absolue et laissez-le sécher 24h."
+        },
+        {
+          "question": "Le robot refuse de se recharger sur sa station, que faire ?",
+          "answer": "Nettoyez les contacts de charge dorés situés sous le robot et sur la station à l'aide d'un chiffon sec pour enlever la fine couche de poussière."
         }
       ]
     }

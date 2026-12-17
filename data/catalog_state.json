@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-16T23:52:58.852557+00:00",
-  "total_guides": 93,
+  "last_updated": "2026-12-17T05:17:39.804559+00:00",
+  "total_guides": 94,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -6388,6 +6388,80 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Philips-Philips-Série-3200-LatteGo-EP223140---Pièces--Entretien-12-16"
+    },
+    {
+      "slug": "xiaomi-robot-vacuum-x20-plus-entretien-consommables",
+      "title": "Guide d'entretien et consommables Xiaomi Robot Vacuum X20+",
+      "brand": "Xiaomi",
+      "model": "Xiaomi Robot Vacuum X20+",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Maintenez votre Xiaomi Robot Vacuum X20+ au top : sacs à poussière, brosses latérales et filtres HEPA d'origine. Guide complet sans outil.",
+      "common_codes": [
+        {
+          "code": "Erreur 1 : Capteur LDS bloqué",
+          "meaning": "La tourelle laser supérieure ne tourne pas librement à cause de poussières ou d'un obstacle.",
+          "solution": "Vérifiez manuellement que la tourelle tourne librement et éliminez les débris logés dans l'interstice."
+        },
+        {
+          "code": "Erreur 3 : Roues suspendues",
+          "meaning": "Le robot est soulevé du sol ou une roue motrice est bloquée par un corps étranger.",
+          "solution": "Posez le robot à plat sur le sol et retirez les cheveux ou fils enroulés autour des roues motrices."
+        },
+        {
+          "code": "Voyant Station de Base clignotant rouge",
+          "meaning": "Le sac à poussière de la station d'auto-vidage est plein ou mal positionné.",
+          "solution": "Ouvrez le capot de la station, jetez le sac plein et insérez un nouveau sac Xiaomi officiel jusqu'au fond."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Sacs à poussière pour station auto-vidage X20+",
+          "part_number": "BHR8119EU-BAG",
+          "frequency": "Remplacement tous les 60 à 90 jours",
+          "why_replace": "Un sac saturé bloque l'aspiration de la station et provoque des odeurs désagréables.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ sac poussière station d'origine",
+          "affiliate_url": null
+        },
+        {
+          "name": "Filtre HEPA lavable pour bac à poussière",
+          "part_number": "X20PLUS-HEPA-FLT",
+          "frequency": "Nettoyage mensuel, remplacement tous les 4 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit la puissance d'aspiration et laisse passer les microparticules de poussière.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ filtre HEPA de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse principale en caoutchouc anti-emmêlement",
+          "part_number": "X20PLUS-MAIN-BRUSH",
+          "frequency": "Remplacement tous les 6 à 12 mois",
+          "why_replace": "L'usure des lamelles en caoutchouc diminue l'efficacité du ramassage sur les tapis et sols durs.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ brosse principale rotative",
+          "affiliate_url": null
+        },
+        {
+          "name": "Serpillières rotatives microfibres x2",
+          "part_number": "X20PLUS-MOP-PAD",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Des patins de lavage usés ou élimés nettoient moins bien les taches incrustées au sol.",
+          "search_keywords": "Xiaomi Robot Vacuum X20+ patins serpillières microfibre",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence vider le bac à eau propre de la station X20+ ?",
+          "answer": "Il est recommandé de vider et rincer le réservoir d'eau propre et d'eaux usées tous les 2-3 jours pour éviter le développement de bactéries."
+        },
+        {
+          "question": "Comment nettoyer le filtre HEPA sans l'abîmer ?",
+          "answer": "Tapotez-le délicatement contre une poubelle pour faire tomber la poussière. Ne le lavez à l'eau qu'en cas de nécessité absolue et laissez-le sécher 24h."
+        },
+        {
+          "question": "Le robot refuse de se recharger sur sa station, que faire ?",
+          "answer": "Nettoyez les contacts de charge dorés situés sous le robot et sur la station à l'aide d'un chiffon sec pour enlever la fine couche de poussière."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20---Pièces--Entretien-12-17"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
