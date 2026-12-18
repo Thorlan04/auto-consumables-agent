@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-18T04:44:15.810216+00:00",
-  "total_guides": 97,
+  "last_updated": "2026-12-18T12:17:47.666433+00:00",
+  "total_guides": 99,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -6668,6 +6668,138 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20-Max---Pièces--Entretien-12-18"
+    },
+    {
+      "slug": "ninja-dualzone-9-5l-af500eu-entretien-accessoires",
+      "title": "Entretien et Consommables Ninja Foodi FlexDrawer 10,4L (AF500EU)",
+      "brand": "Ninja",
+      "model": "Ninja Foodi FlexDrawer 10,4L (AF500EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien, codes erreurs et pièces d'usure pour friteuse Ninja FlexDrawer AF500EU. Trouvez tiroir, plaques antiadhésives et accessoires.",
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Panier manquant",
+          "meaning": "Le tiroir XXL ou le séparateur n'est pas correctement enclenché ou la cuve nécessite un nettoyage.",
+          "solution": "Retirez le bac, vérifiez l'absence de résidus sur les contacts et réinsérez fermement jusqu'au clic."
+        },
+        {
+          "code": "Code E-01 ou Erreur Thermique",
+          "meaning": "Surchauffe ponctuelle de l'appareil due à une ventilation obstruée ou des graisses accumulées.",
+          "solution": "Débranchez l'Air Fryer 15 minutes, laissez refroidir et nettoyez les grilles d'aération arrière."
+        },
+        {
+          "code": "Voyant Preheat clignotant",
+          "meaning": "L'appareil signale que la température de consigne n'est pas encore atteinte pour la cuisson.",
+          "solution": "Patientez 3 minutes ou relancez le cycle après avoir vérifié que le tiroir est bien fermé."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque de cuisson antiadhésive Crisper Plate",
+          "part_number": "Réf. constructeur adaptable AF500-PLATE",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'altération du revêtement antiadhésif provoque l'attachement des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU plaque crisper antiadhésive accessoire",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroir cuve principal 10,4L",
+          "part_number": "Réf. constructeur adaptable AF500-DRAWER",
+          "frequency": "Remplacement en cas de chute ou de rayures profondes",
+          "why_replace": "Un bac endommagé ou déformé altère l'étanchéité thermique et perturbe la circulation d'air cyclonique.",
+          "search_keywords": "Ninja AF500EU tiroir bac cuve de rechange air fryer",
+          "affiliate_url": null
+        },
+        {
+          "name": "Séparateur amovible de zone FlexDrawer",
+          "part_number": "Réf. constructeur adaptable AF500-DIVIDER",
+          "frequency": "Remplacement en cas de perte ou d'usure des patins en silicone",
+          "why_replace": "L'absence ou l'usure des embouts en silicone raye le fond du tiroir et empêche la séparation des zones.",
+          "search_keywords": "Ninja AF500EU separateur bac tiroir amovible",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les plaques crisper de mon AF500EU ?",
+          "answer": "Laissez-les tremper dans de l'eau tiède savonneuse pendant 20 minutes, puis nettoyez-les avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement."
+        },
+        {
+          "question": "Puis-je utiliser du papier cuisson dans mon Ninja FlexDrawer ?",
+          "answer": "Oui, à condition de le lester avec les aliments dès le début du préchauffage pour éviter qu'il ne s'envole vers la résistance chauffante."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson tenaces dans la cuve ?",
+          "answer": "Placez un bol d'eau additionné de jus de citron dans le tiroir et lancez un programme à 200°C pendant 5 minutes, puis essuyez avec un chiffon microfibre."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-FlexDrawer-104L-AF500EU---Pièces--Entretien-12-18"
+    },
+    {
+      "slug": "jura-z10-15355-entretien-detartrage",
+      "title": "Entretien et Consommables Jura Z10 (15355)",
+      "brand": "Jura",
+      "model": "Jura Z10 Aluminium Dark Grey (15355)",
+      "category": "Machines à Café à Grains",
+      "meta_description": "Guide d'entretien officiel Jura Z10 (15355). Cartouches Claris Smart+, pastilles de nettoyage et détartrage sans outil pour machine à café.",
+      "common_codes": [
+        {
+          "code": "Alerte Remplacer le filtre (Claris Smart+)",
+          "meaning": "La capacité de filtration de la cartouche est atteinte ou la durée d'utilisation maximale est dépassée.",
+          "solution": "Retirez l'ancienne cartouche du réservoir d'eau, vissez la nouvelle cartouche Claris Smart+ (RFID) et validez sur l'écran tactile."
+        },
+        {
+          "code": "Alerte Nettoyer la machine",
+          "meaning": "Le compteur de tasses a atteint le seuil nécessitant un nettoyage complet du circuit de café.",
+          "solution": "Lancez le programme de nettoyage via l'écran tactile et insérez une pastille de nettoyage Jura dans la trappe à moulu lorsque demandé."
+        },
+        {
+          "code": "Alerte Détartrer la machine",
+          "meaning": "Du tartre s'est accumulé dans le circuit d'eau (si la machine a été utilisée sans filtre ou avec une dureté élevée).",
+          "solution": "Dissolvez 3 pastilles de détartrage Jura dans 500 ml d'eau tiède dans le réservoir et suivez les instructions pas-à-pas sur l'écran."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Cartouche filtrante Jura Claris Smart+",
+          "part_number": "71769",
+          "frequency": "Remplacement tous les 2 mois ou après 50 litres d'eau",
+          "why_replace": "Prévient l'entartrage de la chaudière, élimine le chlore et garantit un arôme de café optimal.",
+          "search_keywords": "Jura Claris Smart plus cartouche filtrante 71769",
+          "affiliate_url": null
+        },
+        {
+          "name": "Pastilles de nettoyage Jura 3 en 1",
+          "part_number": "24228",
+          "frequency": "1 pastille tous les 180 cafés ou selon l'alerte écran",
+          "why_replace": "Élimine les résidus de graisse et d'huile de café dans l'unité de percolation pour éviter l'amertume.",
+          "search_keywords": "Jura pastilles de nettoyage 3 en 1 24228",
+          "affiliate_url": null
+        },
+        {
+          "name": "Pastilles de détartrage Jura",
+          "part_number": "61848",
+          "frequency": "Selon le réglage de la dureté de l'eau (généralement tous les 3 à 6 mois)",
+          "why_replace": "Dissout les dépôts calcaires pour maintenir une pression de pompe et une température idéales.",
+          "search_keywords": "Jura pastilles de detartrage 61848",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dois-je retirer la cartouche Claris Smart+ lors du détartrage ?",
+          "answer": "Oui, il est impératif de retirer la cartouche filtrante du réservoir d'eau avant de lancer le programme de détartrage pour éviter de l'endommager."
+        },
+        {
+          "question": "Faut-il nettoyer le bec verseur de lait après chaque utilisation ?",
+          "answer": "Oui, utilisez la fonction automatique de nettoyage du système de lait Jura (Jura Milk System Cleaner) pour éliminer les résidus de protéines laitières."
+        },
+        {
+          "question": "Comment régler la finesse de mouture sur la Jura Z10 ?",
+          "answer": "La Z10 est dotée du broyeur à réglage automatique (P.A.G.2+). Le réglage de la mouture s'effectue directement de manière électronique via l'écran tactile selon la spécialité choisie."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Jura-Jura-Z10-Aluminium-Dark-Grey-15355---Pièces--Entretien-12-18"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

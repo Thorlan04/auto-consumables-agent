@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-18
-> Total appareils répertoriés : 97
+> Total appareils répertoriés : 99
 
 ---
 
@@ -3923,5 +3923,85 @@
   **R :** La station gère le lavage automatique après chaque mission. Il est conseillé de vider et rincer le bac d'eau sale tous les 2 à 3 jours pour éviter les mauvaises odeurs.
 - **Q : Que faire si le robot ne retourne plus à sa base ?**
   **R :** Vérifiez qu'aucun obstacle ne bloque les balises infrarouges de la station et nettoyez les contacts de charge situés sous le robot et sur la base.
+
+---
+
+## Ninja Ninja Foodi FlexDrawer 10,4L (AF500EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien, codes erreurs et pièces d'usure pour friteuse Ninja FlexDrawer AF500EU. Trouvez tiroir, plaques antiadhésives et accessoires.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Clean / Panier manquant | Le tiroir XXL ou le séparateur n'est pas correctement enclenché ou la cuve nécessite un nettoyage. | Retirez le bac, vérifiez l'absence de résidus sur les contacts et réinsérez fermement jusqu'au clic. |
+| Code E-01 ou Erreur Thermique | Surchauffe ponctuelle de l'appareil due à une ventilation obstruée ou des graisses accumulées. | Débranchez l'Air Fryer 15 minutes, laissez refroidir et nettoyez les grilles d'aération arrière. |
+| Voyant Preheat clignotant | L'appareil signale que la température de consigne n'est pas encore atteinte pour la cuisson. | Patientez 3 minutes ou relancez le cycle après avoir vérifié que le tiroir est bien fermé. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaque de cuisson antiadhésive Crisper Plate | Réf. constructeur adaptable AF500-PLATE | Remplacement tous les 12 à 18 mois selon l'usure du revêtement | L'altération du revêtement antiadhésif provoque l'attachement des aliments et complique le nettoyage. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21) |
+| Tiroir cuve principal 10,4L | Réf. constructeur adaptable AF500-DRAWER | Remplacement en cas de chute ou de rayures profondes | Un bac endommagé ou déformé altère l'étanchéité thermique et perturbe la circulation d'air cyclonique. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21) |
+| Séparateur amovible de zone FlexDrawer | Réf. constructeur adaptable AF500-DIVIDER | Remplacement en cas de perte ou d'usure des patins en silicone | L'absence ou l'usure des embouts en silicone raye le fond du tiroir et empêche la séparation des zones. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les plaques crisper de mon AF500EU ?**
+  **R :** Laissez-les tremper dans de l'eau tiède savonneuse pendant 20 minutes, puis nettoyez-les avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement.
+- **Q : Puis-je utiliser du papier cuisson dans mon Ninja FlexDrawer ?**
+  **R :** Oui, à condition de le lester avec les aliments dès le début du préchauffage pour éviter qu'il ne s'envole vers la résistance chauffante.
+- **Q : Comment éliminer les odeurs de cuisson tenaces dans la cuve ?**
+  **R :** Placez un bol d'eau additionné de jus de citron dans le tiroir et lancez un programme à 200°C pendant 5 minutes, puis essuyez avec un chiffon microfibre.
+
+---
+
+## Jura Jura Z10 Aluminium Dark Grey (15355)
+- **Catégorie :** Machines à Café à Grains
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/jura-z10-15355-entretien-detartrage.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/jura-z10-15355-entretien-detartrage.html
+- **Résumé d'Entretien :** Guide d'entretien officiel Jura Z10 (15355). Cartouches Claris Smart+, pastilles de nettoyage et détartrage sans outil pour machine à café.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Alerte Remplacer le filtre (Claris Smart+) | La capacité de filtration de la cartouche est atteinte ou la durée d'utilisation maximale est dépassée. | Retirez l'ancienne cartouche du réservoir d'eau, vissez la nouvelle cartouche Claris Smart+ (RFID) et validez sur l'écran tactile. |
+| Alerte Nettoyer la machine | Le compteur de tasses a atteint le seuil nécessitant un nettoyage complet du circuit de café. | Lancez le programme de nettoyage via l'écran tactile et insérez une pastille de nettoyage Jura dans la trappe à moulu lorsque demandé. |
+| Alerte Détartrer la machine | Du tartre s'est accumulé dans le circuit d'eau (si la machine a été utilisée sans filtre ou avec une dureté élevée). | Dissolvez 3 pastilles de détartrage Jura dans 500 ml d'eau tiède dans le réservoir et suivez les instructions pas-à-pas sur l'écran. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Cartouche filtrante Jura Claris Smart+ | 71769 | Remplacement tous les 2 mois ou après 50 litres d'eau | Prévient l'entartrage de la chaudière, élimine le chlore et garantit un arôme de café optimal. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21) |
+| Pastilles de nettoyage Jura 3 en 1 | 24228 | 1 pastille tous les 180 cafés ou selon l'alerte écran | Élimine les résidus de graisse et d'huile de café dans l'unité de percolation pour éviter l'amertume. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21) |
+| Pastilles de détartrage Jura | 61848 | Selon le réglage de la dureté de l'eau (généralement tous les 3 à 6 mois) | Dissout les dépôts calcaires pour maintenir une pression de pompe et une température idéales. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Dois-je retirer la cartouche Claris Smart+ lors du détartrage ?**
+  **R :** Oui, il est impératif de retirer la cartouche filtrante du réservoir d'eau avant de lancer le programme de détartrage pour éviter de l'endommager.
+- **Q : Faut-il nettoyer le bec verseur de lait après chaque utilisation ?**
+  **R :** Oui, utilisez la fonction automatique de nettoyage du système de lait Jura (Jura Milk System Cleaner) pour éliminer les résidus de protéines laitières.
+- **Q : Comment régler la finesse de mouture sur la Jura Z10 ?**
+  **R :** La Z10 est dotée du broyeur à réglage automatique (P.A.G.2+). Le réglage de la mouture s'effectue directement de manière électronique via l'écran tactile selon la spécialité choisie.
 
 ---

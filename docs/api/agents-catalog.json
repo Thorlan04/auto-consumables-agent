@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-18T04:44:16.705111+00:00",
-  "total_appliances": 97,
+  "generated_at": "2026-12-18T12:17:48.791240+00:00",
+  "total_appliances": 99,
   "supported_languages": [
     "fr",
     "en",
@@ -15745,7 +15745,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-na351-00-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-na351-00-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Philips-Philips-Airfryer-Série-3000-Dual-Zone-NA35100---Pièces--Entretien-12-18",
       "common_codes": [
         {
           "code": "Voyant Clean / Panier",
@@ -15898,7 +15898,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20-Max---Pièces--Entretien-12-18",
       "common_codes": [
         {
           "code": "Alerte Brosse Principale Bloquée",
@@ -16058,6 +16058,312 @@
         {
           "question": "Que faire si le robot ne retourne plus à sa base ?",
           "answer": "Vérifiez qu'aucun obstacle ne bloque les balises infrarouges de la station et nettoyez les contacts de charge situés sous le robot et sur la base."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-dualzone-9-5l-af500eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja Foodi FlexDrawer 10,4L (AF500EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien, codes erreurs et pièces d'usure pour friteuse Ninja FlexDrawer AF500EU. Trouvez tiroir, plaques antiadhésives et accessoires.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Panier manquant",
+          "meaning": "Le tiroir XXL ou le séparateur n'est pas correctement enclenché ou la cuve nécessite un nettoyage.",
+          "solution": "Retirez le bac, vérifiez l'absence de résidus sur les contacts et réinsérez fermement jusqu'au clic."
+        },
+        {
+          "code": "Code E-01 ou Erreur Thermique",
+          "meaning": "Surchauffe ponctuelle de l'appareil due à une ventilation obstruée ou des graisses accumulées.",
+          "solution": "Débranchez l'Air Fryer 15 minutes, laissez refroidir et nettoyez les grilles d'aération arrière."
+        },
+        {
+          "code": "Voyant Preheat clignotant",
+          "meaning": "L'appareil signale que la température de consigne n'est pas encore atteinte pour la cuisson.",
+          "solution": "Patientez 3 minutes ou relancez le cycle après avoir vérifié que le tiroir est bien fermé."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque de cuisson antiadhésive Crisper Plate",
+          "part_number": "Réf. constructeur adaptable AF500-PLATE",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'altération du revêtement antiadhésif provoque l'attachement des aliments et complique le nettoyage.",
+          "search_keywords": "Ninja Foodi FlexDrawer AF500EU plaque crisper antiadhésive accessoire",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tiroir cuve principal 10,4L",
+          "part_number": "Réf. constructeur adaptable AF500-DRAWER",
+          "frequency": "Remplacement en cas de chute ou de rayures profondes",
+          "why_replace": "Un bac endommagé ou déformé altère l'étanchéité thermique et perturbe la circulation d'air cyclonique.",
+          "search_keywords": "Ninja AF500EU tiroir bac cuve de rechange air fryer",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Séparateur amovible de zone FlexDrawer",
+          "part_number": "Réf. constructeur adaptable AF500-DIVIDER",
+          "frequency": "Remplacement en cas de perte ou d'usure des patins en silicone",
+          "why_replace": "L'absence ou l'usure des embouts en silicone raye le fond du tiroir et empêche la séparation des zones.",
+          "search_keywords": "Ninja AF500EU separateur bac tiroir amovible",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF500EU+separateur+bac+tiroir+amovible&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les plaques crisper de mon AF500EU ?",
+          "answer": "Laissez-les tremper dans de l'eau tiède savonneuse pendant 20 minutes, puis nettoyez-les avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement."
+        },
+        {
+          "question": "Puis-je utiliser du papier cuisson dans mon Ninja FlexDrawer ?",
+          "answer": "Oui, à condition de le lester avec les aliments dès le début du préchauffage pour éviter qu'il ne s'envole vers la résistance chauffante."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson tenaces dans la cuve ?",
+          "answer": "Placez un bol d'eau additionné de jus de citron dans le tiroir et lancez un programme à 200°C pendant 5 minutes, puis essuyez avec un chiffon microfibre."
+        }
+      ]
+    },
+    {
+      "slug": "jura-z10-15355-entretien-detartrage",
+      "brand": "Jura",
+      "model": "Jura Z10 Aluminium Dark Grey (15355)",
+      "category": "Machines à Café à Grains",
+      "meta_description": "Guide d'entretien officiel Jura Z10 (15355). Cartouches Claris Smart+, pastilles de nettoyage et détartrage sans outil pour machine à café.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/jura-z10-15355-entretien-detartrage.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/jura-z10-15355-entretien-detartrage.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/jura-z10-15355-entretien-detartrage.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/jura-z10-15355-entretien-detartrage.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/jura-z10-15355-entretien-detartrage.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/jura-z10-15355-entretien-detartrage.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/jura-z10-15355-entretien-detartrage.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/jura-z10-15355-entretien-detartrage.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/jura-z10-15355-entretien-detartrage.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/jura-z10-15355-entretien-detartrage.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/jura-z10-15355-entretien-detartrage.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/jura-z10-15355-entretien-detartrage.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/jura-z10-15355-entretien-detartrage.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/jura-z10-15355-entretien-detartrage.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Alerte Remplacer le filtre (Claris Smart+)",
+          "meaning": "La capacité de filtration de la cartouche est atteinte ou la durée d'utilisation maximale est dépassée.",
+          "solution": "Retirez l'ancienne cartouche du réservoir d'eau, vissez la nouvelle cartouche Claris Smart+ (RFID) et validez sur l'écran tactile."
+        },
+        {
+          "code": "Alerte Nettoyer la machine",
+          "meaning": "Le compteur de tasses a atteint le seuil nécessitant un nettoyage complet du circuit de café.",
+          "solution": "Lancez le programme de nettoyage via l'écran tactile et insérez une pastille de nettoyage Jura dans la trappe à moulu lorsque demandé."
+        },
+        {
+          "code": "Alerte Détartrer la machine",
+          "meaning": "Du tartre s'est accumulé dans le circuit d'eau (si la machine a été utilisée sans filtre ou avec une dureté élevée).",
+          "solution": "Dissolvez 3 pastilles de détartrage Jura dans 500 ml d'eau tiède dans le réservoir et suivez les instructions pas-à-pas sur l'écran."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Cartouche filtrante Jura Claris Smart+",
+          "part_number": "71769",
+          "frequency": "Remplacement tous les 2 mois ou après 50 litres d'eau",
+          "why_replace": "Prévient l'entartrage de la chaudière, élimine le chlore et garantit un arôme de café optimal.",
+          "search_keywords": "Jura Claris Smart plus cartouche filtrante 71769",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Pastilles de nettoyage Jura 3 en 1",
+          "part_number": "24228",
+          "frequency": "1 pastille tous les 180 cafés ou selon l'alerte écran",
+          "why_replace": "Élimine les résidus de graisse et d'huile de café dans l'unité de percolation pour éviter l'amertume.",
+          "search_keywords": "Jura pastilles de nettoyage 3 en 1 24228",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Pastilles de détartrage Jura",
+          "part_number": "61848",
+          "frequency": "Selon le réglage de la dureté de l'eau (généralement tous les 3 à 6 mois)",
+          "why_replace": "Dissout les dépôts calcaires pour maintenir une pression de pompe et une température idéales.",
+          "search_keywords": "Jura pastilles de detartrage 61848",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Jura+pastilles+de+detartrage+61848&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dois-je retirer la cartouche Claris Smart+ lors du détartrage ?",
+          "answer": "Oui, il est impératif de retirer la cartouche filtrante du réservoir d'eau avant de lancer le programme de détartrage pour éviter de l'endommager."
+        },
+        {
+          "question": "Faut-il nettoyer le bec verseur de lait après chaque utilisation ?",
+          "answer": "Oui, utilisez la fonction automatique de nettoyage du système de lait Jura (Jura Milk System Cleaner) pour éliminer les résidus de protéines laitières."
+        },
+        {
+          "question": "Comment régler la finesse de mouture sur la Jura Z10 ?",
+          "answer": "La Z10 est dotée du broyeur à réglage automatique (P.A.G.2+). Le réglage de la mouture s'effectue directement de manière électronique via l'écran tactile selon la spécialité choisie."
         }
       ]
     }
