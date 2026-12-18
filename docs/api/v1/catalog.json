@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-18T12:17:48.791240+00:00",
+  "generated_at": "2026-12-18T21:44:43.460318+00:00",
   "total_appliances": 99,
   "supported_languages": [
     "fr",
@@ -16083,7 +16083,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-FlexDrawer-104L-AF500EU---Pièces--Entretien-12-18",
       "common_codes": [
         {
           "code": "Voyant Clean / Panier manquant",
@@ -16236,7 +16236,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/jura-z10-15355-entretien-detartrage.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/jura-z10-15355-entretien-detartrage.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Jura-Jura-Z10-Aluminium-Dark-Grey-15355---Pièces--Entretien-12-18",
       "common_codes": [
         {
           "code": "Alerte Remplacer le filtre (Claris Smart+)",
