@@ -38,8 +38,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (95 Modèles Référencés)
-*Dernière synchronisation automatique : 2026-12-17 via GitHub Actions.*
+## 📋 Répertoire des Appareils Traités (97 Modèles Référencés)
+*Dernière synchronisation automatique : 2026-12-18 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
 |---|---|---|---|---|
@@ -138,6 +138,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Philips Philips Série 3200 LatteGo EP2231/40** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Philips-Série-3200-LatteGo-EP223140---Pièces--Entretien-12-16) | • [Filtre à eau AquaClean](https://www.amazon.fr/s?k=Philips+AquaClean+CA6903%2F10+filtre+cartouche+anti-tartre+cafetiere&tag=autoconsom-21)<br>• [Solution de détartrage Philips](https://www.amazon.fr/s?k=Philips+CA6700%2F10+liquide+detartrant+machine+a+cafe&tag=autoconsom-21) |
 | **Xiaomi Xiaomi Robot Vacuum X20+** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20---Pièces--Entretien-12-17) | • [Sacs à poussière pour station auto-vidage X20+](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+sac+poussi%C3%A8re+station+d%27origine&tag=autoconsom-21)<br>• [Filtre HEPA lavable pour bac à poussière](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20%2B+filtre+HEPA+de+rechange&tag=autoconsom-21) |
 | **Moulinex Easy Fry Mega 9L (EY85580)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Moulinex-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-17) | • [Grille de cuisson amovible anti-adhésive](https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Mega+9L+EY85580+grille+de+cuisson+amovible&tag=autoconsom-21)<br>• [Lot de feuilles de cuisson jetables en papier sulfurisé](https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Mega+9L+papier+sulfuris%C3%A9+jetable+air+fryer&tag=autoconsom-21) |
+| **Philips Philips Airfryer Série 3000 Dual Zone NA351/00** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na351-00-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Philips-Airfryer-Série-3000-Dual-Zone-NA35100---Pièces--Entretien-12-18) | • [Grille anti-adhésive de rechange NA351](https://www.amazon.fr/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21)<br>• [Papiers cuisson jetables Airfryer Dual Zone](https://www.amazon.fr/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21) |
+| **Xiaomi Xiaomi Robot Vacuum X20 Max** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20-Max---Pièces--Entretien-12-18) | • [Filtre HEPA lavable Xiaomi X20 Max](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21)<br>• [Brosse principale rotative anti-emmêlement](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21) |
 
 ---
 

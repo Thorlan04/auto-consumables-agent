@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-17T21:54:53.801923+00:00",
-  "total_appliances": 95,
+  "generated_at": "2026-12-18T04:44:16.705111+00:00",
+  "total_appliances": 97,
   "supported_languages": [
     "fr",
     "en",
@@ -15592,7 +15592,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Moulinex-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-17",
       "common_codes": [
         {
           "code": "Voyant Panier Ouvert",
@@ -15720,6 +15720,344 @@
         {
           "question": "Que faire si de la fumée blanche s'échappe de l'appareil pendant la cuisson ?",
           "answer": "Cela provient généralement d'un excès de graisse accumulée au fond du tiroir après la cuisson d'aliments riches en lipides. Nettoyez soigneusement le bac après chaque utilisation."
+        }
+      ]
+    },
+    {
+      "slug": "philips-airfryer-na351-00-entretien-accessoires",
+      "brand": "Philips",
+      "model": "Philips Airfryer Série 3000 Dual Zone NA351/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien Philips Airfryer NA351/00. Découvrez les accessoires, le nettoyage des tiroirs et les pièces de rechange d'origine.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-na351-00-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-na351-00-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Panier",
+          "meaning": "Rappel de nettoyage après plusieurs cycles de cuisson gras",
+          "solution": "Retirez les tiroirs et la grille anti-adhésive, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive."
+        },
+        {
+          "code": "Code E1 / Erreur de chauffe",
+          "meaning": "Surchauffe ou obstruction du flux d'air au niveau de la résistance supérieure",
+          "solution": "Débranchez l'appareil, laissez refroidir 30 minutes, puis nettoyez la grille supérieure avec une brosse douce pour enlever les résidus de graisse."
+        },
+        {
+          "code": "Perte de puissance / Cuisson inégale",
+          "meaning": "Accumulation de résidus carbonisés sur les résistances ou circulation d'air bloquée",
+          "solution": "Videz le bac récupérateur, vérifiez qu'aucun papier cuisson n'obstrue la turbine et effectuez un nettoyage complet des grilles."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille anti-adhésive de rechange NA351",
+          "part_number": "Réf. constructeur adaptable NA351",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'usure du revêtement anti-adhésif provoque l'attachement des aliments et complique le nettoyage.",
+          "search_keywords": "Philips Airfryer NA351 00 grille de rechange accessoire",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Papiers cuisson jetables Airfryer Dual Zone",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "À chaque utilisation pour préserver les bacs",
+          "why_replace": "Évite l'accumulation de graisses tenaces au fond des tiroirs et facilite grandement la maintenance.",
+          "search_keywords": "papier cuisson airfryer double bac rectangulaire",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Spray nettoyant dégraissant doux pour friteuse sans huile",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Utilisation hebdomadaire",
+          "why_replace": "Élimine les films de graisse cuite qui dégagent des odeurs de brûlé lors des cuissons à haute température.",
+          "search_keywords": "nettoyant dégraissant airfryer sans danger",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on mettre les bacs du Philips NA351/00 au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les grilles amovibles sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement anti-adhésif."
+        },
+        {
+          "question": "Comment enlever les odeurs de cuisine persistantes dans l'appareil ?",
+          "answer": "Faites fonctionner l'Airfryer à vide pendant 10 minutes à 200°C avec une moitié de citron placée dans l'un des tiroirs pour neutraliser les odeurs."
+        },
+        {
+          "question": "Quels ustensiles utiliser pour ne pas rayer le revêtement ?",
+          "answer": "Utilisez uniquement des spatules en silicone ou en bois pour manipuler les aliments à l'intérieur des tiroirs."
+        }
+      ]
+    },
+    {
+      "slug": "xiaomi-robot-vacuum-x20-max-entretien-consommables",
+      "brand": "Xiaomi",
+      "model": "Xiaomi Robot Vacuum X20 Max",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Optimisez votre Xiaomi Robot Vacuum X20 Max avec notre guide d'entretien. Retrouvez les références de brosses, filtres HEPA et serpillères.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Alerte Brosse Principale Bloquée",
+          "meaning": "Enchevêtrement de cheveux ou de poils d'animaux autour de l'axe rotatif",
+          "solution": "Retirez la brosse principale, démontez les embouts latéraux et coupez les cheveux enroulés à l'aide du petit outil de nettoyage fourni."
+        },
+        {
+          "code": "Erreur Réservoir d'eau / Station",
+          "meaning": "Bac à poussière mal inséré ou réservoir d'eau vide dans la station de charge",
+          "solution": "Vérifiez le clip du bac à poussière, videz-le et assurez-vous que les réservoirs d'eau propre et sale sont correctement positionnés."
+        },
+        {
+          "code": "Erreur Capteurs / Radar LDS",
+          "meaning": "Poussière accumulée sur le télémètre laser ou les capteurs de vide inférieurs",
+          "solution": "Essuyez délicatement le dôme LDS et les capteurs de chute situés sous le robot avec un chiffon propre et sec."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable Xiaomi X20 Max",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit la puissance d'aspiration et laisse passer les fines particules de poussière et d'allergènes.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max filtre HEPA de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse principale rotative anti-emmêlement",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 6 à 12 mois",
+          "why_replace": "Les poils usés perdent en efficacité sur les tapis et les sols durs.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max brosse principale",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Serpillères microfibres lavables X20 Max",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "L'usure des fibres diminue la capacité d'absorption et de lavage des sols.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max serpillères patins",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosses latérales rotatives",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Des brins tordus ou cassés réduisent l'efficacité du nettoyage le long des plinthes.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max brosse laterale",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer le filtre HEPA du Xiaomi X20 Max ?",
+          "answer": "Tapotez délicatement le filtre au-dessus d'une poubelle pour enlever la poussière sèche. Ne le lavez à l'eau que si le fabricant le précise explicitement, et séchez-le 24h avant de le réinsérer."
+        },
+        {
+          "question": "À quelle fréquence faut-il lancer un cycle d'autonettoyage des serpillères ?",
+          "answer": "La station gère le lavage automatique après chaque mission. Il est conseillé de vider et rincer le bac d'eau sale tous les 2 à 3 jours pour éviter les mauvaises odeurs."
+        },
+        {
+          "question": "Que faire si le robot ne retourne plus à sa base ?",
+          "answer": "Vérifiez qu'aucun obstacle ne bloque les balises infrarouges de la station et nettoyez les contacts de charge situés sous le robot et sur la base."
         }
       ]
     }

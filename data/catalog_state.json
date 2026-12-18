@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-17T21:54:52.516168+00:00",
-  "total_guides": 95,
+  "last_updated": "2026-12-18T04:44:15.810216+00:00",
+  "total_guides": 97,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -6528,6 +6528,146 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Moulinex-Easy-Fry-Mega-9L-EY85580---Pièces--Entretien-12-17"
+    },
+    {
+      "slug": "philips-airfryer-na351-00-entretien-accessoires",
+      "title": "Entretien Philips Airfryer Série 3000 Dual Zone NA351/00 : Guide Consommables",
+      "brand": "Philips",
+      "model": "Philips Airfryer Série 3000 Dual Zone NA351/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien Philips Airfryer NA351/00. Découvrez les accessoires, le nettoyage des tiroirs et les pièces de rechange d'origine.",
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Panier",
+          "meaning": "Rappel de nettoyage après plusieurs cycles de cuisson gras",
+          "solution": "Retirez les tiroirs et la grille anti-adhésive, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive."
+        },
+        {
+          "code": "Code E1 / Erreur de chauffe",
+          "meaning": "Surchauffe ou obstruction du flux d'air au niveau de la résistance supérieure",
+          "solution": "Débranchez l'appareil, laissez refroidir 30 minutes, puis nettoyez la grille supérieure avec une brosse douce pour enlever les résidus de graisse."
+        },
+        {
+          "code": "Perte de puissance / Cuisson inégale",
+          "meaning": "Accumulation de résidus carbonisés sur les résistances ou circulation d'air bloquée",
+          "solution": "Videz le bac récupérateur, vérifiez qu'aucun papier cuisson n'obstrue la turbine et effectuez un nettoyage complet des grilles."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille anti-adhésive de rechange NA351",
+          "part_number": "Réf. constructeur adaptable NA351",
+          "frequency": "Remplacement tous les 12 à 18 mois selon l'usure du revêtement",
+          "why_replace": "L'usure du revêtement anti-adhésif provoque l'attachement des aliments et complique le nettoyage.",
+          "search_keywords": "Philips Airfryer NA351 00 grille de rechange accessoire",
+          "affiliate_url": null
+        },
+        {
+          "name": "Papiers cuisson jetables Airfryer Dual Zone",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "À chaque utilisation pour préserver les bacs",
+          "why_replace": "Évite l'accumulation de graisses tenaces au fond des tiroirs et facilite grandement la maintenance.",
+          "search_keywords": "papier cuisson airfryer double bac rectangulaire",
+          "affiliate_url": null
+        },
+        {
+          "name": "Spray nettoyant dégraissant doux pour friteuse sans huile",
+          "part_number": "Réf. constructeur adaptable",
+          "frequency": "Utilisation hebdomadaire",
+          "why_replace": "Élimine les films de graisse cuite qui dégagent des odeurs de brûlé lors des cuissons à haute température.",
+          "search_keywords": "nettoyant dégraissant airfryer sans danger",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on mettre les bacs du Philips NA351/00 au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les grilles amovibles sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement anti-adhésif."
+        },
+        {
+          "question": "Comment enlever les odeurs de cuisine persistantes dans l'appareil ?",
+          "answer": "Faites fonctionner l'Airfryer à vide pendant 10 minutes à 200°C avec une moitié de citron placée dans l'un des tiroirs pour neutraliser les odeurs."
+        },
+        {
+          "question": "Quels ustensiles utiliser pour ne pas rayer le revêtement ?",
+          "answer": "Utilisez uniquement des spatules en silicone ou en bois pour manipuler les aliments à l'intérieur des tiroirs."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Philips-Philips-Airfryer-Série-3000-Dual-Zone-NA35100---Pièces--Entretien-12-18"
+    },
+    {
+      "slug": "xiaomi-robot-vacuum-x20-max-entretien-consommables",
+      "title": "Entretien Xiaomi Robot Vacuum X20 Max : Guide Pièces et Consommables",
+      "brand": "Xiaomi",
+      "model": "Xiaomi Robot Vacuum X20 Max",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Optimisez votre Xiaomi Robot Vacuum X20 Max avec notre guide d'entretien. Retrouvez les références de brosses, filtres HEPA et serpillères.",
+      "common_codes": [
+        {
+          "code": "Alerte Brosse Principale Bloquée",
+          "meaning": "Enchevêtrement de cheveux ou de poils d'animaux autour de l'axe rotatif",
+          "solution": "Retirez la brosse principale, démontez les embouts latéraux et coupez les cheveux enroulés à l'aide du petit outil de nettoyage fourni."
+        },
+        {
+          "code": "Erreur Réservoir d'eau / Station",
+          "meaning": "Bac à poussière mal inséré ou réservoir d'eau vide dans la station de charge",
+          "solution": "Vérifiez le clip du bac à poussière, videz-le et assurez-vous que les réservoirs d'eau propre et sale sont correctement positionnés."
+        },
+        {
+          "code": "Erreur Capteurs / Radar LDS",
+          "meaning": "Poussière accumulée sur le télémètre laser ou les capteurs de vide inférieurs",
+          "solution": "Essuyez délicatement le dôme LDS et les capteurs de chute situés sous le robot avec un chiffon propre et sec."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable Xiaomi X20 Max",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit la puissance d'aspiration et laisse passer les fines particules de poussière et d'allergènes.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max filtre HEPA de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse principale rotative anti-emmêlement",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 6 à 12 mois",
+          "why_replace": "Les poils usés perdent en efficacité sur les tapis et les sols durs.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max brosse principale",
+          "affiliate_url": null
+        },
+        {
+          "name": "Serpillères microfibres lavables X20 Max",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 3 à 6 mois",
+          "why_replace": "L'usure des fibres diminue la capacité d'absorption et de lavage des sols.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max serpillères patins",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosses latérales rotatives",
+          "part_number": "Réf. constructeur adaptable X20 Max",
+          "frequency": "Remplacement tous les 6 mois",
+          "why_replace": "Des brins tordus ou cassés réduisent l'efficacité du nettoyage le long des plinthes.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Max brosse laterale",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer le filtre HEPA du Xiaomi X20 Max ?",
+          "answer": "Tapotez délicatement le filtre au-dessus d'une poubelle pour enlever la poussière sèche. Ne le lavez à l'eau que si le fabricant le précise explicitement, et séchez-le 24h avant de le réinsérer."
+        },
+        {
+          "question": "À quelle fréquence faut-il lancer un cycle d'autonettoyage des serpillères ?",
+          "answer": "La station gère le lavage automatique après chaque mission. Il est conseillé de vider et rincer le bac d'eau sale tous les 2 à 3 jours pour éviter les mauvaises odeurs."
+        },
+        {
+          "question": "Que faire si le robot ne retourne plus à sa base ?",
+          "answer": "Vérifiez qu'aucun obstacle ne bloque les balises infrarouges de la station et nettoyez les contacts de charge situés sous le robot et sur la base."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20-Max---Pièces--Entretien-12-18"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

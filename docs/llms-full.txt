@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-17
-> Total appareils répertoriés : 95
+> Horodatage de génération : 2026-12-18
+> Total appareils répertoriés : 97
 
 ---
 
@@ -3842,5 +3842,86 @@
   **R :** Oui, la grille amovible passe au lave-vaisselle, mais un lavage à la main prolonge considérablement la durée de vie de son revêtement anti-adhésif.
 - **Q : Que faire si de la fumée blanche s'échappe de l'appareil pendant la cuisson ?**
   **R :** Cela provient généralement d'un excès de graisse accumulée au fond du tiroir après la cuisson d'aliments riches en lipides. Nettoyez soigneusement le bac après chaque utilisation.
+
+---
+
+## Philips Philips Airfryer Série 3000 Dual Zone NA351/00
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-na351-00-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien Philips Airfryer NA351/00. Découvrez les accessoires, le nettoyage des tiroirs et les pièces de rechange d'origine.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Clean / Panier | Rappel de nettoyage après plusieurs cycles de cuisson gras | Retirez les tiroirs et la grille anti-adhésive, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive. |
+| Code E1 / Erreur de chauffe | Surchauffe ou obstruction du flux d'air au niveau de la résistance supérieure | Débranchez l'appareil, laissez refroidir 30 minutes, puis nettoyez la grille supérieure avec une brosse douce pour enlever les résidus de graisse. |
+| Perte de puissance / Cuisson inégale | Accumulation de résidus carbonisés sur les résistances ou circulation d'air bloquée | Videz le bac récupérateur, vérifiez qu'aucun papier cuisson n'obstrue la turbine et effectuez un nettoyage complet des grilles. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Grille anti-adhésive de rechange NA351 | Réf. constructeur adaptable NA351 | Remplacement tous les 12 à 18 mois selon l'usure du revêtement | L'usure du revêtement anti-adhésif provoque l'attachement des aliments et complique le nettoyage. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+NA351+00+grille+de+rechange+accessoire&tag=autoconsom-21) |
+| Papiers cuisson jetables Airfryer Dual Zone | Réf. constructeur adaptable | À chaque utilisation pour préserver les bacs | Évite l'accumulation de graisses tenaces au fond des tiroirs et facilite grandement la maintenance. | [Amazon.fr ↗](https://www.amazon.fr/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=papier+cuisson+airfryer+double+bac+rectangulaire&tag=autoconsom-21) |
+| Spray nettoyant dégraissant doux pour friteuse sans huile | Réf. constructeur adaptable | Utilisation hebdomadaire | Élimine les films de graisse cuite qui dégagent des odeurs de brûlé lors des cuissons à haute température. | [Amazon.fr ↗](https://www.amazon.fr/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=nettoyant+d%C3%A9graissant+airfryer+sans+danger&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Peut-on mettre les bacs du Philips NA351/00 au lave-vaisselle ?**
+  **R :** Oui, les tiroirs et les grilles amovibles sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement anti-adhésif.
+- **Q : Comment enlever les odeurs de cuisine persistantes dans l'appareil ?**
+  **R :** Faites fonctionner l'Airfryer à vide pendant 10 minutes à 200°C avec une moitié de citron placée dans l'un des tiroirs pour neutraliser les odeurs.
+- **Q : Quels ustensiles utiliser pour ne pas rayer le revêtement ?**
+  **R :** Utilisez uniquement des spatules en silicone ou en bois pour manipuler les aliments à l'intérieur des tiroirs.
+
+---
+
+## Xiaomi Xiaomi Robot Vacuum X20 Max
+- **Catégorie :** Robots Aspirateurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html
+- **Résumé d'Entretien :** Optimisez votre Xiaomi Robot Vacuum X20 Max avec notre guide d'entretien. Retrouvez les références de brosses, filtres HEPA et serpillères.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Alerte Brosse Principale Bloquée | Enchevêtrement de cheveux ou de poils d'animaux autour de l'axe rotatif | Retirez la brosse principale, démontez les embouts latéraux et coupez les cheveux enroulés à l'aide du petit outil de nettoyage fourni. |
+| Erreur Réservoir d'eau / Station | Bac à poussière mal inséré ou réservoir d'eau vide dans la station de charge | Vérifiez le clip du bac à poussière, videz-le et assurez-vous que les réservoirs d'eau propre et sale sont correctement positionnés. |
+| Erreur Capteurs / Radar LDS | Poussière accumulée sur le télémètre laser ou les capteurs de vide inférieurs | Essuyez délicatement le dôme LDS et les capteurs de chute situés sous le robot avec un chiffon propre et sec. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre HEPA lavable Xiaomi X20 Max | Réf. constructeur adaptable X20 Max | Remplacement tous les 3 à 6 mois | Un filtre encrassé réduit la puissance d'aspiration et laisse passer les fines particules de poussière et d'allergènes. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21) |
+| Brosse principale rotative anti-emmêlement | Réf. constructeur adaptable X20 Max | Remplacement tous les 6 à 12 mois | Les poils usés perdent en efficacité sur les tapis et les sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21) |
+| Serpillères microfibres lavables X20 Max | Réf. constructeur adaptable X20 Max | Remplacement tous les 3 à 6 mois | L'usure des fibres diminue la capacité d'absorption et de lavage des sols. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+serpill%C3%A8res+patins&tag=autoconsom-21) |
+| Brosses latérales rotatives | Réf. constructeur adaptable X20 Max | Remplacement tous les 6 mois | Des brins tordus ou cassés réduisent l'efficacité du nettoyage le long des plinthes. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+laterale&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer le filtre HEPA du Xiaomi X20 Max ?**
+  **R :** Tapotez délicatement le filtre au-dessus d'une poubelle pour enlever la poussière sèche. Ne le lavez à l'eau que si le fabricant le précise explicitement, et séchez-le 24h avant de le réinsérer.
+- **Q : À quelle fréquence faut-il lancer un cycle d'autonettoyage des serpillères ?**
+  **R :** La station gère le lavage automatique après chaque mission. Il est conseillé de vider et rincer le bac d'eau sale tous les 2 à 3 jours pour éviter les mauvaises odeurs.
+- **Q : Que faire si le robot ne retourne plus à sa base ?**
+  **R :** Vérifiez qu'aucun obstacle ne bloque les balises infrarouges de la station et nettoyez les contacts de charge situés sous le robot et sur la base.
 
 ---
