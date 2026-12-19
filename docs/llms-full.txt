@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-19
-> Total appareils répertoriés : 100
+> Total appareils répertoriés : 102
 
 ---
 
@@ -4044,5 +4044,85 @@
   **R :** Accédez au menu réglages sur l'écran tactile, sélectionnez l'option 'Détartrage' et suivez pas à pas les instructions affichées à l'écran en versant le détartrant et l'eau dans le réservoir.
 - **Q : Que faire si le café coule trop lentement ou goutte à goutte ?**
   **R :** Cela indique généralement un entartrage du circuit ou une mouture de café trop fine. Lancez un cycle de détartrage et, si besoin, ajustez la molette de réglage de mouture dans le moulin vers un chiffre plus élevé.
+
+---
+
+## Philips Philips Airfryer Série 5000 Double Zone NA552/00
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-5000-na552-00-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien Philips Airfryer NA552/00. Trouvez les accessoires, paniers anti-adhésifs et conseils de nettoyage pour votre friteuse sans huile.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant de nettoyage panier (Clean) | Rappel périodique pour nettoyer les résidus de graisse après plusieurs cuissons. | Retirez les tiroirs, lavez-les à l'eau chaude savonneuse avec une éponge non abrasive ou passez-les au lave-vaisselle. |
+| Code Erreur E1 (Surchauffe) | La sonde thermique détecte une température anormale ou un flux d'air obstrué. | Débranchez l'appareil, laissez-le refroidir 30 minutes et vérifiez qu'aucun papier cuisson n'obstrue la résistance supérieure. |
+| Absence de chauffe (Voyant clignotant) | L'un des deux tiroirs n'est pas complètement enclenché dans son logement. | Retirez le bac récalcitrant, vérifiez l'absence de résidus sur les connecteurs et réinsérez-le fermement jusqu'au clic. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Paire de tiroirs anti-adhésifs de remplacement | Réf. constructeur adaptable NA552 | En cas de rayure profonde du revêtement (tous les 2 à 3 ans) | L'usure du revêtement anti-adhésif provoque l'attachement des aliments et altère la cuisson. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21) |
+| Grilles de cuisson croustillantes amovibles | Réf. constructeur adaptable NA552-PLATE | Remplacement en cas de perte ou d'usure du revêtement (tous les 2 ans) | Permet de maintenir l'écoulement optimal des graisses sous les aliments pour conserver l'effet croustillant. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21) |
+| Lot de 100 feuilles de papier cuisson perforé jetable | Réf. universelle Airfryer double zone | À chaque utilisation selon les besoins | Facilite le nettoyage des fonds de cuve et évite les projections directes de graisses tenaces. | [Amazon.fr ↗](https://www.amazon.fr/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les résistances situées en haut des bacs ?**
+  **R :** Débranchez l'appareil froid, utilisez une éponge légèrement humide pour dégraisser délicatement la résistance sans forcer.
+- **Q : Puis-je mettre les tiroirs de l'Airfryer NA552/00 au lave-vaisselle ?**
+  **R :** Oui, les paniers et plaques de cuisson sont compatibles lave-vaisselle, bien qu'un lavage à la main prolonge la durée de vie du revêtement.
+- **Q : Comment éliminer les odeurs tenaises de cuisson dans les tiroirs ?**
+  **R :** Laissez tremper les tiroirs dans de l'eau chaude additionnée de vinaigre blanc et de bicarbonate de soude pendant 30 minutes.
+
+---
+
+## Moulinex Moulinex Easy Fry & Compact EY201820
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html
+- **Résumé d'Entretien :** Guide d'entretien pour Moulinex Easy Fry & Compact EY201820. Pièces détachées, nettoyage du panier et astuces pour prolonger la vie de votre friteuse.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Minuteur bloqué ou sonnerie silencieuse | Bloquage mécanique de la molette analogique par des résidus de graisse figée. | Nettoyez le pourtour de la molette avec un coton-tige imbibé d'eau chaude et de liquide vaisselle, puis séchez. |
+| Voyant d'alimentation éteint malgré le branchement | Mauvais contact sur la prise murale ou sécurité thermique enclenchée. | Testez la prise avec un autre appareil et laissez refroidir la friteuse si elle a subie une utilisation intensive prolongée. |
+| Fumée blanche sortant du tiroir | Accumulation de graisse au fond de la cuve sous la grille de cuisson. | Retirez la grille, videz l'excès de graisse et nettoyez soigneusement le fond du tiroir après chaque cuisson grasse. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Grille de cuisson amovible anti-adhésive EY2018 | SS-994500 (ou réf. constructeur adaptable EY20) | Remplacement en cas de détérioration du revêtement (tous les 2 ans) | Une grille écaillée fait coller les aliments et complique le nettoyage manuel. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21) |
+| Tiroir cuve complet de rechange | Réf. constructeur adaptable EY2018 | En cas de chute ou de fissure du plastique | Garantit l'étanchéité thermique et la sécurité du verrouillage du panier. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21) |
+| Brosse de nettoyage douce multi-usages | Réf. universelle entretien Airfryer | Achat unique | Permet de nettoyer les coins exigus et les recoins de la résistance sans rayer les parois. | [Amazon.fr ↗](https://www.amazon.fr/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment enlever les taches de graisse incrustées sur la cuve de l'Easy Fry Compact ?**
+  **R :** Utilisez une pâte à base de bicarbonate de soude et d'eau, laissez agir 15 minutes puis frottez avec le côté non abrasif d'une éponge.
+- **Q : Le panier de l'EY201820 passe-t-il au lave-vaisselle ?**
+  **R :** Oui, le tiroir et la grille amovible sont compatibles lave-vaisselle.
+- **Q : Pourquoi mon appareil dégage-t-il une odeur de plastique neuf lors des premières utilisations ?**
+  **R :** C'est normal, la couche protectrice chauffante dégage une légère odeur qui disparaît généralement après 3 ou 4 utilisations à vide à 200°C.
 
 ---

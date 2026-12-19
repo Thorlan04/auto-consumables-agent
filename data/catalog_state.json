@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-19T11:43:45.681070+00:00",
-  "total_guides": 100,
+  "last_updated": "2026-12-19T16:47:20.689036+00:00",
+  "total_guides": 102,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -6874,6 +6874,138 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/DeLonghi-Dinamica-Plus-ECAM-37095T---Pièces--Entretien-12-19"
+    },
+    {
+      "slug": "philips-series-5000-na552-00-entretien-accessoires",
+      "title": "Entretien et Consommables Philips Airfryer Série 5000 Double Zone NA552/00",
+      "brand": "Philips",
+      "model": "Philips Airfryer Série 5000 Double Zone NA552/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien Philips Airfryer NA552/00. Trouvez les accessoires, paniers anti-adhésifs et conseils de nettoyage pour votre friteuse sans huile.",
+      "common_codes": [
+        {
+          "code": "Voyant de nettoyage panier (Clean)",
+          "meaning": "Rappel périodique pour nettoyer les résidus de graisse après plusieurs cuissons.",
+          "solution": "Retirez les tiroirs, lavez-les à l'eau chaude savonneuse avec une éponge non abrasive ou passez-les au lave-vaisselle."
+        },
+        {
+          "code": "Code Erreur E1 (Surchauffe)",
+          "meaning": "La sonde thermique détecte une température anormale ou un flux d'air obstrué.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes et vérifiez qu'aucun papier cuisson n'obstrue la résistance supérieure."
+        },
+        {
+          "code": "Absence de chauffe (Voyant clignotant)",
+          "meaning": "L'un des deux tiroirs n'est pas complètement enclenché dans son logement.",
+          "solution": "Retirez le bac récalcitrant, vérifiez l'absence de résidus sur les connecteurs et réinsérez-le fermement jusqu'au clic."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Paire de tiroirs anti-adhésifs de remplacement",
+          "part_number": "Réf. constructeur adaptable NA552",
+          "frequency": "En cas de rayure profonde du revêtement (tous les 2 à 3 ans)",
+          "why_replace": "L'usure du revêtement anti-adhésif provoque l'attachement des aliments et altère la cuisson.",
+          "search_keywords": "Philips Airfryer NA552 00 tiroir bac panier de remplacement anti-adhésif",
+          "affiliate_url": null
+        },
+        {
+          "name": "Grilles de cuisson croustillantes amovibles",
+          "part_number": "Réf. constructeur adaptable NA552-PLATE",
+          "frequency": "Remplacement en cas de perte ou d'usure du revêtement (tous les 2 ans)",
+          "why_replace": "Permet de maintenir l'écoulement optimal des graisses sous les aliments pour conserver l'effet croustillant.",
+          "search_keywords": "Philips Airfryer Série 5000 grille plaque croustillante NA552 00",
+          "affiliate_url": null
+        },
+        {
+          "name": "Lot de 100 feuilles de papier cuisson perforé jetable",
+          "part_number": "Réf. universelle Airfryer double zone",
+          "frequency": "À chaque utilisation selon les besoins",
+          "why_replace": "Facilite le nettoyage des fonds de cuve et évite les projections directes de graisses tenaces.",
+          "search_keywords": "papier cuisson airfryer perforé jetable compatible double zone",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les résistances situées en haut des bacs ?",
+          "answer": "Débranchez l'appareil froid, utilisez une éponge légèrement humide pour dégraisser délicatement la résistance sans forcer."
+        },
+        {
+          "question": "Puis-je mettre les tiroirs de l'Airfryer NA552/00 au lave-vaisselle ?",
+          "answer": "Oui, les paniers et plaques de cuisson sont compatibles lave-vaisselle, bien qu'un lavage à la main prolonge la durée de vie du revêtement."
+        },
+        {
+          "question": "Comment éliminer les odeurs tenaises de cuisson dans les tiroirs ?",
+          "answer": "Laissez tremper les tiroirs dans de l'eau chaude additionnée de vinaigre blanc et de bicarbonate de soude pendant 30 minutes."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Philips-Philips-Airfryer-Série-5000-Double-Zone-NA55200---Pièces--Entretien-12-19"
+    },
+    {
+      "slug": "moulinex-easy-fry-and-compact-ez201820-entretien",
+      "title": "Entretien et Accessoires Moulinex Easy Fry & Compact EY201820",
+      "brand": "Moulinex",
+      "model": "Moulinex Easy Fry & Compact EY201820",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Moulinex Easy Fry & Compact EY201820. Pièces détachées, nettoyage du panier et astuces pour prolonger la vie de votre friteuse.",
+      "common_codes": [
+        {
+          "code": "Minuteur bloqué ou sonnerie silencieuse",
+          "meaning": "Bloquage mécanique de la molette analogique par des résidus de graisse figée.",
+          "solution": "Nettoyez le pourtour de la molette avec un coton-tige imbibé d'eau chaude et de liquide vaisselle, puis séchez."
+        },
+        {
+          "code": "Voyant d'alimentation éteint malgré le branchement",
+          "meaning": "Mauvais contact sur la prise murale ou sécurité thermique enclenchée.",
+          "solution": "Testez la prise avec un autre appareil et laissez refroidir la friteuse si elle a subie une utilisation intensive prolongée."
+        },
+        {
+          "code": "Fumée blanche sortant du tiroir",
+          "meaning": "Accumulation de graisse au fond de la cuve sous la grille de cuisson.",
+          "solution": "Retirez la grille, videz l'excès de graisse et nettoyez soigneusement le fond du tiroir après chaque cuisson grasse."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille de cuisson amovible anti-adhésive EY2018",
+          "part_number": "SS-994500 (ou réf. constructeur adaptable EY20)",
+          "frequency": "Remplacement en cas de détérioration du revêtement (tous les 2 ans)",
+          "why_replace": "Une grille écaillée fait coller les aliments et complique le nettoyage manuel.",
+          "search_keywords": "Moulinex Easy Fry Compact EY201820 grille panier de remplacement",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroir cuve complet de rechange",
+          "part_number": "Réf. constructeur adaptable EY2018",
+          "frequency": "En cas de chute ou de fissure du plastique",
+          "why_replace": "Garantit l'étanchéité thermique et la sécurité du verrouillage du panier.",
+          "search_keywords": "Moulinex Easy Fry Compact tiroir cuve bac de rechange EY201820",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse de nettoyage douce multi-usages",
+          "part_number": "Réf. universelle entretien Airfryer",
+          "frequency": "Achat unique",
+          "why_replace": "Permet de nettoyer les coins exigus et les recoins de la résistance sans rayer les parois.",
+          "search_keywords": "brosse nettoyage souple pour friteuse sans huile airfryer",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment enlever les taches de graisse incrustées sur la cuve de l'Easy Fry Compact ?",
+          "answer": "Utilisez une pâte à base de bicarbonate de soude et d'eau, laissez agir 15 minutes puis frottez avec le côté non abrasif d'une éponge."
+        },
+        {
+          "question": "Le panier de l'EY201820 passe-t-il au lave-vaisselle ?",
+          "answer": "Oui, le tiroir et la grille amovible sont compatibles lave-vaisselle."
+        },
+        {
+          "question": "Pourquoi mon appareil dégage-t-il une odeur de plastique neuf lors des premières utilisations ?",
+          "answer": "C'est normal, la couche protectrice chauffante dégage une légère odeur qui disparaît généralement après 3 ou 4 utilisations à vide à 200°C."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Moulinex-Moulinex-Easy-Fry--Compact-EY201820---Pièces--Entretien-12-19"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-19T11:43:46.583257+00:00",
-  "total_appliances": 100,
+  "generated_at": "2026-12-19T16:47:21.952237+00:00",
+  "total_appliances": 102,
   "supported_languages": [
     "fr",
     "en",
@@ -16389,7 +16389,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/DeLonghi-Dinamica-Plus-ECAM-37095T---Pièces--Entretien-12-19",
       "common_codes": [
         {
           "code": "Voyant Détartrage requis (Gouttes d'eau)",
@@ -16549,6 +16549,312 @@
         {
           "question": "Que faire si le café coule trop lentement ou goutte à goutte ?",
           "answer": "Cela indique généralement un entartrage du circuit ou une mouture de café trop fine. Lancez un cycle de détartrage et, si besoin, ajustez la molette de réglage de mouture dans le moulin vers un chiffre plus élevé."
+        }
+      ]
+    },
+    {
+      "slug": "philips-series-5000-na552-00-entretien-accessoires",
+      "brand": "Philips",
+      "model": "Philips Airfryer Série 5000 Double Zone NA552/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien Philips Airfryer NA552/00. Trouvez les accessoires, paniers anti-adhésifs et conseils de nettoyage pour votre friteuse sans huile.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-series-5000-na552-00-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-5000-na552-00-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant de nettoyage panier (Clean)",
+          "meaning": "Rappel périodique pour nettoyer les résidus de graisse après plusieurs cuissons.",
+          "solution": "Retirez les tiroirs, lavez-les à l'eau chaude savonneuse avec une éponge non abrasive ou passez-les au lave-vaisselle."
+        },
+        {
+          "code": "Code Erreur E1 (Surchauffe)",
+          "meaning": "La sonde thermique détecte une température anormale ou un flux d'air obstrué.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes et vérifiez qu'aucun papier cuisson n'obstrue la résistance supérieure."
+        },
+        {
+          "code": "Absence de chauffe (Voyant clignotant)",
+          "meaning": "L'un des deux tiroirs n'est pas complètement enclenché dans son logement.",
+          "solution": "Retirez le bac récalcitrant, vérifiez l'absence de résidus sur les connecteurs et réinsérez-le fermement jusqu'au clic."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Paire de tiroirs anti-adhésifs de remplacement",
+          "part_number": "Réf. constructeur adaptable NA552",
+          "frequency": "En cas de rayure profonde du revêtement (tous les 2 à 3 ans)",
+          "why_replace": "L'usure du revêtement anti-adhésif provoque l'attachement des aliments et altère la cuisson.",
+          "search_keywords": "Philips Airfryer NA552 00 tiroir bac panier de remplacement anti-adhésif",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA552+00+tiroir+bac+panier+de+remplacement+anti-adh%C3%A9sif&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Grilles de cuisson croustillantes amovibles",
+          "part_number": "Réf. constructeur adaptable NA552-PLATE",
+          "frequency": "Remplacement en cas de perte ou d'usure du revêtement (tous les 2 ans)",
+          "why_replace": "Permet de maintenir l'écoulement optimal des graisses sous les aliments pour conserver l'effet croustillant.",
+          "search_keywords": "Philips Airfryer Série 5000 grille plaque croustillante NA552 00",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+S%C3%A9rie+5000+grille+plaque+croustillante+NA552+00&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Lot de 100 feuilles de papier cuisson perforé jetable",
+          "part_number": "Réf. universelle Airfryer double zone",
+          "frequency": "À chaque utilisation selon les besoins",
+          "why_replace": "Facilite le nettoyage des fonds de cuve et évite les projections directes de graisses tenaces.",
+          "search_keywords": "papier cuisson airfryer perforé jetable compatible double zone",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=papier+cuisson+airfryer+perfor%C3%A9+jetable+compatible+double+zone&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les résistances situées en haut des bacs ?",
+          "answer": "Débranchez l'appareil froid, utilisez une éponge légèrement humide pour dégraisser délicatement la résistance sans forcer."
+        },
+        {
+          "question": "Puis-je mettre les tiroirs de l'Airfryer NA552/00 au lave-vaisselle ?",
+          "answer": "Oui, les paniers et plaques de cuisson sont compatibles lave-vaisselle, bien qu'un lavage à la main prolonge la durée de vie du revêtement."
+        },
+        {
+          "question": "Comment éliminer les odeurs tenaises de cuisson dans les tiroirs ?",
+          "answer": "Laissez tremper les tiroirs dans de l'eau chaude additionnée de vinaigre blanc et de bicarbonate de soude pendant 30 minutes."
+        }
+      ]
+    },
+    {
+      "slug": "moulinex-easy-fry-and-compact-ez201820-entretien",
+      "brand": "Moulinex",
+      "model": "Moulinex Easy Fry & Compact EY201820",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Moulinex Easy Fry & Compact EY201820. Pièces détachées, nettoyage du panier et astuces pour prolonger la vie de votre friteuse.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Minuteur bloqué ou sonnerie silencieuse",
+          "meaning": "Bloquage mécanique de la molette analogique par des résidus de graisse figée.",
+          "solution": "Nettoyez le pourtour de la molette avec un coton-tige imbibé d'eau chaude et de liquide vaisselle, puis séchez."
+        },
+        {
+          "code": "Voyant d'alimentation éteint malgré le branchement",
+          "meaning": "Mauvais contact sur la prise murale ou sécurité thermique enclenchée.",
+          "solution": "Testez la prise avec un autre appareil et laissez refroidir la friteuse si elle a subie une utilisation intensive prolongée."
+        },
+        {
+          "code": "Fumée blanche sortant du tiroir",
+          "meaning": "Accumulation de graisse au fond de la cuve sous la grille de cuisson.",
+          "solution": "Retirez la grille, videz l'excès de graisse et nettoyez soigneusement le fond du tiroir après chaque cuisson grasse."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Grille de cuisson amovible anti-adhésive EY2018",
+          "part_number": "SS-994500 (ou réf. constructeur adaptable EY20)",
+          "frequency": "Remplacement en cas de détérioration du revêtement (tous les 2 ans)",
+          "why_replace": "Une grille écaillée fait coller les aliments et complique le nettoyage manuel.",
+          "search_keywords": "Moulinex Easy Fry Compact EY201820 grille panier de remplacement",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tiroir cuve complet de rechange",
+          "part_number": "Réf. constructeur adaptable EY2018",
+          "frequency": "En cas de chute ou de fissure du plastique",
+          "why_replace": "Garantit l'étanchéité thermique et la sécurité du verrouillage du panier.",
+          "search_keywords": "Moulinex Easy Fry Compact tiroir cuve bac de rechange EY201820",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse de nettoyage douce multi-usages",
+          "part_number": "Réf. universelle entretien Airfryer",
+          "frequency": "Achat unique",
+          "why_replace": "Permet de nettoyer les coins exigus et les recoins de la résistance sans rayer les parois.",
+          "search_keywords": "brosse nettoyage souple pour friteuse sans huile airfryer",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=brosse+nettoyage+souple+pour+friteuse+sans+huile+airfryer&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment enlever les taches de graisse incrustées sur la cuve de l'Easy Fry Compact ?",
+          "answer": "Utilisez une pâte à base de bicarbonate de soude et d'eau, laissez agir 15 minutes puis frottez avec le côté non abrasif d'une éponge."
+        },
+        {
+          "question": "Le panier de l'EY201820 passe-t-il au lave-vaisselle ?",
+          "answer": "Oui, le tiroir et la grille amovible sont compatibles lave-vaisselle."
+        },
+        {
+          "question": "Pourquoi mon appareil dégage-t-il une odeur de plastique neuf lors des premières utilisations ?",
+          "answer": "C'est normal, la couche protectrice chauffante dégage une légère odeur qui disparaît généralement après 3 ou 4 utilisations à vide à 200°C."
         }
       ]
     }
