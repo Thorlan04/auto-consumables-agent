@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-19T04:36:13.093668+00:00",
-  "total_appliances": 99,
+  "generated_at": "2026-12-19T11:43:46.583257+00:00",
+  "total_appliances": 100,
   "supported_languages": [
     "fr",
     "en",
@@ -16364,6 +16364,191 @@
         {
           "question": "Comment régler la finesse de mouture sur la Jura Z10 ?",
           "answer": "La Z10 est dotée du broyeur à réglage automatique (P.A.G.2+). Le réglage de la mouture s'effectue directement de manière électronique via l'écran tactile selon la spécialité choisie."
+        }
+      ]
+    },
+    {
+      "slug": "delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage",
+      "brand": "De'Longhi",
+      "model": "Dinamica Plus ECAM 370.95.T",
+      "category": "Machines à Café à Grains",
+      "meta_description": "Guide d'entretien De'Longhi Dinamica Plus ECAM 370.95.T : détartrage, cartouche filtrante DLSC002 et nettoyage du bloc infuseur sans outil.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Détartrage requis (Gouttes d'eau)",
+          "meaning": "La machine a atteint son compteur de cycles et le calcaire s'est accumulé dans le circuit hydraulique.",
+          "solution": "Lancez immédiatement le programme de détartrage automatique en utilisant le liquide détartrant De'Longhi EcoDecalk."
+        },
+        {
+          "code": "Voyant Bac à marc manquant ou plein",
+          "meaning": "Le réceptacle à marc de café est soit plein, soit mal inséré dans la machine.",
+          "solution": "Retirez le bac à marc, videz le marc de café dans la poubelle, rincez-le à l'eau claire et remettez-le fermement en place."
+        },
+        {
+          "code": "Voyant Absence d'eau ou Réservoir vide",
+          "meaning": "Le niveau d'eau dans le réservoir est trop bas ou le réservoir est mal positionné sur son socle.",
+          "solution": "Remplissez le réservoir avec de l'eau fraîche du robinet jusqu'au niveau MAX et poussez-le à fond pour enclencher le capteur."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Cartouche filtrante anti-tartre",
+          "part_number": "DLSC002",
+          "frequency": "Tous les 2 mois",
+          "why_replace": "Un filtre à eau saturé ne protège plus la chaudière contre le calcaire et altère le goût de votre espresso.",
+          "search_keywords": "DeLonghi DLSC002 cartouche filtrante eau",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Liquide détartrant écologique",
+          "part_number": "EcoDecalk DLSC500",
+          "frequency": "Tous les 3 mois selon la dureté de l'eau",
+          "why_replace": "L'accumulation de tartre obstrue les conduits, baisse la température du café et peut endommager la pompe.",
+          "search_keywords": "DeLonghi EcoDecalk détartrant 500ml",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Kit de nettoyage du mousseur à lait (Carafe LatteCrema)",
+          "part_number": "Réf. constructeur adaptable ECAM370",
+          "frequency": "Après chaque utilisation (nettoyage rapide) et mensuel en profondeur",
+          "why_replace": "Des résidus de lait séché bloquent le circuit de mousse et provoquent des problèmes d'hygiène et de débit.",
+          "search_keywords": "DeLonghi LatteCrema carafe nettoyage",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DeLonghi+LatteCrema+carafe+nettoyage&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Pastilles de nettoyage pour circuit de café",
+          "part_number": "DLSC306",
+          "frequency": "Tous les mois",
+          "why_replace": "Élimine les huiles et graisses de café incrustées dans le groupe infuseur et le bec verseur.",
+          "search_keywords": "DeLonghi pastilles nettoyage huiles café DLSC306",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DeLonghi+pastilles+nettoyage+huiles+caf%C3%A9+DLSC306&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer le groupe infuseur de la Dinamica Plus ?",
+          "answer": "Éteignez la machine, ouvrez la porte latérale, appuyez sur les deux boutons rouges de déverrouillage du bloc infuseur et sortez-le. Rincez-le abondamment à l'eau tiède sans produit vaisselle, puis laissez-le sécher à l'air libre avant de le réinsérer."
+        },
+        {
+          "question": "Comment lancer le détartrage de la De'Longhi Dinamica Plus ?",
+          "answer": "Accédez au menu réglages sur l'écran tactile, sélectionnez l'option 'Détartrage' et suivez pas à pas les instructions affichées à l'écran en versant le détartrant et l'eau dans le réservoir."
+        },
+        {
+          "question": "Que faire si le café coule trop lentement ou goutte à goutte ?",
+          "answer": "Cela indique généralement un entartrage du circuit ou une mouture de café trop fine. Lancez un cycle de détartrage et, si besoin, ajustez la molette de réglage de mouture dans le moulin vers un chiffre plus élevé."
         }
       ]
     }

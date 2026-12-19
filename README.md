@@ -38,7 +38,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (99 Modèles Référencés)
+## 📋 Répertoire des Appareils Traités (100 Modèles Référencés)
 *Dernière synchronisation automatique : 2026-12-19 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
@@ -142,6 +142,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Xiaomi Xiaomi Robot Vacuum X20 Max** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Xiaomi-Xiaomi-Robot-Vacuum-X20-Max---Pièces--Entretien-12-18) | • [Filtre HEPA lavable Xiaomi X20 Max](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+filtre+HEPA+de+rechange&tag=autoconsom-21)<br>• [Brosse principale rotative anti-emmêlement](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Max+brosse+principale&tag=autoconsom-21) |
 | **Ninja Ninja Foodi FlexDrawer 10,4L (AF500EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-FlexDrawer-104L-AF500EU---Pièces--Entretien-12-18) | • [Plaque de cuisson antiadhésive Crisper Plate](https://www.amazon.fr/s?k=Ninja+Foodi+FlexDrawer+AF500EU+plaque+crisper+antiadh%C3%A9sive+accessoire&tag=autoconsom-21)<br>• [Tiroir cuve principal 10,4L](https://www.amazon.fr/s?k=Ninja+AF500EU+tiroir+bac+cuve+de+rechange+air+fryer&tag=autoconsom-21) |
 | **Jura Jura Z10 Aluminium Dark Grey (15355)** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/jura-z10-15355-entretien-detartrage.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Jura-Jura-Z10-Aluminium-Dark-Grey-15355---Pièces--Entretien-12-18) | • [Cartouche filtrante Jura Claris Smart+](https://www.amazon.fr/s?k=Jura+Claris+Smart+plus+cartouche+filtrante+71769&tag=autoconsom-21)<br>• [Pastilles de nettoyage Jura 3 en 1](https://www.amazon.fr/s?k=Jura+pastilles+de+nettoyage+3+en+1+24228&tag=autoconsom-21) |
+| **De'Longhi Dinamica Plus ECAM 370.95.T** | Machines à Café à Grains | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html) | [Miroir Telegra.ph ↗](https://telegra.ph/DeLonghi-Dinamica-Plus-ECAM-37095T---Pièces--Entretien-12-19) | • [Cartouche filtrante anti-tartre](https://www.amazon.fr/s?k=DeLonghi+DLSC002+cartouche+filtrante+eau&tag=autoconsom-21)<br>• [Liquide détartrant écologique](https://www.amazon.fr/s?k=DeLonghi+EcoDecalk+d%C3%A9tartrant+500ml&tag=autoconsom-21) |
 
 ---
 
