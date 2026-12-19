@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-19T16:47:21.952237+00:00",
+  "generated_at": "2026-12-19T21:01:31.099057+00:00",
   "total_appliances": 102,
   "supported_languages": [
     "fr",
@@ -16574,7 +16574,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-series-5000-na552-00-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-5000-na552-00-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Philips-Philips-Airfryer-Série-5000-Double-Zone-NA55200---Pièces--Entretien-12-19",
       "common_codes": [
         {
           "code": "Voyant de nettoyage panier (Clean)",
@@ -16727,7 +16727,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Moulinex-Moulinex-Easy-Fry--Compact-EY201820---Pièces--Entretien-12-19",
       "common_codes": [
         {
           "code": "Minuteur bloqué ou sonnerie silencieuse",
