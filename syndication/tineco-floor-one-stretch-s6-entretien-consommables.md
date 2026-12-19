@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Tineco Floor One Stretch S6"
 description: "Guide d'entretien complet pour Tineco Floor One Stretch S6. Rouleau brosse, filtre HEPA, solution nettoyante et astuces anti-odeur sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-entretien-consommables.html"
-published_at: "2026-12-18"
+published_at: "2026-12-19"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

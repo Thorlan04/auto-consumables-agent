@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone AF450EU: Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Ninja Ninja Foodi Max DualZone AF450EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-foodi-max-dualzone-af450eu-entretien-accessoires.html"
-published_at: "2026-12-18"
+published_at: "2026-12-19"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

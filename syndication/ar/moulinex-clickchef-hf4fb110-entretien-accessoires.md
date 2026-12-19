@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-18"
+published_at: "2026-12-19"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

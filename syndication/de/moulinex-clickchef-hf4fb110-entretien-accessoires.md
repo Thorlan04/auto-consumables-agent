@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-18"
+published_at: "2026-12-19"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

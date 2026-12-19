@@ -2,7 +2,7 @@
 title: "Jura Jura Z10 Aluminium Dark Grey (15355): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Jura Jura Z10 Aluminium Dark Grey (15355)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/jura-z10-15355-entretien-detartrage.html"
-published_at: "2026-12-18"
+published_at: "2026-12-19"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
