@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-20T04:23:59.112247+00:00",
-  "total_appliances": 102,
+  "generated_at": "2026-12-20T11:51:18.123094+00:00",
+  "total_appliances": 104,
   "supported_languages": [
     "fr",
     "en",
@@ -16855,6 +16855,344 @@
         {
           "question": "Pourquoi mon appareil dégage-t-il une odeur de plastique neuf lors des premières utilisations ?",
           "answer": "C'est normal, la couche protectrice chauffante dégage une légère odeur qui disparaît généralement après 3 ou 4 utilisations à vide à 200°C."
+        }
+      ]
+    },
+    {
+      "slug": "dreame-dreamebot-x50-ultra-entretien-consommables",
+      "brand": "Dreame",
+      "model": "DreameBot X50 Ultra",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien et consommables officiels pour Dreame X50 Ultra : brosses, filtres HEPA et serpillères. Références PN et conseils de nettoyage.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Erreur Brosse Principale Bloquée",
+          "meaning": "Des cheveux ou des débris sont enroulés autour de la brosse rotative anti-enchevêtrement.",
+          "solution": "Retirez la brosse en clipsant les loquets, ôtez les débris à la main et remettez-la en place."
+        },
+        {
+          "code": "Voyant Station de Vidage - Sac Plein",
+          "meaning": "Le sac à poussière jetable de la station automatique a atteint sa capacité maximale.",
+          "solution": "Ouvrez le capot de la station, retirez le sac plein par sa languette et insérez un sac neuf compatible."
+        },
+        {
+          "code": "Alerte Réservoir d'Eau Sale",
+          "meaning": "Le bac de récupération des eaux usées de la station est plein ou mal positionné.",
+          "solution": "Retirez le bac, videz-le dans l'évier, rincez-le à l'eau claire et remettez-le bien encliqueté."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit l'aspiration et laisse passer les fines particules de poussière.",
+          "search_keywords": "Dreame X50 Ultra filtre HEPA de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Serpillères rotatives mop",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 2 à 3 mois",
+          "why_replace": "L'usure des fibres diminue l'efficacité du lavage et du récurage des sols durs.",
+          "search_keywords": "Dreame X50 Ultra serpillères microfibre de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse latérale à 3 branches",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Des brins tordus ou cassés réduisent la capacité du robot à ramasser les saletés le long des plinthes.",
+          "search_keywords": "Dreame X50 Ultra brosse laterale",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Sac à poussière jetable pour station",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 60 jours",
+          "why_replace": "Un sac trop rempli obstrue le conduit d'aspiration de la base automatique.",
+          "search_keywords": "Dreame X50 Ultra sacs station aspiration",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence faut-il nettoyer les serpillères du Dreame X50 Ultra ?",
+          "answer": "La station gère le lavage automatique à l'eau chaude après chaque cycle, mais il est recommandé de laver les serpillères en machine à 30°C sans adoucissant tous les mois."
+        },
+        {
+          "question": "Comment réinitialiser l'alarme de changement de filtre ?",
+          "answer": "Vous pouvez réinitialiser le compteur de maintenance directement depuis l'application mobile Dreamehome dans les paramètres de consommables de l'appareil."
+        },
+        {
+          "question": "Le robot signale une erreur de capteurs de vide, que faire ?",
+          "answer": "Nettoyez délicatement les petits capteurs situés sous le pare-chocs et sous le robot à l'aide d'un chiffon microfibre sec et propre."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja Foodi Max DualZone AF451EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien, bacs et accessoires pour Ninja DualZone AF451EU. Conseils de nettoyage sans outil et plaques de cuisson de rechange.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Code Erreur E01 / E02",
+          "meaning": "Anomalie de sonde thermique ou surchauffe détectée dans l'un des tiroirs.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes et vérifiez qu'aucun aliment ne bloque la circulation d'air."
+        },
+        {
+          "code": "Voyant Préchauffage / Shake Clignotant",
+          "meaning": "Rappel de mi-cuisson pour secouer ou retourner les aliments dans les bacs.",
+          "solution": "Retirez le tiroir concerné, secouez délicatement les aliments puis remettez le bac en place pour reprendre la cuisson."
+        },
+        {
+          "code": "Absence de Détection de Tiroir",
+          "meaning": "Le tiroir de cuisson n'est pas inséré correctement ou des résidus bloquent les contacts.",
+          "solution": "Retirez le bac, nettoyez les glissières et le contour avec une éponge humide, puis réinsérez fermement."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson anti-adhésives",
+          "part_number": "AF400-CRISP (Adaptable AF451EU)",
+          "frequency": "Tous les 12 mois ou selon usure du revêtement",
+          "why_replace": "Un revêtement écaillé fait coller les aliments et complique le nettoyage des grilles.",
+          "search_keywords": "Ninja AF451EU plaques de cuisson crisper de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tiroir de cuisson principal 4,75L",
+          "part_number": "Réf. constructeur adaptable AF451EU",
+          "frequency": "En cas de chute ou de rayure profonde",
+          "why_replace": "Un bac endommagé ou fissuré ne retient plus correctement la chaleur et l'humidité.",
+          "search_keywords": "Ninja AF451EU bac tiroir air fryer",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Spray nettoyant doux dégraissant",
+          "part_number": "Produit d'entretien multi-surfaces",
+          "frequency": "Utilisation après chaque cuisson",
+          "why_replace": "Prévient l'accumulation de graisses cuites qui provoquent des fumées désagréables.",
+          "search_keywords": "spray nettoyant degraissant air fryer",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on mettre les bacs du Ninja AF451EU au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les plaques de cuisson sont dotés d'un revêtement antiadhésif compatible avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Comment éliminer les odeurs persistantes de cuisson dans les tiroirs ?",
+          "answer": "Faites fonctionner l'appareil pendant 10 minutes à 200°C avec un bol rempli d'eau et de jus de citron, puis rincez à l'eau claire."
+        },
+        {
+          "question": "Pourquoi de la fumée blanche s'échappe-t-elle du tiroir ?",
+          "answer": "Cela provient généralement d'excès de graisses ou de jus d'aliments très gras accumulés au fond du tiroir. Nettoyez le bac après chaque utilisation."
         }
       ]
     }

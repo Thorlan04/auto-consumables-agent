@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-20
-> Total appareils répertoriés : 102
+> Total appareils répertoriés : 104
 
 ---
 
@@ -4124,5 +4124,86 @@
   **R :** Oui, le tiroir et la grille amovible sont compatibles lave-vaisselle.
 - **Q : Pourquoi mon appareil dégage-t-il une odeur de plastique neuf lors des premières utilisations ?**
   **R :** C'est normal, la couche protectrice chauffante dégage une légère odeur qui disparaît généralement après 3 ou 4 utilisations à vide à 200°C.
+
+---
+
+## Dreame DreameBot X50 Ultra
+- **Catégorie :** Robots Aspirateurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html
+- **Résumé d'Entretien :** Guide d'entretien et consommables officiels pour Dreame X50 Ultra : brosses, filtres HEPA et serpillères. Références PN et conseils de nettoyage.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Erreur Brosse Principale Bloquée | Des cheveux ou des débris sont enroulés autour de la brosse rotative anti-enchevêtrement. | Retirez la brosse en clipsant les loquets, ôtez les débris à la main et remettez-la en place. |
+| Voyant Station de Vidage - Sac Plein | Le sac à poussière jetable de la station automatique a atteint sa capacité maximale. | Ouvrez le capot de la station, retirez le sac plein par sa languette et insérez un sac neuf compatible. |
+| Alerte Réservoir d'Eau Sale | Le bac de récupération des eaux usées de la station est plein ou mal positionné. | Retirez le bac, videz-le dans l'évier, rincez-le à l'eau claire et remettez-le bien encliqueté. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre HEPA lavable | Réf. constructeur adaptable X50 | Tous les 3 à 6 mois | Un filtre encrassé réduit l'aspiration et laisse passer les fines particules de poussière. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21) |
+| Serpillères rotatives mop | Réf. constructeur adaptable X50 | Tous les 2 à 3 mois | L'usure des fibres diminue l'efficacité du lavage et du récurage des sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21) |
+| Brosse latérale à 3 branches | Réf. constructeur adaptable X50 | Tous les 6 mois | Des brins tordus ou cassés réduisent la capacité du robot à ramasser les saletés le long des plinthes. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Dreame+X50+Ultra+brosse+laterale&tag=autoconsom-21) |
+| Sac à poussière jetable pour station | Réf. constructeur adaptable X50 | Tous les 60 jours | Un sac trop rempli obstrue le conduit d'aspiration de la base automatique. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Dreame+X50+Ultra+sacs+station+aspiration&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : À quelle fréquence faut-il nettoyer les serpillères du Dreame X50 Ultra ?**
+  **R :** La station gère le lavage automatique à l'eau chaude après chaque cycle, mais il est recommandé de laver les serpillères en machine à 30°C sans adoucissant tous les mois.
+- **Q : Comment réinitialiser l'alarme de changement de filtre ?**
+  **R :** Vous pouvez réinitialiser le compteur de maintenance directement depuis l'application mobile Dreamehome dans les paramètres de consommables de l'appareil.
+- **Q : Le robot signale une erreur de capteurs de vide, que faire ?**
+  **R :** Nettoyez délicatement les petits capteurs situés sous le pare-chocs et sous le robot à l'aide d'un chiffon microfibre sec et propre.
+
+---
+
+## Ninja Ninja Foodi Max DualZone AF451EU
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien, bacs et accessoires pour Ninja DualZone AF451EU. Conseils de nettoyage sans outil et plaques de cuisson de rechange.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Code Erreur E01 / E02 | Anomalie de sonde thermique ou surchauffe détectée dans l'un des tiroirs. | Débranchez l'appareil, laissez-le refroidir 30 minutes et vérifiez qu'aucun aliment ne bloque la circulation d'air. |
+| Voyant Préchauffage / Shake Clignotant | Rappel de mi-cuisson pour secouer ou retourner les aliments dans les bacs. | Retirez le tiroir concerné, secouez délicatement les aliments puis remettez le bac en place pour reprendre la cuisson. |
+| Absence de Détection de Tiroir | Le tiroir de cuisson n'est pas inséré correctement ou des résidus bloquent les contacts. | Retirez le bac, nettoyez les glissières et le contour avec une éponge humide, puis réinsérez fermement. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaques de cuisson anti-adhésives | AF400-CRISP (Adaptable AF451EU) | Tous les 12 mois ou selon usure du revêtement | Un revêtement écaillé fait coller les aliments et complique le nettoyage des grilles. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21) |
+| Tiroir de cuisson principal 4,75L | Réf. constructeur adaptable AF451EU | En cas de chute ou de rayure profonde | Un bac endommagé ou fissuré ne retient plus correctement la chaleur et l'humidité. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21) |
+| Spray nettoyant doux dégraissant | Produit d'entretien multi-surfaces | Utilisation après chaque cuisson | Prévient l'accumulation de graisses cuites qui provoquent des fumées désagréables. | [Amazon.fr ↗](https://www.amazon.fr/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=spray+nettoyant+degraissant+air+fryer&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Peut-on mettre les bacs du Ninja AF451EU au lave-vaisselle ?**
+  **R :** Oui, les tiroirs et les plaques de cuisson sont dotés d'un revêtement antiadhésif compatible avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie.
+- **Q : Comment éliminer les odeurs persistantes de cuisson dans les tiroirs ?**
+  **R :** Faites fonctionner l'appareil pendant 10 minutes à 200°C avec un bol rempli d'eau et de jus de citron, puis rincez à l'eau claire.
+- **Q : Pourquoi de la fumée blanche s'échappe-t-elle du tiroir ?**
+  **R :** Cela provient généralement d'excès de graisses ou de jus d'aliments très gras accumulés au fond du tiroir. Nettoyez le bac après chaque utilisation.
 
 ---

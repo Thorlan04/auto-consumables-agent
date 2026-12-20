@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-20T04:23:58.324583+00:00",
-  "total_guides": 102,
+  "last_updated": "2026-12-20T11:51:16.775558+00:00",
+  "total_guides": 104,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -7006,6 +7006,146 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Moulinex-Moulinex-Easy-Fry--Compact-EY201820---Pièces--Entretien-12-19"
+    },
+    {
+      "slug": "dreame-dreamebot-x50-ultra-entretien-consommables",
+      "title": "Entretien et Consommables Dreame DreameBot X50 Ultra",
+      "brand": "Dreame",
+      "model": "DreameBot X50 Ultra",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien et consommables officiels pour Dreame X50 Ultra : brosses, filtres HEPA et serpillères. Références PN et conseils de nettoyage.",
+      "common_codes": [
+        {
+          "code": "Erreur Brosse Principale Bloquée",
+          "meaning": "Des cheveux ou des débris sont enroulés autour de la brosse rotative anti-enchevêtrement.",
+          "solution": "Retirez la brosse en clipsant les loquets, ôtez les débris à la main et remettez-la en place."
+        },
+        {
+          "code": "Voyant Station de Vidage - Sac Plein",
+          "meaning": "Le sac à poussière jetable de la station automatique a atteint sa capacité maximale.",
+          "solution": "Ouvrez le capot de la station, retirez le sac plein par sa languette et insérez un sac neuf compatible."
+        },
+        {
+          "code": "Alerte Réservoir d'Eau Sale",
+          "meaning": "Le bac de récupération des eaux usées de la station est plein ou mal positionné.",
+          "solution": "Retirez le bac, videz-le dans l'évier, rincez-le à l'eau claire et remettez-le bien encliqueté."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit l'aspiration et laisse passer les fines particules de poussière.",
+          "search_keywords": "Dreame X50 Ultra filtre HEPA de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Serpillères rotatives mop",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 2 à 3 mois",
+          "why_replace": "L'usure des fibres diminue l'efficacité du lavage et du récurage des sols durs.",
+          "search_keywords": "Dreame X50 Ultra serpillères microfibre de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse latérale à 3 branches",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Des brins tordus ou cassés réduisent la capacité du robot à ramasser les saletés le long des plinthes.",
+          "search_keywords": "Dreame X50 Ultra brosse laterale",
+          "affiliate_url": null
+        },
+        {
+          "name": "Sac à poussière jetable pour station",
+          "part_number": "Réf. constructeur adaptable X50",
+          "frequency": "Tous les 60 jours",
+          "why_replace": "Un sac trop rempli obstrue le conduit d'aspiration de la base automatique.",
+          "search_keywords": "Dreame X50 Ultra sacs station aspiration",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "À quelle fréquence faut-il nettoyer les serpillères du Dreame X50 Ultra ?",
+          "answer": "La station gère le lavage automatique à l'eau chaude après chaque cycle, mais il est recommandé de laver les serpillères en machine à 30°C sans adoucissant tous les mois."
+        },
+        {
+          "question": "Comment réinitialiser l'alarme de changement de filtre ?",
+          "answer": "Vous pouvez réinitialiser le compteur de maintenance directement depuis l'application mobile Dreamehome dans les paramètres de consommables de l'appareil."
+        },
+        {
+          "question": "Le robot signale une erreur de capteurs de vide, que faire ?",
+          "answer": "Nettoyez délicatement les petits capteurs situés sous le pare-chocs et sous le robot à l'aide d'un chiffon microfibre sec et propre."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Dreame-DreameBot-X50-Ultra---Pièces--Entretien-12-20"
+    },
+    {
+      "slug": "ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires",
+      "title": "Entretien et Accessoires Ninja Foodi Max DualZone AF451EU",
+      "brand": "Ninja",
+      "model": "Ninja Foodi Max DualZone AF451EU",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien, bacs et accessoires pour Ninja DualZone AF451EU. Conseils de nettoyage sans outil et plaques de cuisson de rechange.",
+      "common_codes": [
+        {
+          "code": "Code Erreur E01 / E02",
+          "meaning": "Anomalie de sonde thermique ou surchauffe détectée dans l'un des tiroirs.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir 30 minutes et vérifiez qu'aucun aliment ne bloque la circulation d'air."
+        },
+        {
+          "code": "Voyant Préchauffage / Shake Clignotant",
+          "meaning": "Rappel de mi-cuisson pour secouer ou retourner les aliments dans les bacs.",
+          "solution": "Retirez le tiroir concerné, secouez délicatement les aliments puis remettez le bac en place pour reprendre la cuisson."
+        },
+        {
+          "code": "Absence de Détection de Tiroir",
+          "meaning": "Le tiroir de cuisson n'est pas inséré correctement ou des résidus bloquent les contacts.",
+          "solution": "Retirez le bac, nettoyez les glissières et le contour avec une éponge humide, puis réinsérez fermement."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson anti-adhésives",
+          "part_number": "AF400-CRISP (Adaptable AF451EU)",
+          "frequency": "Tous les 12 mois ou selon usure du revêtement",
+          "why_replace": "Un revêtement écaillé fait coller les aliments et complique le nettoyage des grilles.",
+          "search_keywords": "Ninja AF451EU plaques de cuisson crisper de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroir de cuisson principal 4,75L",
+          "part_number": "Réf. constructeur adaptable AF451EU",
+          "frequency": "En cas de chute ou de rayure profonde",
+          "why_replace": "Un bac endommagé ou fissuré ne retient plus correctement la chaleur et l'humidité.",
+          "search_keywords": "Ninja AF451EU bac tiroir air fryer",
+          "affiliate_url": null
+        },
+        {
+          "name": "Spray nettoyant doux dégraissant",
+          "part_number": "Produit d'entretien multi-surfaces",
+          "frequency": "Utilisation après chaque cuisson",
+          "why_replace": "Prévient l'accumulation de graisses cuites qui provoquent des fumées désagréables.",
+          "search_keywords": "spray nettoyant degraissant air fryer",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on mettre les bacs du Ninja AF451EU au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les plaques de cuisson sont dotés d'un revêtement antiadhésif compatible avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Comment éliminer les odeurs persistantes de cuisson dans les tiroirs ?",
+          "answer": "Faites fonctionner l'appareil pendant 10 minutes à 200°C avec un bol rempli d'eau et de jus de citron, puis rincez à l'eau claire."
+        },
+        {
+          "question": "Pourquoi de la fumée blanche s'échappe-t-elle du tiroir ?",
+          "answer": "Cela provient généralement d'excès de graisses ou de jus d'aliments très gras accumulés au fond du tiroir. Nettoyez le bac après chaque utilisation."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF451EU---Pièces--Entretien-12-20"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
