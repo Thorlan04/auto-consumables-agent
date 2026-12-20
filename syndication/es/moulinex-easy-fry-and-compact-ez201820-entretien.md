@@ -2,7 +2,7 @@
 title: "Moulinex Moulinex Easy Fry & Compact EY201820: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Moulinex Moulinex Easy Fry & Compact EY201820."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

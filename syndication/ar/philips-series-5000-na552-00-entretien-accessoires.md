@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 5000 Double Zone NA552/00: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Philips Philips Airfryer Série 5000 Double Zone NA552/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

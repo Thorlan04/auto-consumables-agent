@@ -2,7 +2,7 @@
 title: "De'Longhi Dinamica Plus ECAM 370.95.T: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز De'Longhi Dinamica Plus ECAM 370.95.T."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

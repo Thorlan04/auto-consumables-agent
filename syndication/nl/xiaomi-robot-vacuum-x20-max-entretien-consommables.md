@@ -2,7 +2,7 @@
 title: "Xiaomi Xiaomi Robot Vacuum X20 Max: Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Xiaomi Xiaomi Robot Vacuum X20 Max."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Philips Airfryer Série 3000 Dual Zone NA352/00: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Philips Airfryer Série 3000 Dual Zone NA352/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-na352-00-entretien-accessoires.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

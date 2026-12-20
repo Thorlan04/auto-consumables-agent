@@ -2,7 +2,7 @@
 title: "Moulinex Easy Fry Mega 9L (EY85580): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Moulinex Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

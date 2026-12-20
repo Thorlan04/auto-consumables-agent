@@ -2,7 +2,7 @@
 title: "Guide d'entretien et consommables Xiaomi Robot Vacuum X20+"
 description: "Maintenez votre Xiaomi Robot Vacuum X20+ au top : sacs à poussière, brosses latérales et filtres HEPA d'origine. Guide complet sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

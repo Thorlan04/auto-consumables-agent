@@ -2,7 +2,7 @@
 title: "Entretien et Accessoires Moulinex Easy Fry & Compact EY201820"
 description: "Guide d'entretien pour Moulinex Easy Fry & Compact EY201820. Pièces détachées, nettoyage du panier et astuces pour prolonger la vie de votre friteuse."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
-published_at: "2026-12-19"
+published_at: "2026-12-20"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
