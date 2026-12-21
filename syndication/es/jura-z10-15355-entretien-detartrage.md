@@ -2,7 +2,7 @@
 title: "Jura Jura Z10 Aluminium Dark Grey (15355): Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Jura Jura Z10 Aluminium Dark Grey (15355)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/jura-z10-15355-entretien-detartrage.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

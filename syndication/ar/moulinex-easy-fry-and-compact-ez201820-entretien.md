@@ -2,7 +2,7 @@
 title: "Moulinex Moulinex Easy Fry & Compact EY201820: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Moulinex Moulinex Easy Fry & Compact EY201820."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

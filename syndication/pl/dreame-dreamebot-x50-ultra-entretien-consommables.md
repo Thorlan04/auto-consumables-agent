@@ -2,7 +2,7 @@
 title: "Dreame DreameBot X50 Ultra: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Dreame DreameBot X50 Ultra."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

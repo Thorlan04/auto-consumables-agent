@@ -2,7 +2,7 @@
 title: "Dreame DreameBot X50 Ultra: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Dreame DreameBot X50 Ultra."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

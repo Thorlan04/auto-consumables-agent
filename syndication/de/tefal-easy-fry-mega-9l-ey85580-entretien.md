@@ -2,7 +2,7 @@
 title: "Tefal Easy Fry Mega 9L (EY85580): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Tefal Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

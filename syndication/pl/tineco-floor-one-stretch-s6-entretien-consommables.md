@@ -2,7 +2,7 @@
 title: "Tineco Floor One Stretch S6: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Tineco Floor One Stretch S6."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/tineco-floor-one-stretch-s6-entretien-consommables.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

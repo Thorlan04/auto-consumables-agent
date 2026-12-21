@@ -2,7 +2,7 @@
 title: "Roborock Roborock S8 MaxV Ultra (SR8MV01): Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Roborock Roborock S8 MaxV Ultra (SR8MV01)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/roborock-s8-maxv-ultra-entretien-consommables.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

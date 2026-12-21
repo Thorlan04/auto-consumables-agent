@@ -2,7 +2,7 @@
 title: "Moulinex Moulinex Easy Fry & Compact EY201820: Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Moulinex Moulinex Easy Fry & Compact EY201820."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

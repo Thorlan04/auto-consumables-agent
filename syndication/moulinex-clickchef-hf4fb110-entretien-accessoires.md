@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Moulinex ClickChef (HF4FB110)"
 description: "Guide d'entretien et pièces d'usure pour Moulinex ClickChef HF4FB110. Joint de couteau, bol et accessoires d'origine."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

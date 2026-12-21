@@ -2,7 +2,7 @@
 title: "Guide d'entretien et consommables Ninja Foodi DualZone AF400EU"
 description: "Maximisez la durée de vie de votre friteuse Ninja AF400EU : découvrez les bacs, plaques antiadhésives officielles, codes erreurs et conseils d'entretien."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-af400eu-entretien-accessoires.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

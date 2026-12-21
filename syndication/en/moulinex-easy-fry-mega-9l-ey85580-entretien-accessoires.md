@@ -2,7 +2,7 @@
 title: "Moulinex Easy Fry Mega 9L (EY85580): Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Moulinex Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html"
-published_at: "2026-12-20"
+published_at: "2026-12-21"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
