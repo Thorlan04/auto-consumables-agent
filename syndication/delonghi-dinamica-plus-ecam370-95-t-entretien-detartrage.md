@@ -2,7 +2,7 @@
 title: "Entretien et Détartrage De'Longhi Dinamica Plus (ECAM 370.95.T)"
 description: "Guide d'entretien De'Longhi Dinamica Plus ECAM 370.95.T : détartrage, cartouche filtrante DLSC002 et nettoyage du bloc infuseur sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html"
-published_at: "2026-12-21"
+published_at: "2026-12-22"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

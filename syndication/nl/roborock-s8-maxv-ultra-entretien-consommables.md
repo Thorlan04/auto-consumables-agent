@@ -2,7 +2,7 @@
 title: "Roborock Roborock S8 MaxV Ultra (SR8MV01): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Roborock Roborock S8 MaxV Ultra (SR8MV01)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/roborock-s8-maxv-ultra-entretien-consommables.html"
-published_at: "2026-12-21"
+published_at: "2026-12-22"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

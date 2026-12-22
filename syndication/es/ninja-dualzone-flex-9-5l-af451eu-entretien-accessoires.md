@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone AF451EU: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Ninja Ninja Foodi Max DualZone AF451EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html"
-published_at: "2026-12-21"
+published_at: "2026-12-22"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
