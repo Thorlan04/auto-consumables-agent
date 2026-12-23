@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 3000 Dual Zone NA351/00: Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Philips Philips Airfryer Série 3000 Dual Zone NA351/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-na351-00-entretien-accessoires.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

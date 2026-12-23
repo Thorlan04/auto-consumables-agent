@@ -2,7 +2,7 @@
 title: "Jura Jura Z10 Aluminium Dark Grey (15355): Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Jura Jura Z10 Aluminium Dark Grey (15355)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/jura-z10-15355-entretien-detartrage.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Dreame DreameBot X50 Ultra: Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Dreame DreameBot X50 Ultra."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

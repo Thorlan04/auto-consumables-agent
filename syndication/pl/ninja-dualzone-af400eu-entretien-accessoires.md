@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi DualZone AF400EU: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Ninja Ninja Foodi DualZone AF400EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-af400eu-entretien-accessoires.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

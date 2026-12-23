@@ -2,7 +2,7 @@
 title: "Xiaomi Xiaomi Robot Vacuum X20 Max: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Xiaomi Xiaomi Robot Vacuum X20 Max."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

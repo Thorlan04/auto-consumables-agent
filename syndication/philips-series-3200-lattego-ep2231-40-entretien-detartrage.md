@@ -2,7 +2,7 @@
 title: "Entretien et consommables Philips Série 3200 LatteGo EP2231/40"
 description: "Guide d'entretien complet pour Philips EP2231/40 : filtres AquaClean CA6903/10, pastilles de détartrage, codes voyants et nettoyage du système LatteGo."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-3200-lattego-ep2231-40-entretien-detartrage.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

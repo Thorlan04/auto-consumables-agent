@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

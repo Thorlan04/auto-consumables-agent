@@ -2,7 +2,7 @@
 title: "Dreame DreameBot X50 Ultra: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Dreame DreameBot X50 Ultra."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

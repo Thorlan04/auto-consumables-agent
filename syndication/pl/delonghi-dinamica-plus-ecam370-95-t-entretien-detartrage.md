@@ -2,7 +2,7 @@
 title: "De'Longhi Dinamica Plus ECAM 370.95.T: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla De'Longhi Dinamica Plus ECAM 370.95.T."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

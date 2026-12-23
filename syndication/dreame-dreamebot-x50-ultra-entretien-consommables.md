@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Dreame DreameBot X50 Ultra"
 description: "Guide d'entretien et consommables officiels pour Dreame X50 Ultra : brosses, filtres HEPA et serpillères. Références PN et conseils de nettoyage."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

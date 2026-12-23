@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Jura Z10 (15355)"
 description: "Guide d'entretien officiel Jura Z10 (15355). Cartouches Claris Smart+, pastilles de nettoyage et détartrage sans outil pour machine à café."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/jura-z10-15355-entretien-detartrage.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

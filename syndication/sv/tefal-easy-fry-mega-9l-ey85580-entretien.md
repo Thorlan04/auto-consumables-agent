@@ -2,7 +2,7 @@
 title: "Tefal Easy Fry Mega 9L (EY85580): Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Tefal Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

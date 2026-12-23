@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 5000 Double Zone NA552/00: 交換部品・フィルター・エラーコード解説"
 description: "Philips Philips Airfryer Série 5000 Double Zone NA552/00 の純正交換用フィルター、ブラシ、除石灰カートリッジおよび日常エラーコードの解説ガイド。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "ja"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

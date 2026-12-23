@@ -2,7 +2,7 @@
 title: "Tefal Easy Fry Mega 9L (EY85580): 耗材配件、滤网更换与故障代码指南"
 description: "Tefal Easy Fry Mega 9L (EY85580) 正品替换滤网、滚刷、除垢滤芯及常见故障报警代码对照指南。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/zh/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html"
-published_at: "2026-12-22"
+published_at: "2026-12-23"
 lang: "zh"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
