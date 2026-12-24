@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 5000 Double Zone NA552/00: Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Philips Philips Airfryer Série 5000 Double Zone NA552/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

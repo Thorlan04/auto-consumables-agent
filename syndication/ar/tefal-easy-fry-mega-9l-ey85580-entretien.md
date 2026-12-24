@@ -2,7 +2,7 @@
 title: "Tefal Easy Fry Mega 9L (EY85580): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Tefal Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

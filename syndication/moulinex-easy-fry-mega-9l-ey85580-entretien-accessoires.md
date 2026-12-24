@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Moulinex Easy Fry Mega 9L (EY85580)"
 description: "Guide d'entretien, pièces d'usure et accessoires pour friteuse sans huile Moulinex Easy Fry Mega 9L EY85580. Conseils et nettoyage sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

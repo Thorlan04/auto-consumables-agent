@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 5000 Double Zone NA552/00: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Philips Philips Airfryer Série 5000 Double Zone NA552/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

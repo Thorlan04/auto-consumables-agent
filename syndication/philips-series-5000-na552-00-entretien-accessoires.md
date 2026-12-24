@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Philips Airfryer Série 5000 Double Zone NA552/00"
 description: "Guide d'entretien Philips Airfryer NA552/00. Trouvez les accessoires, paniers anti-adhésifs et conseils de nettoyage pour votre friteuse sans huile."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

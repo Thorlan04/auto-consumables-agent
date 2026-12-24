@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone AF451EU: Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Ninja Ninja Foodi Max DualZone AF451EU."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

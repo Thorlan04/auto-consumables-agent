@@ -2,7 +2,7 @@
 title: "Entretien Philips Airfryer Série 3000 Dual Zone NA351/00 : Guide Consommables"
 description: "Guide d'entretien Philips Airfryer NA351/00. Découvrez les accessoires, le nettoyage des tiroirs et les pièces de rechange d'origine."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na351-00-entretien-accessoires.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

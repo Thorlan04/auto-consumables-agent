@@ -2,7 +2,7 @@
 title: "Moulinex Moulinex Easy Fry & Compact EY201820: Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Moulinex Moulinex Easy Fry & Compact EY201820."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html"
-published_at: "2026-12-23"
+published_at: "2026-12-24"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
