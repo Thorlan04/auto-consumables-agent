@@ -38,7 +38,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (104 Modèles Référencés)
+## 📋 Répertoire des Appareils Traités (106 Modèles Référencés)
 *Dernière synchronisation automatique : 2026-12-24 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
@@ -147,6 +147,8 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Moulinex Moulinex Easy Fry & Compact EY201820** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/moulinex-easy-fry-and-compact-ez201820-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Moulinex-Moulinex-Easy-Fry--Compact-EY201820---Pièces--Entretien-12-19) | • [Grille de cuisson amovible anti-adhésive EY2018](https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+EY201820+grille+panier+de+remplacement&tag=autoconsom-21)<br>• [Tiroir cuve complet de rechange](https://www.amazon.fr/s?k=Moulinex+Easy+Fry+Compact+tiroir+cuve+bac+de+rechange+EY201820&tag=autoconsom-21) |
 | **Dreame DreameBot X50 Ultra** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Dreame-DreameBot-X50-Ultra---Pièces--Entretien-12-20) | • [Filtre HEPA lavable](https://www.amazon.fr/s?k=Dreame+X50+Ultra+filtre+HEPA+de+rechange&tag=autoconsom-21)<br>• [Serpillères rotatives mop](https://www.amazon.fr/s?k=Dreame+X50+Ultra+serpill%C3%A8res+microfibre+de+rechange&tag=autoconsom-21) |
 | **Ninja Ninja Foodi Max DualZone AF451EU** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF451EU---Pièces--Entretien-12-20) | • [Plaques de cuisson anti-adhésives](https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+de+cuisson+crisper+de+rechange&tag=autoconsom-21)<br>• [Tiroir de cuisson principal 4,75L](https://www.amazon.fr/s?k=Ninja+AF451EU+bac+tiroir+air+fryer&tag=autoconsom-21) |
+| **Dreame DreameBot L40 Ultra (RLS6GCD)** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/dreamebot-l40-ultra-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Dreame-DreameBot-L40-Ultra-RLS6GCD---Pièces--Entretien-12-24) | • [Filtre HEPA lavable pour bac à poussière](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21)<br>• [Brosse latérale à 3 branches](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21) |
+| **Tineco Tineco Floor One Stretch S6 Plus** | Aspirateurs Laveurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-plus-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Tineco-Tineco-Floor-One-Stretch-S6-Plus---Pièces--Entretien-12-24) | • [Rouleau brosse microfibre de rechange](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21)<br>• [Filtre HEPA lavable pour Tineco Stretch S6](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21) |
 
 ---
 

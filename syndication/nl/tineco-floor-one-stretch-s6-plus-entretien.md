@@ -1,0 +1,72 @@
+---
+title: "Tineco Tineco Floor One Stretch S6 Plus: Onderdelen, Filters en Foutcodes"
+description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Tineco Tineco Floor One Stretch S6 Plus."
+canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
+published_at: "2026-12-24"
+lang: "nl"
+tags: ["diy", "guide", "appliances", "maintenance", "tech"]
+---
+
+# Tineco Tineco Floor One Stretch S6 Plus: Onderdelen, Filters en Foutcodes
+
+> **<strong>Amazon Partnerverklaring:</strong> Als Amazon-partner verdienen we aan in aanmerking komende aankopen (#Partnerlink). Praktische gidsen voor preventief onderhoud.**
+> *Source & Guide: [https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html](https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html)*
+
+## ⚠️ Veiligheidsinstructies:
+Haal altijd de stekker uit het stopcontact en laat het apparaat volledig afkoelen vóór elk onderhoud. Deze handleiding beperkt zich strikt tot regulier gebruikersonderhoud.
+
+## 🛠️ Aanbevolen Verbruiksartikelen & Slijtageonderdelen
+
+| Onderdeel / Filter | Fabrikantcode (PN) | Onderhoudsinterval | Beschikbaarheid |
+| :--- | :--- | :--- | :--- |
+| **Hoofdborstelwals** | `Réf. constructeur adaptable Tineco Stretch S6` | Elke 3 tot 6 maanden | [Bekijk op Amazon →](https://www.amazon.nl/s?k=Tineco+Tineco+Floor+One+Stretch+S6+Plus+R%C3%A9f.+constructeur+adaptable+Tineco+Stretch+S6+Hoofdborstelwals&tag=autoconsom-21) |
+| **HEPA-Vervangingsfilter met Hoge Dichtheid** | `Réf. constructeur adaptable Tineco` | Maandelijks / elke 200 kopjes | [Bekijk op Amazon →](https://www.amazon.nl/s?k=Tineco+Tineco+Floor+One+Stretch+S6+Plus+R%C3%A9f.+constructeur+adaptable+Tineco+HEPA-Vervangingsfilter+met+Hoge+Dichtheid&tag=autoconsom-21) |
+| **Solution de nettoyage parfumée Tineco** | `Tineco Solution Détergente 500ml` | Selon utilisation (1 bouchon par plein) | [Bekijk op Amazon →](https://www.amazon.nl/s?k=Tineco+Tineco+Floor+One+Stretch+S6+Plus+Tineco+Solution+D%C3%A9tergente+500ml+Solution+de+nettoyage+parfum%C3%A9e+Tineco&tag=autoconsom-21) |
+
+### 🔍 Aanbevolen Verbruiksartikelen & Slijtageonderdelen
+
+#### Hoofdborstelwals
+- **Fabrikantcode (PN) :** `Réf. constructeur adaptable Tineco Stretch S6`
+- **Onderhoudsinterval :** Elke 3 tot 6 maanden
+- **Waarom is dit essentieel? :** Onmisbaar voor een hygiënische werking en een maximale levensduur van uw apparaat.
+- **Beschikbaarheid :** [Bekijk op Amazon →](https://www.amazon.nl/s?k=Tineco+Tineco+Floor+One+Stretch+S6+Plus+R%C3%A9f.+constructeur+adaptable+Tineco+Stretch+S6+Hoofdborstelwals&tag=autoconsom-21)
+
+#### HEPA-Vervangingsfilter met Hoge Dichtheid
+- **Fabrikantcode (PN) :** `Réf. constructeur adaptable Tineco`
+- **Onderhoudsinterval :** Maandelijks / elke 200 kopjes
+- **Waarom is dit essentieel? :** Voorkomt oververhitting van de motor en herstelt de oorspronkelijke zuigkracht.
+- **Beschikbaarheid :** [Bekijk op Amazon →](https://www.amazon.nl/s?k=Tineco+Tineco+Floor+One+Stretch+S6+Plus+R%C3%A9f.+constructeur+adaptable+Tineco+HEPA-Vervangingsfilter+met+Hoge+Dichtheid&tag=autoconsom-21)
+
+#### Solution de nettoyage parfumée Tineco
+- **Fabrikantcode (PN) :** `Tineco Solution Détergente 500ml`
+- **Onderhoudsinterval :** Selon utilisation (1 bouchon par plein)
+- **Waarom is dit essentieel? :** Onmisbaar voor een hygiënische werking en een maximale levensduur van uw apparaat.
+- **Beschikbaarheid :** [Bekijk op Amazon →](https://www.amazon.nl/s?k=Tineco+Tineco+Floor+One+Stretch+S6+Plus+Tineco+Solution+D%C3%A9tergente+500ml+Solution+de+nettoyage+parfum%C3%A9e+Tineco&tag=autoconsom-21)
+
+## 🚨 Waarschuwingslampjes & Reguliere Foutcodes
+
+### ⚠️ Voyant rouleau brosse bloqué
+- **Veelvoorkomende oorzaak:** Borstelwals geblokkeerd door haren
+- **Oplossing zonder gereedschap:** Ontgrendel de klikklep, neem de borstel eruit en knip opgehoopte haren los met een schaar.
+
+### ⚠️ Alerte réservoir d'eau sale plein (DWT)
+- **Veelvoorkomende oorzaak:** Schoonwatertank leeg of vuilwaterreservoir vol
+- **Oplossing zonder gereedschap:** Leeg het vuilwaterreservoir, reinig de vlottersensoren en vul de schoonwatertank bij.
+
+### ⚠️ Voyant filtre HEPA encrassé
+- **Veelvoorkomende oorzaak:** Filter verstopt of luchtstroom geblokkeerd
+- **Oplossing zonder gereedschap:** Verwijder het filter, klop het stof eruit of spoel met koud water. Laat 24 uur drogen vóór herplaatsing.
+
+## ❓ Veelgestelde Vragen (FAQ)
+
+### Q: Hoe vaak moeten de verbruiksartikelen van Tineco Tineco Floor One Stretch S6 Plus worden vervangen?
+**A:** Filters en borstels moeten over het algemeen elke 3 tot 6 maanden worden vervangen voor een optimale werking en motorbescherming.
+
+### Q: Hoe vaak moeten de verbruiksartikelen van Tineco Tineco Floor One Stretch S6 Plus worden vervangen?
+**A:** Filters en borstels moeten over het algemeen elke 3 tot 6 maanden worden vervangen voor een optimale werking en motorbescherming.
+
+### Q: Hoe vaak moeten de verbruiksartikelen van Tineco Tineco Floor One Stretch S6 Plus worden vervangen?
+**A:** Filters en borstels moeten over het algemeen elke 3 tot 6 maanden worden vervangen voor een optimale werking en motorbescherming.
+
+---
+*Datasheet for **Tineco Tineco Floor One Stretch S6 Plus** — [https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html](https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html).*

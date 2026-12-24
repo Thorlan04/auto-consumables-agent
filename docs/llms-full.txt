@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-24
-> Total appareils répertoriés : 104
+> Total appareils répertoriés : 106
 
 ---
 
@@ -4205,5 +4205,86 @@
   **R :** Faites fonctionner l'appareil pendant 10 minutes à 200°C avec un bol rempli d'eau et de jus de citron, puis rincez à l'eau claire.
 - **Q : Pourquoi de la fumée blanche s'échappe-t-elle du tiroir ?**
   **R :** Cela provient généralement d'excès de graisses ou de jus d'aliments très gras accumulés au fond du tiroir. Nettoyez le bac après chaque utilisation.
+
+---
+
+## Dreame DreameBot L40 Ultra (RLS6GCD)
+- **Catégorie :** Robots Aspirateurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/dreamebot-l40-ultra-entretien-consommables.html
+- **Résumé d'Entretien :** Guide d'entretien pour DreameBot L40 Ultra (RLS6GCD). Trouvez les pièces d'usure, filtres HEPA, brosses latérales et résolvez vos codes erreurs facilement.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Erreur brosse principale bloquée | Des cheveux ou des débris sont enroulés autour de la brosse rotative, empêchant sa rotation. | Retirez le capot de la brosse située sous le robot, sortez le rouleau brosse et ôtez les débris à la main avant de replacer le tout. |
+| Voyant bac à poussière plein | Le compartiment à poussière interne du robot est saturé ou le capteur de présence est sale. | Retirez le bac du robot, videz-le dans une poubelle, secouez le filtre HEPA et nettoyez délicatement les capteurs optiques avec un chiffon sec. |
+| Alerte réservoir d'eau sale de la station | Le bac de récupération d'eau sale de la base de chargement est plein ou mal positionné. | Retirez le bac d'eau sale de la station, videz-le dans les toilettes, rincez-le à l'eau claire et remettez-le fermement en place. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre HEPA lavable pour bac à poussière | Réf. constructeur adaptable DreameBot L40 | Tous les 3 à 6 mois | Un filtre encrassé réduit fortement la puissance d'aspiration et laisse passer les fines particules de poussière. | [Amazon.fr ↗](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21) |
+| Brosse latérale à 3 branches | Réf. constructeur adaptable Dreame | Tous les 6 mois | Les brins s'usent, se tordent ou se cassent, ce qui diminue l'efficacité du ramassage le long des plinthes. | [Amazon.fr ↗](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21) |
+| Rouleau brosse caoutchouc anti-emmêlement | Réf. constructeur adaptable RLS6GCD | Tous les 6 à 12 mois | L'usure des lamelles en caoutchouc réduit la capacité à décoller la saleté des tapis et sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21) |
+| Serpillères microfibres lavables | Réf. constructeur adaptable L40 Ultra | Tous les 3 à 6 mois | Les fibres s'aplatissent et perdent leur capacité d'absorption et de frottement optimales. | [Amazon.fr ↗](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer les patins de serpillères de mon DreameBot L40 Ultra ?**
+  **R :** La station autonettoyante lave automatiquement les serpillères à l'eau chaude. Vous pouvez également les détacher manuellement et les passer en machine à laver à 30°C sans adoucissant tous les mois.
+- **Q : À quelle fréquence faut-il détartrer le circuit d'eau de la station ?**
+  **R :** Utilisez une solution de détartrage douce non corrosive adaptée aux stations de robots aspirateurs tous les 6 mois pour éviter l'obstruction des canalisations internes.
+- **Q : Que faire si mon robot émet une erreur de télémètre laser (LDS) ?**
+  **R :** Vérifiez qu'aucun objet ou poussière ne bloque la rotation de la tourelle laser sur le dessus du robot et nettoyez le dôme en verre avec un chiffon microfibre propre.
+
+---
+
+## Tineco Tineco Floor One Stretch S6 Plus
+- **Catégorie :** Aspirateurs Laveurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/tineco-floor-one-stretch-s6-plus-entretien.html
+- **Résumé d'Entretien :** Maintenez les performances de votre Tineco Floor One Stretch S6 Plus. Retrouvez les rouleaux, filtres HEPA et solutions de nettoyage adaptées.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant rouleau brosse bloqué | Le rouleau microfibre est entravé par un objet ou des cheveux longs s'enroulent autour de l'axe. | Éteignez l'appareil, retirez le couvercle de la brosse à la main, extrayez le rouleau et nettoyez l'axe d'entraînement. |
+| Alerte réservoir d'eau sale plein (DWT) | Le niveau maximal d'eau sale est atteint dans le réservoir ou le flotteur de sécurité est bloqué. | Retirez le réservoir d'eau sale, videz-le, rincez l'intérieur et vérifiez que le flotteur bouge librement. |
+| Voyant filtre HEPA encrassé | Le filtre à air est saturé de poussière fine, ce qui réduit le débit d'aspiration. | Retirez le filtre HEPA du réservoir d'eau sale, tapotez-le doucement pour faire tomber les poussières ou rincez-le à l'eau claire (sécher 24h avant de le replacer). |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Rouleau brosse microfibre de rechange | Réf. constructeur adaptable Tineco Stretch S6 | Tous les 3 à 6 mois | Les fibres usées nettoient moins bien les taches incrustées et peuvent laisser des traces sur les sols fragiles. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21) |
+| Filtre HEPA lavable pour Tineco Stretch S6 | Réf. constructeur adaptable Tineco | Tous les 4 à 6 mois | Un filtre encrassé provoque une perte d'aspiration et peut laisser s'échapper des odeurs d'humidité. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21) |
+| Solution de nettoyage parfumée Tineco | Tineco Solution Détergente 500ml | Selon utilisation (1 bouchon par plein) | L'utilisation de produits non homologués peut endommager les joints internes ou mousser excessivement dans le réservoir. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment lancer le cycle d'autonettoyage du Tineco Stretch S6 Plus ?**
+  **R :** Placez l'appareil sur sa base de recharge, assurez-vous que le réservoir d'eau propre est rempli au moins à moitié, et appuyez sur le bouton d'autonettoyage situé sur le manche.
+- **Q : Puis-je utiliser du vinaigre blanc dans mon Tineco Floor One Stretch S6 Plus ?**
+  **R :** Non, il est fortement déconseillé d'utiliser du vinaigre blanc ou des produits corrosifs qui attaquent les joints en caoutchouc et les durites internes.
+- **Q : Pourquoi mon aspirateur laveur laisse-t-il des traces sur le carrelage ?**
+  **R :** Cela provient généralement d'un rouleau brosse encrassé nécessitant un cycle d'autonettoyage ou un remplacement, ou d'un excès de détergent non moussant.
 
 ---

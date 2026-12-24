@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-24T13:32:39.087029+00:00",
-  "total_appliances": 104,
+  "generated_at": "2026-12-24T22:37:52.533606+00:00",
+  "total_appliances": 106,
   "supported_languages": [
     "fr",
     "en",
@@ -17193,6 +17193,344 @@
         {
           "question": "Pourquoi de la fumée blanche s'échappe-t-elle du tiroir ?",
           "answer": "Cela provient généralement d'excès de graisses ou de jus d'aliments très gras accumulés au fond du tiroir. Nettoyez le bac après chaque utilisation."
+        }
+      ]
+    },
+    {
+      "slug": "dreamebot-l40-ultra-entretien-consommables",
+      "brand": "Dreame",
+      "model": "DreameBot L40 Ultra (RLS6GCD)",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien pour DreameBot L40 Ultra (RLS6GCD). Trouvez les pièces d'usure, filtres HEPA, brosses latérales et résolvez vos codes erreurs facilement.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/dreamebot-l40-ultra-entretien-consommables.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/dreamebot-l40-ultra-entretien-consommables.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/dreamebot-l40-ultra-entretien-consommables.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/dreamebot-l40-ultra-entretien-consommables.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Erreur brosse principale bloquée",
+          "meaning": "Des cheveux ou des débris sont enroulés autour de la brosse rotative, empêchant sa rotation.",
+          "solution": "Retirez le capot de la brosse située sous le robot, sortez le rouleau brosse et ôtez les débris à la main avant de replacer le tout."
+        },
+        {
+          "code": "Voyant bac à poussière plein",
+          "meaning": "Le compartiment à poussière interne du robot est saturé ou le capteur de présence est sale.",
+          "solution": "Retirez le bac du robot, videz-le dans une poubelle, secouez le filtre HEPA et nettoyez délicatement les capteurs optiques avec un chiffon sec."
+        },
+        {
+          "code": "Alerte réservoir d'eau sale de la station",
+          "meaning": "Le bac de récupération d'eau sale de la base de chargement est plein ou mal positionné.",
+          "solution": "Retirez le bac d'eau sale de la station, videz-le dans les toilettes, rincez-le à l'eau claire et remettez-le fermement en place."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA lavable pour bac à poussière",
+          "part_number": "Réf. constructeur adaptable DreameBot L40",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit fortement la puissance d'aspiration et laisse passer les fines particules de poussière.",
+          "search_keywords": "DreameBot L40 Ultra filtre HEPA lavable pièce d'origine",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse latérale à 3 branches",
+          "part_number": "Réf. constructeur adaptable Dreame",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Les brins s'usent, se tordent ou se cassent, ce qui diminue l'efficacité du ramassage le long des plinthes.",
+          "search_keywords": "DreameBot L40 Ultra brosse latérale de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Rouleau brosse caoutchouc anti-emmêlement",
+          "part_number": "Réf. constructeur adaptable RLS6GCD",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "L'usure des lamelles en caoutchouc réduit la capacité à décoller la saleté des tapis et sols durs.",
+          "search_keywords": "DreameBot L40 Ultra rouleau brosse principale caoutchouc",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+rouleau+brosse+principale+caoutchouc&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Serpillères microfibres lavables",
+          "part_number": "Réf. constructeur adaptable L40 Ultra",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Les fibres s'aplatissent et perdent leur capacité d'absorption et de frottement optimales.",
+          "search_keywords": "DreameBot L40 Ultra serpillères patins mop de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=DreameBot+L40+Ultra+serpill%C3%A8res+patins+mop+de+rechange&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer les patins de serpillères de mon DreameBot L40 Ultra ?",
+          "answer": "La station autonettoyante lave automatiquement les serpillères à l'eau chaude. Vous pouvez également les détacher manuellement et les passer en machine à laver à 30°C sans adoucissant tous les mois."
+        },
+        {
+          "question": "À quelle fréquence faut-il détartrer le circuit d'eau de la station ?",
+          "answer": "Utilisez une solution de détartrage douce non corrosive adaptée aux stations de robots aspirateurs tous les 6 mois pour éviter l'obstruction des canalisations internes."
+        },
+        {
+          "question": "Que faire si mon robot émet une erreur de télémètre laser (LDS) ?",
+          "answer": "Vérifiez qu'aucun objet ou poussière ne bloque la rotation de la tourelle laser sur le dessus du robot et nettoyez le dôme en verre avec un chiffon microfibre propre."
+        }
+      ]
+    },
+    {
+      "slug": "tineco-floor-one-stretch-s6-plus-entretien",
+      "brand": "Tineco",
+      "model": "Tineco Floor One Stretch S6 Plus",
+      "category": "Aspirateurs Laveurs",
+      "meta_description": "Maintenez les performances de votre Tineco Floor One Stretch S6 Plus. Retrouvez les rouleaux, filtres HEPA et solutions de nettoyage adaptées.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant rouleau brosse bloqué",
+          "meaning": "Le rouleau microfibre est entravé par un objet ou des cheveux longs s'enroulent autour de l'axe.",
+          "solution": "Éteignez l'appareil, retirez le couvercle de la brosse à la main, extrayez le rouleau et nettoyez l'axe d'entraînement."
+        },
+        {
+          "code": "Alerte réservoir d'eau sale plein (DWT)",
+          "meaning": "Le niveau maximal d'eau sale est atteint dans le réservoir ou le flotteur de sécurité est bloqué.",
+          "solution": "Retirez le réservoir d'eau sale, videz-le, rincez l'intérieur et vérifiez que le flotteur bouge librement."
+        },
+        {
+          "code": "Voyant filtre HEPA encrassé",
+          "meaning": "Le filtre à air est saturé de poussière fine, ce qui réduit le débit d'aspiration.",
+          "solution": "Retirez le filtre HEPA du réservoir d'eau sale, tapotez-le doucement pour faire tomber les poussières ou rincez-le à l'eau claire (sécher 24h avant de le replacer)."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Rouleau brosse microfibre de rechange",
+          "part_number": "Réf. constructeur adaptable Tineco Stretch S6",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Les fibres usées nettoient moins bien les taches incrustées et peuvent laisser des traces sur les sols fragiles.",
+          "search_keywords": "Tineco Floor One Stretch S6 Plus rouleau brosse microfibre",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Filtre HEPA lavable pour Tineco Stretch S6",
+          "part_number": "Réf. constructeur adaptable Tineco",
+          "frequency": "Tous les 4 à 6 mois",
+          "why_replace": "Un filtre encrassé provoque une perte d'aspiration et peut laisser s'échapper des odeurs d'humidité.",
+          "search_keywords": "Tineco Floor One Stretch S6 Plus filtre HEPA de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Solution de nettoyage parfumée Tineco",
+          "part_number": "Tineco Solution Détergente 500ml",
+          "frequency": "Selon utilisation (1 bouchon par plein)",
+          "why_replace": "L'utilisation de produits non homologués peut endommager les joints internes ou mousser excessivement dans le réservoir.",
+          "search_keywords": "Tineco solution nettoyante officielle sol dur",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Tineco+solution+nettoyante+officielle+sol+dur&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment lancer le cycle d'autonettoyage du Tineco Stretch S6 Plus ?",
+          "answer": "Placez l'appareil sur sa base de recharge, assurez-vous que le réservoir d'eau propre est rempli au moins à moitié, et appuyez sur le bouton d'autonettoyage situé sur le manche."
+        },
+        {
+          "question": "Puis-je utiliser du vinaigre blanc dans mon Tineco Floor One Stretch S6 Plus ?",
+          "answer": "Non, il est fortement déconseillé d'utiliser du vinaigre blanc ou des produits corrosifs qui attaquent les joints en caoutchouc et les durites internes."
+        },
+        {
+          "question": "Pourquoi mon aspirateur laveur laisse-t-il des traces sur le carrelage ?",
+          "answer": "Cela provient généralement d'un rouleau brosse encrassé nécessitant un cycle d'autonettoyage ou un remplacement, ou d'un excès de détergent non moussant."
         }
       ]
     }
