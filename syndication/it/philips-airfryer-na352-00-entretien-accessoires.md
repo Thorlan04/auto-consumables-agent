@@ -2,7 +2,7 @@
 title: "Philips Airfryer Série 3000 Dual Zone NA352/00: Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Philips Airfryer Série 3000 Dual Zone NA352/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-na352-00-entretien-accessoires.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

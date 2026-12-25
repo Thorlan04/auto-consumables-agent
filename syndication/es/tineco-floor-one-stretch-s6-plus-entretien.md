@@ -2,7 +2,7 @@
 title: "Tineco Tineco Floor One Stretch S6 Plus: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Tineco Tineco Floor One Stretch S6 Plus."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

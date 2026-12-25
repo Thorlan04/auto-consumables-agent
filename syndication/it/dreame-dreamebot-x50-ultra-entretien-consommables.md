@@ -2,7 +2,7 @@
 title: "Dreame DreameBot X50 Ultra: Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Dreame DreameBot X50 Ultra."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Tineco Tineco Floor One Stretch S6 Plus: Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Tineco Tineco Floor One Stretch S6 Plus."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

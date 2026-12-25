@@ -2,7 +2,7 @@
 title: "Tefal Easy Fry Mega 9L (EY85580): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Tefal Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/tefal-easy-fry-mega-9l-ey85580-entretien.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi FlexDrawer 10,4L (AF500EU): Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Ninja Ninja Foodi FlexDrawer 10,4L (AF500EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

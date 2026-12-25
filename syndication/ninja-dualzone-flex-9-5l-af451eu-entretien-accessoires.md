@@ -2,7 +2,7 @@
 title: "Entretien et Accessoires Ninja Foodi Max DualZone AF451EU"
 description: "Guide d'entretien, bacs et accessoires pour Ninja DualZone AF451EU. Conseils de nettoyage sans outil et plaques de cuisson de rechange."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-dualzone-flex-9-5l-af451eu-entretien-accessoires.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

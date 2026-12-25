@@ -2,7 +2,7 @@
 title: "Dreame DreameBot L40 Ultra (RLS6GCD): Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Dreame DreameBot L40 Ultra (RLS6GCD)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/dreamebot-l40-ultra-entretien-consommables.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Dreame DreameBot L40 Ultra (RLS6GCD): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Dreame DreameBot L40 Ultra (RLS6GCD)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/dreamebot-l40-ultra-entretien-consommables.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

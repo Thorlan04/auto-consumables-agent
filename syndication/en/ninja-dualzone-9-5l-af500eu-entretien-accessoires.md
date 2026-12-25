@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi FlexDrawer 10,4L (AF500EU): Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Ninja Ninja Foodi FlexDrawer 10,4L (AF500EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-dualzone-9-5l-af500eu-entretien-accessoires.html"
-published_at: "2026-12-24"
+published_at: "2026-12-25"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

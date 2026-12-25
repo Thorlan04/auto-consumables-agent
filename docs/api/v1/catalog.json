@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-24T22:37:52.533606+00:00",
+  "generated_at": "2026-12-25T05:19:04.448690+00:00",
   "total_appliances": 106,
   "supported_languages": [
     "fr",
@@ -17218,7 +17218,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/dreamebot-l40-ultra-entretien-consommables.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/dreamebot-l40-ultra-entretien-consommables.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Dreame-DreameBot-L40-Ultra-RLS6GCD---Pièces--Entretien-12-24",
       "common_codes": [
         {
           "code": "Erreur brosse principale bloquée",
@@ -17403,7 +17403,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/tineco-floor-one-stretch-s6-plus-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Tineco-Tineco-Floor-One-Stretch-S6-Plus---Pièces--Entretien-12-24",
       "common_codes": [
         {
           "code": "Voyant rouleau brosse bloqué",
