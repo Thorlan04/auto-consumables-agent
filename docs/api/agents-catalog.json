@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-25T13:23:24.160655+00:00",
+  "generated_at": "2026-12-25T22:38:22.481727+00:00",
   "total_appliances": 107,
   "supported_languages": [
     "fr",
@@ -17556,7 +17556,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Philips-Airfryer-Série-3000-Dual-Zone-NA35200---Pièces--Entretien-12-25",
       "common_codes": [
         {
           "code": "Voyant Clean / Résidu de graisse",
