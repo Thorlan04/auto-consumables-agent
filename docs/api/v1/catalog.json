@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-25T05:19:04.448690+00:00",
-  "total_appliances": 106,
+  "generated_at": "2026-12-25T13:23:24.160655+00:00",
+  "total_appliances": 107,
   "supported_languages": [
     "fr",
     "en",
@@ -17531,6 +17531,159 @@
         {
           "question": "Pourquoi mon aspirateur laveur laisse-t-il des traces sur le carrelage ?",
           "answer": "Cela provient généralement d'un rouleau brosse encrassé nécessitant un cycle d'autonettoyage ou un remplacement, ou d'un excès de détergent non moussant."
+        }
+      ]
+    },
+    {
+      "slug": "philips-airfryer-serie-3000-dual-zone-na352-00-entretien",
+      "brand": "Philips",
+      "model": "Airfryer Série 3000 Dual Zone NA352/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et pièces d'usure pour Philips Airfryer Série 3000 Dual Zone NA352/00. Accessoires, paniers et nettoyage sans effort.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Résidu de graisse",
+          "meaning": "Accumulation de graisses au fond des tiroirs ou sur la résistance supérieure entraînant des odeurs de brûlé.",
+          "solution": "Débrancher l'appareil, laisser refroidir, puis nettoyer les bacs avec une éponge non abrasive et de l'eau savonneuse tiède. Essuyer la résistance avec un chiffon humide."
+        },
+        {
+          "code": "Erreur E1 / Sonde de température",
+          "meaning": "La sonde thermique interne détecte une anomalie de température souvent due à un encrassement de la ventilation.",
+          "solution": "Vérifier qu'aucun papier cuisson n'obstrue la circulation d'air dans les tiroirs. Débrancher 10 minutes pour réinitialiser la carte électronique."
+        },
+        {
+          "code": "Panneau tactile non réactif",
+          "meaning": "Présence de film gras ou d'humidité sur les touches sensitives du panneau de commande.",
+          "solution": "Nettoyer délicatement l'interface numérique avec un chiffon microfibre légèrement humidifié, puis sécher immédiatement."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Papiers cuisson jetables anti-adhésifs Airfryer",
+          "part_number": "Réf. constructeur adaptable NA352",
+          "frequency": "À chaque cuisson intensive",
+          "why_replace": "Évite l'encrassement direct des paniers et prolonge la durée de vie du revêtement anti-adhésif.",
+          "search_keywords": "Philips Airfryer NA352 00 papier cuisson jetable accessoire",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tiroir bac de cuisson de remplacement d'origine",
+          "part_number": "CP2058/01",
+          "frequency": "En cas de rayure profonde du revêtement",
+          "why_replace": "Un revêtement écaillé altère les propriétés anti-adhésives et favorise l'accrochage des aliments.",
+          "search_keywords": "Philips Airfryer NA352 tiroir bac panier origine",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Grille de cuisson amovible perforée",
+          "part_number": "CP2059/01",
+          "frequency": "Remplacement en cas de perte ou déformation",
+          "why_replace": "Permet une circulation optimale de l'air chaud sous les aliments pour un croustillant homogène.",
+          "search_keywords": "Philips Airfryer NA352 grille amovible accessoire",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les tiroirs de mon Philips NA352/00 ?",
+          "answer": "Laissez tremper les tiroirs et plaques amovibles dans de l'eau chaude savonneuse pendant 15 minutes pour dégraisser, puis nettoyez avec une éponge douce. Ils passent également au lave-vaisselle."
+        },
+        {
+          "question": "Puis-je utiliser du papier sulfurisé standard dans mon Airfryer ?",
+          "answer": "Oui, à condition de toujours poser des aliments dessus pour éviter qu'il ne se soulève sous l'effet de la ventilation et ne touche la résistance chauffante."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson persistantes ?",
+          "answer": "Placez un demi-citron dans l'un des tiroirs et lancez un programme à 180°C pendant 5 minutes, puis nettoyez l'intérieur à l'eau claire."
         }
       ]
     }

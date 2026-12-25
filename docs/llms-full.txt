@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-25
-> Total appareils répertoriés : 106
+> Total appareils répertoriés : 107
 
 ---
 
@@ -4286,5 +4286,45 @@
   **R :** Non, il est fortement déconseillé d'utiliser du vinaigre blanc ou des produits corrosifs qui attaquent les joints en caoutchouc et les durites internes.
 - **Q : Pourquoi mon aspirateur laveur laisse-t-il des traces sur le carrelage ?**
   **R :** Cela provient généralement d'un rouleau brosse encrassé nécessitant un cycle d'autonettoyage ou un remplacement, ou d'un excès de détergent non moussant.
+
+---
+
+## Philips Airfryer Série 3000 Dual Zone NA352/00
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html
+- **Résumé d'Entretien :** Guide d'entretien et pièces d'usure pour Philips Airfryer Série 3000 Dual Zone NA352/00. Accessoires, paniers et nettoyage sans effort.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant Clean / Résidu de graisse | Accumulation de graisses au fond des tiroirs ou sur la résistance supérieure entraînant des odeurs de brûlé. | Débrancher l'appareil, laisser refroidir, puis nettoyer les bacs avec une éponge non abrasive et de l'eau savonneuse tiède. Essuyer la résistance avec un chiffon humide. |
+| Erreur E1 / Sonde de température | La sonde thermique interne détecte une anomalie de température souvent due à un encrassement de la ventilation. | Vérifier qu'aucun papier cuisson n'obstrue la circulation d'air dans les tiroirs. Débrancher 10 minutes pour réinitialiser la carte électronique. |
+| Panneau tactile non réactif | Présence de film gras ou d'humidité sur les touches sensitives du panneau de commande. | Nettoyer délicatement l'interface numérique avec un chiffon microfibre légèrement humidifié, puis sécher immédiatement. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Papiers cuisson jetables anti-adhésifs Airfryer | Réf. constructeur adaptable NA352 | À chaque cuisson intensive | Évite l'encrassement direct des paniers et prolonge la durée de vie du revêtement anti-adhésif. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21) |
+| Tiroir bac de cuisson de remplacement d'origine | CP2058/01 | En cas de rayure profonde du revêtement | Un revêtement écaillé altère les propriétés anti-adhésives et favorise l'accrochage des aliments. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21) |
+| Grille de cuisson amovible perforée | CP2059/01 | Remplacement en cas de perte ou déformation | Permet une circulation optimale de l'air chaud sous les aliments pour un croustillant homogène. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Philips+Airfryer+NA352+grille+amovible+accessoire&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les tiroirs de mon Philips NA352/00 ?**
+  **R :** Laissez tremper les tiroirs et plaques amovibles dans de l'eau chaude savonneuse pendant 15 minutes pour dégraisser, puis nettoyez avec une éponge douce. Ils passent également au lave-vaisselle.
+- **Q : Puis-je utiliser du papier sulfurisé standard dans mon Airfryer ?**
+  **R :** Oui, à condition de toujours poser des aliments dessus pour éviter qu'il ne se soulève sous l'effet de la ventilation et ne touche la résistance chauffante.
+- **Q : Comment éliminer les odeurs de cuisson persistantes ?**
+  **R :** Placez un demi-citron dans l'un des tiroirs et lancez un programme à 180°C pendant 5 minutes, puis nettoyez l'intérieur à l'eau claire.
 
 ---

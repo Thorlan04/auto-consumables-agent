@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-25T05:19:03.022669+00:00",
-  "total_guides": 106,
+  "last_updated": "2026-12-25T13:23:22.978548+00:00",
+  "total_guides": 107,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -7286,6 +7286,72 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Tineco-Tineco-Floor-One-Stretch-S6-Plus---Pièces--Entretien-12-24"
+    },
+    {
+      "slug": "philips-airfryer-serie-3000-dual-zone-na352-00-entretien",
+      "title": "Entretien et Consommables Philips Airfryer Série 3000 Dual Zone (NA352/00)",
+      "brand": "Philips",
+      "model": "Airfryer Série 3000 Dual Zone NA352/00",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et pièces d'usure pour Philips Airfryer Série 3000 Dual Zone NA352/00. Accessoires, paniers et nettoyage sans effort.",
+      "common_codes": [
+        {
+          "code": "Voyant Clean / Résidu de graisse",
+          "meaning": "Accumulation de graisses au fond des tiroirs ou sur la résistance supérieure entraînant des odeurs de brûlé.",
+          "solution": "Débrancher l'appareil, laisser refroidir, puis nettoyer les bacs avec une éponge non abrasive et de l'eau savonneuse tiède. Essuyer la résistance avec un chiffon humide."
+        },
+        {
+          "code": "Erreur E1 / Sonde de température",
+          "meaning": "La sonde thermique interne détecte une anomalie de température souvent due à un encrassement de la ventilation.",
+          "solution": "Vérifier qu'aucun papier cuisson n'obstrue la circulation d'air dans les tiroirs. Débrancher 10 minutes pour réinitialiser la carte électronique."
+        },
+        {
+          "code": "Panneau tactile non réactif",
+          "meaning": "Présence de film gras ou d'humidité sur les touches sensitives du panneau de commande.",
+          "solution": "Nettoyer délicatement l'interface numérique avec un chiffon microfibre légèrement humidifié, puis sécher immédiatement."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Papiers cuisson jetables anti-adhésifs Airfryer",
+          "part_number": "Réf. constructeur adaptable NA352",
+          "frequency": "À chaque cuisson intensive",
+          "why_replace": "Évite l'encrassement direct des paniers et prolonge la durée de vie du revêtement anti-adhésif.",
+          "search_keywords": "Philips Airfryer NA352 00 papier cuisson jetable accessoire",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroir bac de cuisson de remplacement d'origine",
+          "part_number": "CP2058/01",
+          "frequency": "En cas de rayure profonde du revêtement",
+          "why_replace": "Un revêtement écaillé altère les propriétés anti-adhésives et favorise l'accrochage des aliments.",
+          "search_keywords": "Philips Airfryer NA352 tiroir bac panier origine",
+          "affiliate_url": null
+        },
+        {
+          "name": "Grille de cuisson amovible perforée",
+          "part_number": "CP2059/01",
+          "frequency": "Remplacement en cas de perte ou déformation",
+          "why_replace": "Permet une circulation optimale de l'air chaud sous les aliments pour un croustillant homogène.",
+          "search_keywords": "Philips Airfryer NA352 grille amovible accessoire",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les tiroirs de mon Philips NA352/00 ?",
+          "answer": "Laissez tremper les tiroirs et plaques amovibles dans de l'eau chaude savonneuse pendant 15 minutes pour dégraisser, puis nettoyez avec une éponge douce. Ils passent également au lave-vaisselle."
+        },
+        {
+          "question": "Puis-je utiliser du papier sulfurisé standard dans mon Airfryer ?",
+          "answer": "Oui, à condition de toujours poser des aliments dessus pour éviter qu'il ne se soulève sous l'effet de la ventilation et ne touche la résistance chauffante."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson persistantes ?",
+          "answer": "Placez un demi-citron dans l'un des tiroirs et lancez un programme à 180°C pendant 5 minutes, puis nettoyez l'intérieur à l'eau claire."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Philips-Airfryer-Série-3000-Dual-Zone-NA35200---Pièces--Entretien-12-25"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
