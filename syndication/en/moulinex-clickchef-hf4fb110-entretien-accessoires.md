@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

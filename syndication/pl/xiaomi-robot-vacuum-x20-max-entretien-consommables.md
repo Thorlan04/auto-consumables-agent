@@ -2,7 +2,7 @@
 title: "Xiaomi Xiaomi Robot Vacuum X20 Max: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Xiaomi Xiaomi Robot Vacuum X20 Max."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

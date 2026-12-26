@@ -2,7 +2,7 @@
 title: "Philips Airfryer Série 3000 Dual Zone NA352/00: Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Philips Airfryer Série 3000 Dual Zone NA352/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

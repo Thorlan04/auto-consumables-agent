@@ -2,7 +2,7 @@
 title: "De'Longhi Dinamica Plus ECAM 370.95.T: Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para De'Longhi Dinamica Plus ECAM 370.95.T."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/delonghi-dinamica-plus-ecam370-95-t-entretien-detartrage.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

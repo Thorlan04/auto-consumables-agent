@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Tineco Floor One Stretch S6 Plus : Guide d'Achat"
 description: "Maintenez les performances de votre Tineco Floor One Stretch S6 Plus. Retrouvez les rouleaux, filtres HEPA et solutions de nettoyage adaptées."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

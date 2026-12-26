@@ -2,7 +2,7 @@
 title: "Xiaomi Xiaomi Robot Vacuum X20 Max: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Xiaomi Xiaomi Robot Vacuum X20 Max."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

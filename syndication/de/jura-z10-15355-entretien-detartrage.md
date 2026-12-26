@@ -2,7 +2,7 @@
 title: "Jura Jura Z10 Aluminium Dark Grey (15355): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Jura Jura Z10 Aluminium Dark Grey (15355)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/jura-z10-15355-entretien-detartrage.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

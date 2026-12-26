@@ -2,7 +2,7 @@
 title: "Entretien Xiaomi Robot Vacuum X20 Max : Guide Pièces et Consommables"
 description: "Optimisez votre Xiaomi Robot Vacuum X20 Max avec notre guide d'entretien. Retrouvez les références de brosses, filtres HEPA et serpillères."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-max-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

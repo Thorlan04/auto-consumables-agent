@@ -2,7 +2,7 @@
 title: "Philips Airfryer Série 3000 Dual Zone NA352/00: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Philips Airfryer Série 3000 Dual Zone NA352/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

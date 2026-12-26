@@ -2,7 +2,7 @@
 title: "Tineco Tineco Floor One Stretch S6 Plus: Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Tineco Tineco Floor One Stretch S6 Plus."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

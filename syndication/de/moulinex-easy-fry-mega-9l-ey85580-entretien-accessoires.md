@@ -2,7 +2,7 @@
 title: "Moulinex Easy Fry Mega 9L (EY85580): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Moulinex Easy Fry Mega 9L (EY85580)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/moulinex-easy-fry-mega-9l-ey85580-entretien-accessoires.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

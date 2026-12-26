@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 5000 Double Zone NA552/00: Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Philips Philips Airfryer Série 5000 Double Zone NA552/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

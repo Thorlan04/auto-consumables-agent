@@ -2,7 +2,7 @@
 title: "Entretien et Consommables DreameBot L40 Ultra : Guide Pratique et Pièces"
 description: "Guide d'entretien pour DreameBot L40 Ultra (RLS6GCD). Trouvez les pièces d'usure, filtres HEPA, brosses latérales et résolvez vos codes erreurs facilement."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/dreamebot-l40-ultra-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

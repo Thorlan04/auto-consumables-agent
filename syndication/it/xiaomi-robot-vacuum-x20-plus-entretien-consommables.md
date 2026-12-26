@@ -2,7 +2,7 @@
 title: "Xiaomi Xiaomi Robot Vacuum X20+: Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Xiaomi Xiaomi Robot Vacuum X20+."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/xiaomi-robot-vacuum-x20-plus-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

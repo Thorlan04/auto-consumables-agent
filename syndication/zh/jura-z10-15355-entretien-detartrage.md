@@ -2,7 +2,7 @@
 title: "Jura Jura Z10 Aluminium Dark Grey (15355): 耗材配件、滤网更换与故障代码指南"
 description: "Jura Jura Z10 Aluminium Dark Grey (15355) 正品替换滤网、滚刷、除垢滤芯及常见故障报警代码对照指南。"
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/zh/guides/jura-z10-15355-entretien-detartrage.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "zh"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

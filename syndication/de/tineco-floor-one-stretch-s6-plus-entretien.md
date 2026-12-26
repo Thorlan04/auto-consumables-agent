@@ -2,7 +2,7 @@
 title: "Tineco Tineco Floor One Stretch S6 Plus: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Tineco Tineco Floor One Stretch S6 Plus."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/tineco-floor-one-stretch-s6-plus-entretien.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Roborock Roborock S8 MaxV Ultra (SR8MV01): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Roborock Roborock S8 MaxV Ultra (SR8MV01)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/roborock-s8-maxv-ultra-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

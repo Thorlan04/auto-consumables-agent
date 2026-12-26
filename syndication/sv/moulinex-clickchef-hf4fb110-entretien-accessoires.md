@@ -2,7 +2,7 @@
 title: "Moulinex ClickChef (HF4FB110): Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Moulinex ClickChef (HF4FB110)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/moulinex-clickchef-hf4fb110-entretien-accessoires.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

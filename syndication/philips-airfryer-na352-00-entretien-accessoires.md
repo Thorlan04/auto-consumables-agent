@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Philips Airfryer Série 3000 Dual Zone NA352/00"
 description: "Guide d'entretien et consommables pour Philips Airfryer Série 3000 Dual Zone NA352/00. Paniers antiadhésifs, accessoires et nettoyage sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-na352-00-entretien-accessoires.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

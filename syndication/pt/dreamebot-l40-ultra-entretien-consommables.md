@@ -2,7 +2,7 @@
 title: "Dreame DreameBot L40 Ultra (RLS6GCD): Peças de Reposição, Filtros e Códigos de Erro"
 description: "Guia de peças de reposição, filtros, escovas, cartuchos de descalcificação e códigos de erro para Dreame DreameBot L40 Ultra (RLS6GCD)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pt/guides/dreamebot-l40-ultra-entretien-consommables.html"
-published_at: "2026-12-25"
+published_at: "2026-12-26"
 lang: "pt"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
