@@ -38,7 +38,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (107 Modèles Référencés)
+## 📋 Répertoire des Appareils Traités (108 Modèles Référencés)
 *Dernière synchronisation automatique : 2026-12-26 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
@@ -150,6 +150,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Dreame DreameBot L40 Ultra (RLS6GCD)** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/dreamebot-l40-ultra-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Dreame-DreameBot-L40-Ultra-RLS6GCD---Pièces--Entretien-12-24) | • [Filtre HEPA lavable pour bac à poussière](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+filtre+HEPA+lavable+pi%C3%A8ce+d%27origine&tag=autoconsom-21)<br>• [Brosse latérale à 3 branches](https://www.amazon.fr/s?k=DreameBot+L40+Ultra+brosse+lat%C3%A9rale+de+rechange&tag=autoconsom-21) |
 | **Tineco Tineco Floor One Stretch S6 Plus** | Aspirateurs Laveurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/tineco-floor-one-stretch-s6-plus-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Tineco-Tineco-Floor-One-Stretch-S6-Plus---Pièces--Entretien-12-24) | • [Rouleau brosse microfibre de rechange](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+rouleau+brosse+microfibre&tag=autoconsom-21)<br>• [Filtre HEPA lavable pour Tineco Stretch S6](https://www.amazon.fr/s?k=Tineco+Floor+One+Stretch+S6+Plus+filtre+HEPA+de+rechange&tag=autoconsom-21) |
 | **Philips Airfryer Série 3000 Dual Zone NA352/00** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/philips-airfryer-serie-3000-dual-zone-na352-00-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Philips-Airfryer-Série-3000-Dual-Zone-NA35200---Pièces--Entretien-12-25) | • [Papiers cuisson jetables anti-adhésifs Airfryer](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+00+papier+cuisson+jetable+accessoire&tag=autoconsom-21)<br>• [Tiroir bac de cuisson de remplacement d'origine](https://www.amazon.fr/s?k=Philips+Airfryer+NA352+tiroir+bac+panier+origine&tag=autoconsom-21) |
+| **Ninja Ninja Foodi Max DualZone (AF451EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF451EU---Pièces--Entretien-12-26) | • [Plaques de cuisson antiadhésives Crisper](https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21)<br>• [Tiroirs de cuisson tiroir double 9,5L](https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21) |
 
 ---
 

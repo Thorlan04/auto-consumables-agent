@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-26T05:16:27.785159+00:00",
-  "total_appliances": 107,
+  "generated_at": "2026-12-26T12:41:57.938472+00:00",
+  "total_appliances": 108,
   "supported_languages": [
     "fr",
     "en",
@@ -17684,6 +17684,159 @@
         {
           "question": "Comment éliminer les odeurs de cuisson persistantes ?",
           "answer": "Placez un demi-citron dans l'un des tiroirs et lancez un programme à 180°C pendant 5 minutes, puis nettoyez l'intérieur à l'eau claire."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-foodi-max-dualzone-af451eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja Foodi Max DualZone (AF451EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Ninja AF451EU : bacs antiadhésifs, plaques crisper et joints. Conseils de nettoyage sans outil et accessoires de remplacement.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Code Erreur E01 / Surchauffe",
+          "meaning": "L'appareil a détecté une température anormale due à un amas de graisses ou de résidus alimentaires.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir complètement, puis nettoyez minutieusement les résistances supérieures et les tiroirs."
+        },
+        {
+          "code": "Voyant d'anomalie tiroir ouvert",
+          "meaning": "L'un des deux tiroirs n'est pas complètement enclenché dans son logement.",
+          "solution": "Retirez le bac concerné, vérifiez qu'aucun déchet ne bloque le fond et réinsérez-le fermement jusqu'au clic."
+        },
+        {
+          "code": "Odeur de brûlé en cours de cuisson",
+          "meaning": "Des résidus d'huile ou de miettes carbonisées s'accumulent au fond des cuves.",
+          "solution": "Lavez les tiroirs et les plaques de cuisson avec de l'eau chaude et du liquide vaisselle doux à l'aide d'une éponge non abrasive."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson antiadhésives Crisper",
+          "part_number": "AF451-CRISP",
+          "frequency": "Tous les 12 mois ou si le revêtement s'écaille",
+          "why_replace": "Perte de l'effet antiadhésif provoquant l'attachement des aliments et difficultés de nettoyage.",
+          "search_keywords": "Ninja AF451EU plaques crisper antiadhésives remplacement",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+plaques+crisper+antiadh%C3%A9sives+remplacement&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tiroirs de cuisson tiroir double 9,5L",
+          "part_number": "AF451-DRAWER",
+          "frequency": "En cas de choc ou d'usure prononcée du revêtement",
+          "why_replace": "Rayures profondes du revêtement téfloné altérant la sécurité alimentaire.",
+          "search_keywords": "Ninja Foodi Max DualZone AF451EU bac tiroir de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+Foodi+Max+DualZone+AF451EU+bac+tiroir+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Bacs en silicone compatibles Air Fryer",
+          "part_number": "Accessoire universel AF451",
+          "frequency": "Selon usure",
+          "why_replace": "Permet de protéger le fond des tiroirs et simplifie le nettoyage quotidien.",
+          "search_keywords": "Ninja AF451EU bac silicone accessoires",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+AF451EU+bac+silicone+accessoires&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on passer les tiroirs de l'AF451EU au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les plaques crisper sont compatibles lave-vaisselle, bien qu'un lavage à la main prolonge la durée de vie du revêtement antiadhésif."
+        },
+        {
+          "question": "Comment éliminer les graisses cuites incrustées sur les résistances ?",
+          "answer": "Faites fonctionner l'Air Fryer à vide à 200°C pendant 10 minutes pour ramollir les graisses, puis essuyez délicatement avec une éponge humide une fois refroidi."
+        },
+        {
+          "question": "Où trouver la référence exacte de mon appareil Ninja ?",
+          "answer": "La référence complète AF451EU est inscrite sur l'étiquette signalétique collée sous la base de l'appareil."
         }
       ]
     }

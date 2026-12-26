@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-26T05:16:26.603883+00:00",
-  "total_guides": 107,
+  "last_updated": "2026-12-26T12:41:56.556741+00:00",
+  "total_guides": 108,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -7352,6 +7352,72 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Philips-Airfryer-Série-3000-Dual-Zone-NA35200---Pièces--Entretien-12-25"
+    },
+    {
+      "slug": "ninja-foodi-max-dualzone-af451eu-entretien-accessoires",
+      "title": "Entretien et accessoires Ninja Foodi Max DualZone AF451EU",
+      "brand": "Ninja",
+      "model": "Ninja Foodi Max DualZone (AF451EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Ninja AF451EU : bacs antiadhésifs, plaques crisper et joints. Conseils de nettoyage sans outil et accessoires de remplacement.",
+      "common_codes": [
+        {
+          "code": "Code Erreur E01 / Surchauffe",
+          "meaning": "L'appareil a détecté une température anormale due à un amas de graisses ou de résidus alimentaires.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir complètement, puis nettoyez minutieusement les résistances supérieures et les tiroirs."
+        },
+        {
+          "code": "Voyant d'anomalie tiroir ouvert",
+          "meaning": "L'un des deux tiroirs n'est pas complètement enclenché dans son logement.",
+          "solution": "Retirez le bac concerné, vérifiez qu'aucun déchet ne bloque le fond et réinsérez-le fermement jusqu'au clic."
+        },
+        {
+          "code": "Odeur de brûlé en cours de cuisson",
+          "meaning": "Des résidus d'huile ou de miettes carbonisées s'accumulent au fond des cuves.",
+          "solution": "Lavez les tiroirs et les plaques de cuisson avec de l'eau chaude et du liquide vaisselle doux à l'aide d'une éponge non abrasive."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson antiadhésives Crisper",
+          "part_number": "AF451-CRISP",
+          "frequency": "Tous les 12 mois ou si le revêtement s'écaille",
+          "why_replace": "Perte de l'effet antiadhésif provoquant l'attachement des aliments et difficultés de nettoyage.",
+          "search_keywords": "Ninja AF451EU plaques crisper antiadhésives remplacement",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroirs de cuisson tiroir double 9,5L",
+          "part_number": "AF451-DRAWER",
+          "frequency": "En cas de choc ou d'usure prononcée du revêtement",
+          "why_replace": "Rayures profondes du revêtement téfloné altérant la sécurité alimentaire.",
+          "search_keywords": "Ninja Foodi Max DualZone AF451EU bac tiroir de rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Bacs en silicone compatibles Air Fryer",
+          "part_number": "Accessoire universel AF451",
+          "frequency": "Selon usure",
+          "why_replace": "Permet de protéger le fond des tiroirs et simplifie le nettoyage quotidien.",
+          "search_keywords": "Ninja AF451EU bac silicone accessoires",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on passer les tiroirs de l'AF451EU au lave-vaisselle ?",
+          "answer": "Oui, les tiroirs et les plaques crisper sont compatibles lave-vaisselle, bien qu'un lavage à la main prolonge la durée de vie du revêtement antiadhésif."
+        },
+        {
+          "question": "Comment éliminer les graisses cuites incrustées sur les résistances ?",
+          "answer": "Faites fonctionner l'Air Fryer à vide à 200°C pendant 10 minutes pour ramollir les graisses, puis essuyez délicatement avec une éponge humide une fois refroidi."
+        },
+        {
+          "question": "Où trouver la référence exacte de mon appareil Ninja ?",
+          "answer": "La référence complète AF451EU est inscrite sur l'étiquette signalétique collée sous la base de l'appareil."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF451EU---Pièces--Entretien-12-26"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
