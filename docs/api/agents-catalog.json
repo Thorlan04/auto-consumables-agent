@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-26T12:41:57.938472+00:00",
+  "generated_at": "2026-12-26T21:34:20.798668+00:00",
   "total_appliances": 108,
   "supported_languages": [
     "fr",
@@ -17709,7 +17709,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF451EU---Pièces--Entretien-12-26",
       "common_codes": [
         {
           "code": "Code Erreur E01 / Surchauffe",
