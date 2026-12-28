@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone (AF451EU): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Ninja Ninja Foodi Max DualZone (AF451EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html"
-published_at: "2026-12-27"
+published_at: "2026-12-28"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

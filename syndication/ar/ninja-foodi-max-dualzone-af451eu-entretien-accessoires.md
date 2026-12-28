@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone (AF451EU): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Ninja Ninja Foodi Max DualZone (AF451EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html"
-published_at: "2026-12-27"
+published_at: "2026-12-28"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
