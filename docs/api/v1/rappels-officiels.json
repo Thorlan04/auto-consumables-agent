@@ -1,9 +1,20 @@
 {
   "api_version": "1.0",
   "source": "RappelConso - République Française (data.economie.gouv.fr)",
-  "retrieved_at": "2026-12-28T05:35:49.641684+00:00",
+  "retrieved_at": "2026-12-28T15:58:28.063029+00:00",
   "total_recalls": 10,
   "recalls": [
+    {
+      "brand": "voltman",
+      "model": "référence : vom541051 / modèle : hs-168 / ean : 3380235410513",
+      "category": "appareils électriques, électroménager",
+      "publication_date": "2026-12-28T12:03:24+00:00",
+      "reason": "echauffement anormal de la batterie pouvant entraîner un départ de feu",
+      "risks": "incendie",
+      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24487/interne",
+      "safe_replacement_search": "appareils électriques, électroménager voltman certifie conforme sans danger",
+      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+voltman+certifie+conforme+sans+danger&tag=autoconsom-21"
+    },
     {
       "brand": "bose",
       "model": "batterie pour système bose s1 pro et s1 pro +",
@@ -102,17 +113,6 @@
       "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24096/interne",
       "safe_replacement_search": "appareils électriques, électroménager jatrhg certifie conforme sans danger",
       "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+jatrhg+certifie+conforme+sans+danger&tag=autoconsom-21"
-    },
-    {
-      "brand": "eglo",
-      "model": "301303 - mandroni ambre¤301304 - mandroni noir fume¤301305 - mandroni vert¤301302 - mandroni 2 lumieres",
-      "category": "appareils électriques, électroménager",
-      "publication_date": "2026-11-12T09:46:28+00:00",
-      "reason": "le produit présente un défaut de fabrication pouvant entraîner la rupture du verre après installation. ce risque survient lorsque le serrage appliqué lors du montage dépasse le niveau recommandé.",
-      "risks": "blessures",
-      "official_notice_url": "https://rappel.conso.gouv.fr/fiche-rappel/24057/interne",
-      "safe_replacement_search": "appareils électriques, électroménager eglo certifie conforme sans danger",
-      "safe_replacement_amazon_url": "https://www.amazon.fr/s?k=appareils+%C3%A9lectriques%2C+%C3%A9lectrom%C3%A9nager+eglo+certifie+conforme+sans+danger&tag=autoconsom-21"
     }
   ]
 }
