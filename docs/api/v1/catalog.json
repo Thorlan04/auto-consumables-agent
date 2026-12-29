@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-29T01:38:03.183656+00:00",
+  "generated_at": "2026-12-29T14:46:33.019386+00:00",
   "total_appliances": 109,
   "supported_languages": [
     "fr",
@@ -17862,7 +17862,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-Airfryer-Max-Pro-62L-AF180EU---Pièces--Entretien-12-29",
       "common_codes": [
         {
           "code": "Code Erreur E1 ou E2",
