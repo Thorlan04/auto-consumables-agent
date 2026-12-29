@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-28
-> Total appareils répertoriés : 108
+> Horodatage de génération : 2026-12-29
+> Total appareils répertoriés : 109
 
 ---
 
@@ -4366,5 +4366,45 @@
   **R :** Faites fonctionner l'Air Fryer à vide à 200°C pendant 10 minutes pour ramollir les graisses, puis essuyez délicatement avec une éponge humide une fois refroidi.
 - **Q : Où trouver la référence exacte de mon appareil Ninja ?**
   **R :** La référence complète AF451EU est inscrite sur l'étiquette signalétique collée sous la base de l'appareil.
+
+---
+
+## Ninja Airfryer Max Pro 6,2L (AF180EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html
+- **Résumé d'Entretien :** Guide d'entretien et accessoires pour Ninja Airfryer Max Pro 6,2L (AF180EU). Nettoyage de la cuve, plaque crisper et conseils anti-adhérence.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Code Erreur E1 ou E2 | Anomalie de la sonde de température interne ou surchauffe temporaire. | Débranchez l'appareil, laissez-le refroidir complètement pendant 30 minutes, puis rebranchez-le sur une prise murale directe. |
+| Odeur de brûlé en cours de cuisson | Des résidus de graisses ou de miettes se sont accumulés au fond de la cuve principale ou sous la résistance. | Laissez refroidir l'appareil puis nettoyez soigneusement la cuve et la plaque avec de l'eau chaude et du liquide vaisselle non abrasif. |
+| Voyant d'alimentation clignotant sans démarrage | Le tiroir de cuisson n'est pas complètement inséré et enclenché dans son logement. | Retirez le tiroir, vérifiez l'absence d'obstacle et réinsérez-le fermement jusqu'à entendre un clic. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaque de cuisson antiadhésive Crisper | AF-180-PLATE | Tous les 12 mois ou en cas de rayures profondes | Une plaque rayée perd son revêtement antiadhésif et les aliments risquent d'attacher. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Airfryer+Max+Pro+6%2C2L+AF180EU+plaque+crisper+grille&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Airfryer+Max+Pro+6%2C2L+AF180EU+plaque+crisper+grille&tag=autoconsom-21) |
+| Bac tiroir de cuisson 6,2L | AF-180-DRAWER | Remplacement en cas de choc ou détérioration du revêtement | Un revêtement écaillé compromet la cuisson saine sans matière grasse. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Airfryer+Max+Pro+6%2C2L+AF180EU+tiroir+cuve&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Airfryer+Max+Pro+6%2C2L+AF180EU+tiroir+cuve&tag=autoconsom-21) |
+| Feuilles de papier cuisson perforées compatibles | Réf. universelle Airfryer 6L | À usage unique (boîte de 100) | Évite l'encrassement excessif de la plaque et facilite le nettoyage rapide. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Papier+cuisson+jetable+Ninja+Airfryer+6L+perfor%C3%A9&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Papier+cuisson+jetable+Ninja+Airfryer+6L+perfor%C3%A9&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement la résistance de l'Airfryer Ninja AF180EU ?**
+  **R :** Débranchez l'appareil complètement refroidi. Utilisez une éponge humide non abrasive ou une brosse souple pour éliminer les projections de graisse sur la résistance supérieure.
+- **Q : Peut-on mettre les éléments amovibles au lave-vaisselle ?**
+  **R :** Oui, le tiroir de cuisson et la plaque crisper disposent d'un revêtement antiadhésif compatible lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie.
+- **Q : Comment éliminer les odeurs de cuisson tenaces dans la cuve ?**
+  **R :** Lavez la cuve avec de l'eau chaude savonnée, puis placez un bol rempli d'eau et de jus de citron dans l'appareil et lancez un programme de cuisson à 200°C pendant 5 minutes.
 
 ---

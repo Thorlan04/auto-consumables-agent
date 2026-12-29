@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-28T15:58:27.058965+00:00",
-  "total_guides": 108,
+  "last_updated": "2026-12-29T01:38:01.979039+00:00",
+  "total_guides": 109,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -7418,6 +7418,72 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Ninja-Ninja-Foodi-Max-DualZone-AF451EU---Pièces--Entretien-12-26"
+    },
+    {
+      "slug": "ninja-airfryer-max-pro-6-2l-af180eu-entretien",
+      "title": "Ninja Airfryer Max Pro 6,2L (AF180EU) : Entretien et Accessoires",
+      "brand": "Ninja",
+      "model": "Airfryer Max Pro 6,2L (AF180EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien et accessoires pour Ninja Airfryer Max Pro 6,2L (AF180EU). Nettoyage de la cuve, plaque crisper et conseils anti-adhérence.",
+      "common_codes": [
+        {
+          "code": "Code Erreur E1 ou E2",
+          "meaning": "Anomalie de la sonde de température interne ou surchauffe temporaire.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir complètement pendant 30 minutes, puis rebranchez-le sur une prise murale directe."
+        },
+        {
+          "code": "Odeur de brûlé en cours de cuisson",
+          "meaning": "Des résidus de graisses ou de miettes se sont accumulés au fond de la cuve principale ou sous la résistance.",
+          "solution": "Laissez refroidir l'appareil puis nettoyez soigneusement la cuve et la plaque avec de l'eau chaude et du liquide vaisselle non abrasif."
+        },
+        {
+          "code": "Voyant d'alimentation clignotant sans démarrage",
+          "meaning": "Le tiroir de cuisson n'est pas complètement inséré et enclenché dans son logement.",
+          "solution": "Retirez le tiroir, vérifiez l'absence d'obstacle et réinsérez-le fermement jusqu'à entendre un clic."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaque de cuisson antiadhésive Crisper",
+          "part_number": "AF-180-PLATE",
+          "frequency": "Tous les 12 mois ou en cas de rayures profondes",
+          "why_replace": "Une plaque rayée perd son revêtement antiadhésif et les aliments risquent d'attacher.",
+          "search_keywords": "Ninja Airfryer Max Pro 6,2L AF180EU plaque crisper grille",
+          "affiliate_url": null
+        },
+        {
+          "name": "Bac tiroir de cuisson 6,2L",
+          "part_number": "AF-180-DRAWER",
+          "frequency": "Remplacement en cas de choc ou détérioration du revêtement",
+          "why_replace": "Un revêtement écaillé compromet la cuisson saine sans matière grasse.",
+          "search_keywords": "Ninja Airfryer Max Pro 6,2L AF180EU tiroir cuve",
+          "affiliate_url": null
+        },
+        {
+          "name": "Feuilles de papier cuisson perforées compatibles",
+          "part_number": "Réf. universelle Airfryer 6L",
+          "frequency": "À usage unique (boîte de 100)",
+          "why_replace": "Évite l'encrassement excessif de la plaque et facilite le nettoyage rapide.",
+          "search_keywords": "Papier cuisson jetable Ninja Airfryer 6L perforé",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement la résistance de l'Airfryer Ninja AF180EU ?",
+          "answer": "Débranchez l'appareil complètement refroidi. Utilisez une éponge humide non abrasive ou une brosse souple pour éliminer les projections de graisse sur la résistance supérieure."
+        },
+        {
+          "question": "Peut-on mettre les éléments amovibles au lave-vaisselle ?",
+          "answer": "Oui, le tiroir de cuisson et la plaque crisper disposent d'un revêtement antiadhésif compatible lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson tenaces dans la cuve ?",
+          "answer": "Lavez la cuve avec de l'eau chaude savonnée, puis placez un bol rempli d'eau et de jus de citron dans l'appareil et lancez un programme de cuisson à 200°C pendant 5 minutes."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-Airfryer-Max-Pro-62L-AF180EU---Pièces--Entretien-12-29"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
