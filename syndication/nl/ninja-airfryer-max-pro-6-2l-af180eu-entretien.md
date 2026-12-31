@@ -2,7 +2,7 @@
 title: "Ninja Airfryer Max Pro 6,2L (AF180EU): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Ninja Airfryer Max Pro 6,2L (AF180EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html"
-published_at: "2026-12-30"
+published_at: "2026-12-31"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

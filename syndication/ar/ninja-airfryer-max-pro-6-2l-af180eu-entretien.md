@@ -2,7 +2,7 @@
 title: "Ninja Airfryer Max Pro 6,2L (AF180EU): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Ninja Airfryer Max Pro 6,2L (AF180EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html"
-published_at: "2026-12-30"
+published_at: "2026-12-31"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
