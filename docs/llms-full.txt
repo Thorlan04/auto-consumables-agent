@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-31
-> Total appareils répertoriés : 111
+> Total appareils répertoriés : 112
 
 ---
 
@@ -4487,5 +4487,45 @@
   **R :** N'utilisez jamais d'objets métalliques. Appareil débranché et froid, frottez délicatement la résistance supérieure avec une éponge douce humide.
 - **Q : Pourquoi la cuisson est-elle plus longue sur un des étages ?**
   **R :** Le design DoubleStack superpose les tiroirs. Veillez à ne pas surcharger les paniers pour laisser circuler l'air chaud de manière homogène.
+
+---
+
+## Ninja Ninja DoubleStack XL 9,5L (SL400EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Entretenez votre Air Fryer Ninja DoubleStack XL SL400EU. Découvrez les accessoires compatibles et les astuces de nettoyage sans effort.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant d'alerte de surchauffe | L'appareil a détecté une température interne excessive, souvent due à une accumulation de graisse ou un manque de ventilation. | Débranchez l'appareil, laissez-le refroidir complètement, puis nettoyez les grilles et l'intérieur des tiroirs. |
+| Code erreur affichage E01 | Problème de communication entre les tiroirs ou capteur de position de tiroir mal enclenché. | Retirez les deux tiroirs de cuisson, vérifiez qu'aucun résidu ne bloque les rails et réinsérez-les fermement jusqu'au clic. |
+| Odeur de brûlé en cours de cuisson | Des projections de graisses se sont accumulées sur la résistance chauffante située au-dessus des tiroirs. | Laissez l'appareil refroidir, puis essuyez délicatement la résistance supérieure avec une éponge humide non abrasive. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaques de croustillant antiadhésives | SL400-PLATE | Tous les 12 mois ou en cas de rayures | Le revêtement antiadhésif écaillé provoque l'adhésion des aliments et complique le nettoyage des bacs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21) |
+| Bacs de cuisson tiroirs 9,5L | SL400-DRAWER | En cas de choc ou d'usure du revêtement | Un tiroir voilé ou endommagé ne garantit plus l'étanchéité thermique et l'efficacité de la cuisson double. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21) |
+| Paniers grillagés intermédiaires DoubleStack | SL400-RACK | Tous les 12 à 18 mois | L'usure des pieds en silicone ou du revêtement métallique altère la stabilité des aliments sur plusieurs niveaux. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Les accessoires du Ninja DoubleStack XL SL400EU vont-ils au lave-vaisselle ?**
+  **R :** Oui, les plaques de croustillant et les tiroirs amovibles sont compatibles avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie.
+- **Q : Comment éliminer les graisses cuites incrustées dans les tiroirs ?**
+  **R :** Laissez tremper les tiroirs dans de l'eau chaude savonneuse pendant 15 minutes avant de frotter avec une éponge douce non abrasive.
+- **Q : Faut-il utiliser de l'huile dans les tiroirs du DoubleStack XL ?**
+  **R :** Une très légère pulvérisation d'huile suffit pour certains aliments frais, mais l'utilisation de corps gras en quantité importante est inutile et encrasse les plaques.
 
 ---

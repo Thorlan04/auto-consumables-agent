@@ -1,8 +1,8 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2026-12-31T14:08:12.026672+00:00",
-  "total_appliances": 111,
+  "generated_at": "2026-12-31T23:18:55.210923+00:00",
+  "total_appliances": 112,
   "supported_languages": [
     "fr",
     "en",
@@ -18015,7 +18015,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Xiaomi-Robot-Vacuum-X20-Pro---Pièces--Entretien-12-31",
       "common_codes": [
         {
           "code": "Voyant rouge clignotant brosse latérale",
@@ -18200,7 +18200,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-double-stack-sl300eu-entretien.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl300eu-entretien.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-DoubleStack-76L-SL300EU---Pièces--Entretien-12-31",
       "common_codes": [
         {
           "code": "Voyant E01 sur l'écran tactile",
@@ -18328,6 +18328,159 @@
         {
           "question": "Pourquoi la cuisson est-elle plus longue sur un des étages ?",
           "answer": "Le design DoubleStack superpose les tiroirs. Veillez à ne pas surcharger les paniers pour laisser circuler l'air chaud de manière homogène."
+        }
+      ]
+    },
+    {
+      "slug": "ninja-airfryer-double-stack-sl400eu-entretien-accessoires",
+      "brand": "Ninja",
+      "model": "Ninja DoubleStack XL 9,5L (SL400EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Entretenez votre Air Fryer Ninja DoubleStack XL SL400EU. Découvrez les accessoires compatibles et les astuces de nettoyage sans effort.",
+      "url_fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+      "url_en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+      "urls": {
+        "fr": "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "en": "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "es": "https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "de": "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "it": "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "nl": "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "pl": "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "pt": "https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "sv": "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "ja": "https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html",
+        "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html"
+      },
+      "telegraph_url": null,
+      "common_codes": [
+        {
+          "code": "Voyant d'alerte de surchauffe",
+          "meaning": "L'appareil a détecté une température interne excessive, souvent due à une accumulation de graisse ou un manque de ventilation.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir complètement, puis nettoyez les grilles et l'intérieur des tiroirs."
+        },
+        {
+          "code": "Code erreur affichage E01",
+          "meaning": "Problème de communication entre les tiroirs ou capteur de position de tiroir mal enclenché.",
+          "solution": "Retirez les deux tiroirs de cuisson, vérifiez qu'aucun résidu ne bloque les rails et réinsérez-les fermement jusqu'au clic."
+        },
+        {
+          "code": "Odeur de brûlé en cours de cuisson",
+          "meaning": "Des projections de graisses se sont accumulées sur la résistance chauffante située au-dessus des tiroirs.",
+          "solution": "Laissez l'appareil refroidir, puis essuyez délicatement la résistance supérieure avec une éponge humide non abrasive."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de croustillant antiadhésives",
+          "part_number": "SL400-PLATE",
+          "frequency": "Tous les 12 mois ou en cas de rayures",
+          "why_replace": "Le revêtement antiadhésif écaillé provoque l'adhésion des aliments et complique le nettoyage des bacs.",
+          "search_keywords": "Ninja DoubleStack XL SL400EU plaques croustillant de rechange",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Bacs de cuisson tiroirs 9,5L",
+          "part_number": "SL400-DRAWER",
+          "frequency": "En cas de choc ou d'usure du revêtement",
+          "why_replace": "Un tiroir voilé ou endommagé ne garantit plus l'étanchéité thermique et l'efficacité de la cuisson double.",
+          "search_keywords": "Ninja DoubleStack XL SL400EU tiroir bac de cuisson",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Paniers grillagés intermédiaires DoubleStack",
+          "part_number": "SL400-RACK",
+          "frequency": "Tous les 12 à 18 mois",
+          "why_replace": "L'usure des pieds en silicone ou du revêtement métallique altère la stabilité des aliments sur plusieurs niveaux.",
+          "search_keywords": "Ninja DoubleStack XL SL400EU grilles superposition",
+          "purchase_url_fr": "https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_global": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_es": "https://www.amazon.es/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_de": "https://www.amazon.de/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_it": "https://www.amazon.it/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_nl": "https://www.amazon.nl/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_pl": "https://www.amazon.pl/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_pt": "https://www.amazon.com.br/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_sv": "https://www.amazon.se/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_ja": "https://www.amazon.co.jp/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_url_ar": "https://www.amazon.ae/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+          "purchase_urls": {
+            "fr": "https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "en": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "es": "https://www.amazon.es/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "de": "https://www.amazon.de/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "it": "https://www.amazon.it/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "nl": "https://www.amazon.nl/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "pl": "https://www.amazon.pl/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "pt": "https://www.amazon.com.br/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "sv": "https://www.amazon.se/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "ja": "https://www.amazon.co.jp/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "zh": "https://www.amazon.com/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21",
+            "ar": "https://www.amazon.ae/s?k=Ninja+DoubleStack+XL+SL400EU+grilles+superposition&tag=autoconsom-21"
+          }
+        }
+      ],
+      "faq": [
+        {
+          "question": "Les accessoires du Ninja DoubleStack XL SL400EU vont-ils au lave-vaisselle ?",
+          "answer": "Oui, les plaques de croustillant et les tiroirs amovibles sont compatibles avec le lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie."
+        },
+        {
+          "question": "Comment éliminer les graisses cuites incrustées dans les tiroirs ?",
+          "answer": "Laissez tremper les tiroirs dans de l'eau chaude savonneuse pendant 15 minutes avant de frotter avec une éponge douce non abrasive."
+        },
+        {
+          "question": "Faut-il utiliser de l'huile dans les tiroirs du DoubleStack XL ?",
+          "answer": "Une très légère pulvérisation d'huile suffit pour certains aliments frais, mais l'utilisation de corps gras en quantité importante est inutile et encrasse les plaques."
         }
       ]
     }

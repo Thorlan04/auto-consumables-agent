@@ -38,7 +38,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 
 ---
 
-## 📋 Répertoire des Appareils Traités (111 Modèles Référencés)
+## 📋 Répertoire des Appareils Traités (112 Modèles Référencés)
 *Dernière synchronisation automatique : 2026-12-31 via GitHub Actions.*
 
 | Marque & Modèle Exact | Catégorie | Fiche Web Interactive | Miroir Haute Autorité (Telegra.ph) | Pièces Clés & Liens Directs Amazon |
@@ -154,6 +154,7 @@ Tous les endpoints ci-dessous sont publics, statiques, sans clé API et sans rat
 | **Ninja Airfryer Max Pro 6,2L (AF180EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Airfryer-Max-Pro-62L-AF180EU---Pièces--Entretien-12-29) | • [Plaque de cuisson antiadhésive Crisper](https://www.amazon.fr/s?k=Ninja+Airfryer+Max+Pro+6%2C2L+AF180EU+plaque+crisper+grille&tag=autoconsom-21)<br>• [Bac tiroir de cuisson 6,2L](https://www.amazon.fr/s?k=Ninja+Airfryer+Max+Pro+6%2C2L+AF180EU+tiroir+cuve&tag=autoconsom-21) |
 | **Xiaomi Robot Vacuum X20 Pro** | Robots Aspirateurs | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Xiaomi-Robot-Vacuum-X20-Pro---Pièces--Entretien-12-31) | • [Filtre HEPA pour bac à poussière](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Pro+filtre+HEPA+bac+poussiere&tag=autoconsom-21)<br>• [Serpillères rotatives microfibres](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Pro+serpillere+microfibre+rechange&tag=autoconsom-21) |
 | **Ninja DoubleStack 7,6L (SL300EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl300eu-entretien.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-DoubleStack-76L-SL300EU---Pièces--Entretien-12-31) | • [Plaques de cuisson Crisper anti-adhésives](https://www.amazon.fr/s?k=Ninja+DoubleStack+SL300EU+plaque+crisper+grille+rechange&tag=autoconsom-21)<br>• [Paniers de cuisson superposés 7,6L](https://www.amazon.fr/s?k=Ninja+DoubleStack+7%2C6L+SL300EU+tiroir+panier+bac&tag=autoconsom-21) |
+| **Ninja Ninja DoubleStack XL 9,5L (SL400EU)** | Friteuses sans Huile (Air Fryer) | [Consulter le guide ↗](https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html) | [Miroir Telegra.ph ↗](https://telegra.ph/Ninja-Ninja-DoubleStack-XL-95L-SL400EU---Pièces--Entretien-12-31) | • [Plaques de croustillant antiadhésives](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+plaques+croustillant+de+rechange&tag=autoconsom-21)<br>• [Bacs de cuisson tiroirs 9,5L](https://www.amazon.fr/s?k=Ninja+DoubleStack+XL+SL400EU+tiroir+bac+de+cuisson&tag=autoconsom-21) |
 
 ---
 
