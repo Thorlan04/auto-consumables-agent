@@ -5,7 +5,7 @@
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
 > Horodatage de génération : 2026-12-31
-> Total appareils répertoriés : 109
+> Total appareils répertoriés : 111
 
 ---
 
@@ -4406,5 +4406,86 @@
   **R :** Oui, le tiroir de cuisson et la plaque crisper disposent d'un revêtement antiadhésif compatible lave-vaisselle, bien qu'un lavage à la main prolonge leur durée de vie.
 - **Q : Comment éliminer les odeurs de cuisson tenaces dans la cuve ?**
   **R :** Lavez la cuve avec de l'eau chaude savonnée, puis placez un bol rempli d'eau et de jus de citron dans l'appareil et lancez un programme de cuisson à 200°C pendant 5 minutes.
+
+---
+
+## Xiaomi Robot Vacuum X20 Pro
+- **Catégorie :** Robots Aspirateurs
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html
+- **Résumé d'Entretien :** Guide d'entretien et pièces officielles pour Xiaomi Robot Vacuum X20 Pro. Filtres HEPA, brosses et serpillères rotatives.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant rouge clignotant brosse latérale | La brosse latérale est bloquée par un corps étranger (fils, cheveux). | Retirez la brosse latérale en tirant dessus, enlevez les débris enroulés et remettez-la en place à la main. |
+| Erreur 09 Réservoir d'eau vide | Le bac d'eau propre de la station est vide ou mal clipsé. | Retirez le réservoir d'eau propre de la station, remplissez-le d'eau du robinet et insérez-le fermement jusqu'au clic. |
+| Alerte filtre encrassé | La puissance d'aspiration diminue en raison d'un filtre à poussière saturé. | Retirez le bac à poussière, videz-le, brossez doucement le filtre HEPA à sec et remettez-le en place. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Filtre HEPA pour bac à poussière | Réf. constructeur adaptable X20 Pro | Tous les 3 à 6 mois | Un filtre encrassé réduit l'aspiration et laisse passer les fines particules de poussière. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Pro+filtre+HEPA+bac+poussiere&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Pro+filtre+HEPA+bac+poussiere&tag=autoconsom-21) |
+| Serpillères rotatives microfibres | Réf. constructeur adaptable X20 Pro | Tous les 3 à 6 mois | L'usure des fibres réduit l'efficacité du lavage et laisse des traces sur le sol. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Pro+serpillere+microfibre+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Pro+serpillere+microfibre+rechange&tag=autoconsom-21) |
+| Brosse principale en caoutchouc | Réf. constructeur adaptable X20 Pro | Tous les 6 à 12 mois | Les lamelles usées perdent leur adhérence sur les tapis et sols durs. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Pro+brosse+principale+caoutchouc&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Pro+brosse+principale+caoutchouc&tag=autoconsom-21) |
+| Brosse latérale noire | Réf. constructeur adaptable X20 Pro | Tous les 6 mois | Des brins tondus ou cassés réduisent la capacité à rabattre les poussières le long des plinthes. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Xiaomi+Robot+Vacuum+X20+Pro+brosse+laterale&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Xiaomi+Robot+Vacuum+X20+Pro+brosse+laterale&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer les serpillères rotatives du Xiaomi X20 Pro ?**
+  **R :** La station d'accueil nettoie automatiquement les serpillères. Toutefois, vous pouvez les détacher à la main pour un lavage en machine à 30°C tous les mois.
+- **Q : À quelle fréquence faut-il vider le bac à poussière ?**
+  **R :** Il est recommandé de vider le bac à poussière du robot après chaque grand cycle de nettoyage, bien que la station intègre un sac de récupération.
+- **Q : Faut-il utiliser du produit de nettoyage dans l'eau ?**
+  **R :** Utilisez uniquement un nettoyant sol compatible robot aspirateur non moussant et validé par Xiaomi pour ne pas endommager les circuits internes de la station.
+
+---
+
+## Ninja DoubleStack 7,6L (SL300EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl300eu-entretien.html
+- **Résumé d'Entretien :** Guide d'entretien pour Ninja DoubleStack 7,6L SL300EU. Paniers anti-adhésifs, plaques crisper et conseils de nettoyage sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant E01 sur l'écran tactile | Défaut de capteur de température ou surchauffe temporaire. | Débranchez l'appareil, laissez-le refroidir complètement pendant 30 minutes, puis rebranchez-le sur une prise murale directe. |
+| Odeur de brûlé en cours de cuisson | Accumulation de graisses ou de résidus alimentaires sur la résistance ou les plaques. | Laissez refroidir l'appareil, retirez les tiroirs et nettoyez soigneusement les plaques de cuisson avec de l'eau tiède et du savon doux. |
+| Tiroir qui ferme mal | Présence de résidus alimentaires séchés sur les rails ou joint de cuve mal positionné. | Nettoyez le contour des tiroirs et l'intérieur du châssis avec une éponge humide non abrasive. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaques de cuisson Crisper anti-adhésives | SL300-CRISP | Tous les 12 à 24 mois selon usure du revêtement | Un revêtement écaillé fait attacher les aliments et rend le nettoyage difficile. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+SL300EU+plaque+crisper+grille+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+SL300EU+plaque+crisper+grille+rechange&tag=autoconsom-21) |
+| Paniers de cuisson superposés 7,6L | SL300-BASKET | En cas de choc ou perte d'adhérence | Des paniers déformés laissent s'échapper l'air chaud et altèrent les performances de cuisson. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+7%2C6L+SL300EU+tiroir+panier+bac&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+7%2C6L+SL300EU+tiroir+panier+bac&tag=autoconsom-21) |
+| Feuilles de cuisson perforées réutilisables | Réf. universelle Airfryer format double | Tous les 3 à 6 mois | Protège le fond du panier contre les rayures et facilite grandement le nettoyage quotidien. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+SL300EU+papier+cuisson+reutilisable&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+SL300EU+papier+cuisson+reutilisable&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Peut-on mettre les paniers du Ninja DoubleStack SL300EU au lave-vaisselle ?**
+  **R :** Oui, les paniers et les plaques de cuisson sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement anti-adhésif.
+- **Q : Comment éliminer les graisses incrustées sur les résistances ? (Rappel de sécurité)**
+  **R :** N'utilisez jamais d'objets métalliques. Appareil débranché et froid, frottez délicatement la résistance supérieure avec une éponge douce humide.
+- **Q : Pourquoi la cuisson est-elle plus longue sur un des étages ?**
+  **R :** Le design DoubleStack superpose les tiroirs. Veillez à ne pas surcharger les paniers pour laisser circuler l'air chaud de manière homogène.
 
 ---

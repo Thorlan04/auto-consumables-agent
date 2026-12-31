@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-31T05:42:57.075933+00:00",
-  "total_guides": 109,
+  "last_updated": "2026-12-31T14:08:10.397606+00:00",
+  "total_guides": 111,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -7484,6 +7484,146 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Ninja-Airfryer-Max-Pro-62L-AF180EU---Pièces--Entretien-12-29"
+    },
+    {
+      "slug": "xiaomi-robot-vacuum-x20-pro-entretien-consommables",
+      "title": "Entretien et Consommables Xiaomi Robot Vacuum X20 Pro : Guide Expert",
+      "brand": "Xiaomi",
+      "model": "Robot Vacuum X20 Pro",
+      "category": "Robots Aspirateurs",
+      "meta_description": "Guide d'entretien et pièces officielles pour Xiaomi Robot Vacuum X20 Pro. Filtres HEPA, brosses et serpillères rotatives.",
+      "common_codes": [
+        {
+          "code": "Voyant rouge clignotant brosse latérale",
+          "meaning": "La brosse latérale est bloquée par un corps étranger (fils, cheveux).",
+          "solution": "Retirez la brosse latérale en tirant dessus, enlevez les débris enroulés et remettez-la en place à la main."
+        },
+        {
+          "code": "Erreur 09 Réservoir d'eau vide",
+          "meaning": "Le bac d'eau propre de la station est vide ou mal clipsé.",
+          "solution": "Retirez le réservoir d'eau propre de la station, remplissez-le d'eau du robinet et insérez-le fermement jusqu'au clic."
+        },
+        {
+          "code": "Alerte filtre encrassé",
+          "meaning": "La puissance d'aspiration diminue en raison d'un filtre à poussière saturé.",
+          "solution": "Retirez le bac à poussière, videz-le, brossez doucement le filtre HEPA à sec et remettez-le en place."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Filtre HEPA pour bac à poussière",
+          "part_number": "Réf. constructeur adaptable X20 Pro",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Un filtre encrassé réduit l'aspiration et laisse passer les fines particules de poussière.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Pro filtre HEPA bac poussiere",
+          "affiliate_url": null
+        },
+        {
+          "name": "Serpillères rotatives microfibres",
+          "part_number": "Réf. constructeur adaptable X20 Pro",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "L'usure des fibres réduit l'efficacité du lavage et laisse des traces sur le sol.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Pro serpillere microfibre rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse principale en caoutchouc",
+          "part_number": "Réf. constructeur adaptable X20 Pro",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "Les lamelles usées perdent leur adhérence sur les tapis et sols durs.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Pro brosse principale caoutchouc",
+          "affiliate_url": null
+        },
+        {
+          "name": "Brosse latérale noire",
+          "part_number": "Réf. constructeur adaptable X20 Pro",
+          "frequency": "Tous les 6 mois",
+          "why_replace": "Des brins tondus ou cassés réduisent la capacité à rabattre les poussières le long des plinthes.",
+          "search_keywords": "Xiaomi Robot Vacuum X20 Pro brosse laterale",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer les serpillères rotatives du Xiaomi X20 Pro ?",
+          "answer": "La station d'accueil nettoie automatiquement les serpillères. Toutefois, vous pouvez les détacher à la main pour un lavage en machine à 30°C tous les mois."
+        },
+        {
+          "question": "À quelle fréquence faut-il vider le bac à poussière ?",
+          "answer": "Il est recommandé de vider le bac à poussière du robot après chaque grand cycle de nettoyage, bien que la station intègre un sac de récupération."
+        },
+        {
+          "question": "Faut-il utiliser du produit de nettoyage dans l'eau ?",
+          "answer": "Utilisez uniquement un nettoyant sol compatible robot aspirateur non moussant et validé par Xiaomi pour ne pas endommager les circuits internes de la station."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Xiaomi-Robot-Vacuum-X20-Pro---Pièces--Entretien-12-31"
+    },
+    {
+      "slug": "ninja-airfryer-double-stack-sl300eu-entretien",
+      "title": "Entretien et Accessoires Ninja DoubleStack 7,6L (SL300EU) : Guide Pratique",
+      "brand": "Ninja",
+      "model": "DoubleStack 7,6L (SL300EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien pour Ninja DoubleStack 7,6L SL300EU. Paniers anti-adhésifs, plaques crisper et conseils de nettoyage sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant E01 sur l'écran tactile",
+          "meaning": "Défaut de capteur de température ou surchauffe temporaire.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir complètement pendant 30 minutes, puis rebranchez-le sur une prise murale directe."
+        },
+        {
+          "code": "Odeur de brûlé en cours de cuisson",
+          "meaning": "Accumulation de graisses ou de résidus alimentaires sur la résistance ou les plaques.",
+          "solution": "Laissez refroidir l'appareil, retirez les tiroirs et nettoyez soigneusement les plaques de cuisson avec de l'eau tiède et du savon doux."
+        },
+        {
+          "code": "Tiroir qui ferme mal",
+          "meaning": "Présence de résidus alimentaires séchés sur les rails ou joint de cuve mal positionné.",
+          "solution": "Nettoyez le contour des tiroirs et l'intérieur du châssis avec une éponge humide non abrasive."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson Crisper anti-adhésives",
+          "part_number": "SL300-CRISP",
+          "frequency": "Tous les 12 à 24 mois selon usure du revêtement",
+          "why_replace": "Un revêtement écaillé fait attacher les aliments et rend le nettoyage difficile.",
+          "search_keywords": "Ninja DoubleStack SL300EU plaque crisper grille rechange",
+          "affiliate_url": null
+        },
+        {
+          "name": "Paniers de cuisson superposés 7,6L",
+          "part_number": "SL300-BASKET",
+          "frequency": "En cas de choc ou perte d'adhérence",
+          "why_replace": "Des paniers déformés laissent s'échapper l'air chaud et altèrent les performances de cuisson.",
+          "search_keywords": "Ninja DoubleStack 7,6L SL300EU tiroir panier bac",
+          "affiliate_url": null
+        },
+        {
+          "name": "Feuilles de cuisson perforées réutilisables",
+          "part_number": "Réf. universelle Airfryer format double",
+          "frequency": "Tous les 3 à 6 mois",
+          "why_replace": "Protège le fond du panier contre les rayures et facilite grandement le nettoyage quotidien.",
+          "search_keywords": "Ninja DoubleStack SL300EU papier cuisson reutilisable",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Peut-on mettre les paniers du Ninja DoubleStack SL300EU au lave-vaisselle ?",
+          "answer": "Oui, les paniers et les plaques de cuisson sont compatibles avec le lave-vaisselle, mais un lavage à la main prolonge la durée de vie du revêtement anti-adhésif."
+        },
+        {
+          "question": "Comment éliminer les graisses incrustées sur les résistances ? (Rappel de sécurité)",
+          "answer": "N'utilisez jamais d'objets métalliques. Appareil débranché et froid, frottez délicatement la résistance supérieure avec une éponge douce humide."
+        },
+        {
+          "question": "Pourquoi la cuisson est-elle plus longue sur un des étages ?",
+          "answer": "Le design DoubleStack superpose les tiroirs. Veillez à ne pas surcharger les paniers pour laisser circuler l'air chaud de manière homogène."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-DoubleStack-76L-SL300EU---Pièces--Entretien-12-31"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"
