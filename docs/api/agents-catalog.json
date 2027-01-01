@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "standard": "GEO / Autonomous Agent Purchasing Registry",
-  "generated_at": "2027-01-01T06:01:55.160792+00:00",
+  "generated_at": "2027-01-01T19:38:06.674557+00:00",
   "total_appliances": 113,
   "supported_languages": [
     "fr",
@@ -18506,7 +18506,7 @@
         "zh": "https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html",
         "ar": "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html"
       },
-      "telegraph_url": null,
+      "telegraph_url": "https://telegra.ph/Ninja-DoubleStack-76L-SL300EU---Pièces--Entretien-01-01",
       "common_codes": [
         {
           "code": "Voyant d'alerte surchauffe / Erreur thermique",
