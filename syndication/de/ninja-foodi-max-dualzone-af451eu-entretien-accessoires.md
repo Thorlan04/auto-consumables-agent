@@ -2,7 +2,7 @@
 title: "Ninja Ninja Foodi Max DualZone (AF451EU): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Ninja Ninja Foodi Max DualZone (AF451EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html"
-published_at: "2026-12-31"
+published_at: "2027-01-01"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

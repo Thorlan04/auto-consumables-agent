@@ -2,7 +2,7 @@
 title: "Ninja DoubleStack 7,6L (SL300EU): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Ninja DoubleStack 7,6L (SL300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-double-stack-sl300eu-entretien.html"
-published_at: "2026-12-31"
+published_at: "2027-01-01"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

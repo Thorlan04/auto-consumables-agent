@@ -4,8 +4,8 @@
 > Domaine : https://thorlan04.github.io/auto-consumables-agent
 > API JSON v1 Catalogue : https://thorlan04.github.io/auto-consumables-agent/api/v1/catalog.json
 > API Rappels Officiels : https://thorlan04.github.io/auto-consumables-agent/api/v1/rappels-officiels.json
-> Horodatage de génération : 2026-12-31
-> Total appareils répertoriés : 112
+> Horodatage de génération : 2027-01-01
+> Total appareils répertoriés : 113
 
 ---
 
@@ -4527,5 +4527,45 @@
   **R :** Laissez tremper les tiroirs dans de l'eau chaude savonneuse pendant 15 minutes avant de frotter avec une éponge douce non abrasive.
 - **Q : Faut-il utiliser de l'huile dans les tiroirs du DoubleStack XL ?**
   **R :** Une très légère pulvérisation d'huile suffit pour certains aliments frais, mais l'utilisation de corps gras en quantité importante est inutile et encrasse les plaques.
+
+---
+
+## Ninja DoubleStack 7,6L (SL300EU)
+- **Catégorie :** Friteuses sans Huile (Air Fryer)
+- **Fiche Web Interactive (FR) :** https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (EN) :** https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (ES) :** https://thorlan04.github.io/auto-consumables-agent/es/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (DE) :** https://thorlan04.github.io/auto-consumables-agent/de/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (IT) :** https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (NL) :** https://thorlan04.github.io/auto-consumables-agent/nl/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (PL) :** https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (PT) :** https://thorlan04.github.io/auto-consumables-agent/pt/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (SV) :** https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (JA) :** https://thorlan04.github.io/auto-consumables-agent/ja/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (ZH) :** https://thorlan04.github.io/auto-consumables-agent/zh/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Fiche Web Interactive (AR) :** https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html
+- **Résumé d'Entretien :** Guide d'entretien Ninja DoubleStack SL300EU. Nettoyage des tiroirs antiadhésifs, plaques crisper et conseils pour préserver le revêtement sans outil.
+
+### 🚨 Tableau des Codes Erreurs & Voyants d'Alerte
+| Code / Alerte Lumineuse | Cause Constatée | Procédure de Résolution Sans Outil |
+|---|---|---|
+| Voyant d'alerte surchauffe / Erreur thermique | L'appareil a détecté une température anormale due à une accumulation de graisse sur les résistances. | Débranchez l'appareil, laissez-le refroidir complètement, puis nettoyez la zone des résistances supérieures avec une éponge humide non abrasive. |
+| Code Erreur E01 / Défaut sonde | Problème de communication avec le thermostat interne de l'un des tiroirs. | Débranchez la friteuse pendant 10 minutes pour réinitialiser la carte électronique, puis rebranchez-la sur une prise murale directe. |
+| Voyant panier mal inséré | L'un des deux tiroirs superposés n'est pas complètement enclenché dans son rail. | Retirez le tiroir concerné, vérifiez qu'aucun débris ne bloque le fond, puis poussez fermement jusqu'à entendre le clic. |
+
+### ⚙️ Consommables, Pièces de Rechange & Liens d'Achat Vérifiés
+| Pièce d'Usure | Référence Constructeur (PN) | Fréquence de Remplacement | Rôle / Impact de l'Usure | URL Amazon.fr | URL Amazon Global (.com) |
+|---|---|---|---|---|---|
+| Plaques de cuisson Crisper antiadhésives | Réf. constructeur adaptable Ninja SL300EU | Tous les 12 mois ou si le revêtement s'écaille | Usure du revêtement antiadhésif provoquant l'accrochage des aliments et un nettoyage difficile. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+SL300EU+plaque+crisper+grille&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+SL300EU+plaque+crisper+grille&tag=autoconsom-21) |
+| Tiroir bac de cuisson 7,6L | Réf. constructeur adaptable Ninja SL300EU | En cas de choc ou d'usure prononcée du revêtement | Rayures profondes du revêtement ou déformation altérant l'étanchéité thermique. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+DoubleStack+7%2C6L+SL300EU+tiroir+bac+panier&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+DoubleStack+7%2C6L+SL300EU+tiroir+bac+panier&tag=autoconsom-21) |
+| Pieds en silicone de rechange pour grilles | Réf. constructeur adaptable Ninja Air Fryer | Tous les 6 à 12 mois | Perte ou usure des embouts en silicone protégeant le fond du tiroir contre les rayures. | [Amazon.fr ↗](https://www.amazon.fr/s?k=Ninja+Air+Fryer+pieds+silicone+grille+de+rechange&tag=autoconsom-21) | [Amazon.com ↗](https://www.amazon.com/s?k=Ninja+Air+Fryer+pieds+silicone+grille+de+rechange&tag=autoconsom-21) |
+
+### ❓ Questions Fréquentes de Maintenance
+- **Q : Comment nettoyer efficacement les tiroirs de la Ninja DoubleStack SL300EU ?**
+  **R :** Laissez-les tiédir, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement.
+- **Q : Comment éliminer les odeurs de cuisson tenaces dans les paniers ?**
+  **R :** Faites fonctionner l'appareil à vide à 200°C pendant 10 minutes avec un demi-citron placé dans l'un des tiroirs.
+- **Q : Puis-je utiliser du papier cuisson dans mon Air Fryer Ninja ?**
+  **R :** Oui, à condition de toujours poser des aliments lourds dessus pour éviter qu'il ne se soulève et vienne toucher les résistances chauffantes.
 
 ---

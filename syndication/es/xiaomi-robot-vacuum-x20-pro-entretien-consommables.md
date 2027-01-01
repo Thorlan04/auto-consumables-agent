@@ -2,7 +2,7 @@
 title: "Xiaomi Robot Vacuum X20 Pro: Repuestos, Filtros y Códigos de Error"
 description: "Guía de recambios, filtros, cepillos, cartuchos antical y códigos de error comunes para Xiaomi Robot Vacuum X20 Pro."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/es/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html"
-published_at: "2026-12-31"
+published_at: "2027-01-01"
 lang: "es"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

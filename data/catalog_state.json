@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-31T23:18:54.134696+00:00",
-  "total_guides": 112,
+  "last_updated": "2027-01-01T06:01:53.706849+00:00",
+  "total_guides": 113,
   "guides": [
     {
       "slug": "tineco-floor-one-s5-entretien-consommables",
@@ -7690,6 +7690,72 @@
         }
       ],
       "telegraph_url": "https://telegra.ph/Ninja-Ninja-DoubleStack-XL-95L-SL400EU---Pièces--Entretien-12-31"
+    },
+    {
+      "slug": "ninja-airfryer-double-stack-sl300eu-entretien-accessoires",
+      "title": "Entretien Ninja DoubleStack 7,6L (SL300EU) : Guide des Accessoires et Nettoyage",
+      "brand": "Ninja",
+      "model": "DoubleStack 7,6L (SL300EU)",
+      "category": "Friteuses sans Huile (Air Fryer)",
+      "meta_description": "Guide d'entretien Ninja DoubleStack SL300EU. Nettoyage des tiroirs antiadhésifs, plaques crisper et conseils pour préserver le revêtement sans outil.",
+      "common_codes": [
+        {
+          "code": "Voyant d'alerte surchauffe / Erreur thermique",
+          "meaning": "L'appareil a détecté une température anormale due à une accumulation de graisse sur les résistances.",
+          "solution": "Débranchez l'appareil, laissez-le refroidir complètement, puis nettoyez la zone des résistances supérieures avec une éponge humide non abrasive."
+        },
+        {
+          "code": "Code Erreur E01 / Défaut sonde",
+          "meaning": "Problème de communication avec le thermostat interne de l'un des tiroirs.",
+          "solution": "Débranchez la friteuse pendant 10 minutes pour réinitialiser la carte électronique, puis rebranchez-la sur une prise murale directe."
+        },
+        {
+          "code": "Voyant panier mal inséré",
+          "meaning": "L'un des deux tiroirs superposés n'est pas complètement enclenché dans son rail.",
+          "solution": "Retirez le tiroir concerné, vérifiez qu'aucun débris ne bloque le fond, puis poussez fermement jusqu'à entendre le clic."
+        }
+      ],
+      "consumables": [
+        {
+          "name": "Plaques de cuisson Crisper antiadhésives",
+          "part_number": "Réf. constructeur adaptable Ninja SL300EU",
+          "frequency": "Tous les 12 mois ou si le revêtement s'écaille",
+          "why_replace": "Usure du revêtement antiadhésif provoquant l'accrochage des aliments et un nettoyage difficile.",
+          "search_keywords": "Ninja DoubleStack SL300EU plaque crisper grille",
+          "affiliate_url": null
+        },
+        {
+          "name": "Tiroir bac de cuisson 7,6L",
+          "part_number": "Réf. constructeur adaptable Ninja SL300EU",
+          "frequency": "En cas de choc ou d'usure prononcée du revêtement",
+          "why_replace": "Rayures profondes du revêtement ou déformation altérant l'étanchéité thermique.",
+          "search_keywords": "Ninja DoubleStack 7,6L SL300EU tiroir bac panier",
+          "affiliate_url": null
+        },
+        {
+          "name": "Pieds en silicone de rechange pour grilles",
+          "part_number": "Réf. constructeur adaptable Ninja Air Fryer",
+          "frequency": "Tous les 6 à 12 mois",
+          "why_replace": "Perte ou usure des embouts en silicone protégeant le fond du tiroir contre les rayures.",
+          "search_keywords": "Ninja Air Fryer pieds silicone grille de rechange",
+          "affiliate_url": null
+        }
+      ],
+      "faq": [
+        {
+          "question": "Comment nettoyer efficacement les tiroirs de la Ninja DoubleStack SL300EU ?",
+          "answer": "Laissez-les tiédir, puis lavez-les à l'eau chaude savonneuse avec une éponge non abrasive. Évitez absolument le lave-vaisselle pour préserver le revêtement."
+        },
+        {
+          "question": "Comment éliminer les odeurs de cuisson tenaces dans les paniers ?",
+          "answer": "Faites fonctionner l'appareil à vide à 200°C pendant 10 minutes avec un demi-citron placé dans l'un des tiroirs."
+        },
+        {
+          "question": "Puis-je utiliser du papier cuisson dans mon Air Fryer Ninja ?",
+          "answer": "Oui, à condition de toujours poser des aliments lourds dessus pour éviter qu'il ne se soulève et vienne toucher les résistances chauffantes."
+        }
+      ],
+      "telegraph_url": "https://telegra.ph/Ninja-DoubleStack-76L-SL300EU---Pièces--Entretien-01-01"
     }
   ],
   "telegraph_access_token": "4d09fad15fdbf3713553824d2479b8cd7735588ca8048364ec85a966650e"

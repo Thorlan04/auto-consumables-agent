@@ -2,7 +2,7 @@
 title: "Entretien et Accessoires Ninja DoubleStack 7,6L (SL300EU) : Guide Pratique"
 description: "Guide d'entretien pour Ninja DoubleStack 7,6L SL300EU. Paniers anti-adhésifs, plaques crisper et conseils de nettoyage sans outil."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl300eu-entretien.html"
-published_at: "2026-12-31"
+published_at: "2027-01-01"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

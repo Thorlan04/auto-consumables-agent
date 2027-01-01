@@ -2,7 +2,7 @@
 title: "Ninja Airfryer Max Pro 6,2L (AF180EU): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Ninja Airfryer Max Pro 6,2L (AF180EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html"
-published_at: "2026-12-31"
+published_at: "2027-01-01"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

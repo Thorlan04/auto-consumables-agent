@@ -2,7 +2,7 @@
 title: "Entretien et Consommables Xiaomi Robot Vacuum X20 Pro : Guide Expert"
 description: "Guide d'entretien et pièces officielles pour Xiaomi Robot Vacuum X20 Pro. Filtres HEPA, brosses et serpillères rotatives."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html"
-published_at: "2026-12-31"
+published_at: "2027-01-01"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
