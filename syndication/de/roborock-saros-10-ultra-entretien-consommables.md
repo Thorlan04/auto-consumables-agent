@@ -2,7 +2,7 @@
 title: "Roborock Roborock Saros 10 Ultra (SR10-00): Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Roborock Roborock Saros 10 Ultra (SR10-00)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/roborock-saros-10-ultra-entretien-consommables.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

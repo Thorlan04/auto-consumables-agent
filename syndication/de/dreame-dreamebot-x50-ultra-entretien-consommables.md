@@ -2,7 +2,7 @@
 title: "Dreame DreameBot X50 Ultra: Ersatzteile, Filter und Fehlercodes"
 description: "Anleitung für Ersatzfilter, Bürstenwalzen, Entkalkung und Fehlercodes für Dreame DreameBot X50 Ultra."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/de/guides/dreame-dreamebot-x50-ultra-entretien-consommables.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "de"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

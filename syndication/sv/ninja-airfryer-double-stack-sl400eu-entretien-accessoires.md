@@ -2,7 +2,7 @@
 title: "Ninja Ninja DoubleStack XL 9,5L (SL400EU): Reservdelar, Filter och Felkoder"
 description: "Guide för ersättningsfilter, borstar, avkalkning och felkoder för Ninja Ninja DoubleStack XL 9,5L (SL400EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/sv/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "sv"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

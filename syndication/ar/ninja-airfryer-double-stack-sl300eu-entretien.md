@@ -2,7 +2,7 @@
 title: "Ninja DoubleStack 7,6L (SL300EU): قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Ninja DoubleStack 7,6L (SL300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/ninja-airfryer-double-stack-sl300eu-entretien.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

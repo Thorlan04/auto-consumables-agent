@@ -2,7 +2,7 @@
 title: "Xiaomi Robot Vacuum X20 Pro: قطع الغيار والفلاتر وأكواد الأعطال"
 description: "دليل قطع الغيار الاستهلاكية وفلاتر HEPA وإزالة التكلسات وأكواد الصيانة لجهاز Xiaomi Robot Vacuum X20 Pro."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/ar/guides/xiaomi-robot-vacuum-x20-pro-entretien-consommables.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "ar"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

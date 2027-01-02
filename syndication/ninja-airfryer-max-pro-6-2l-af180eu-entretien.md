@@ -2,7 +2,7 @@
 title: "Ninja Airfryer Max Pro 6,2L (AF180EU) : Entretien et Accessoires"
 description: "Guide d'entretien et accessoires pour Ninja Airfryer Max Pro 6,2L (AF180EU). Nettoyage de la cuve, plaque crisper et conseils anti-adhérence."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-max-pro-6-2l-af180eu-entretien.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

@@ -2,7 +2,7 @@
 title: "Ninja DoubleStack 7,6L (SL300EU): Replacement Parts, Filters & Error Codes"
 description: "Genuine OEM replacement filters, brushes, descaling cartridges and routine error codes guide for Ninja DoubleStack 7,6L (SL300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/en/guides/ninja-airfryer-double-stack-sl300eu-entretien-accessoires.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "en"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

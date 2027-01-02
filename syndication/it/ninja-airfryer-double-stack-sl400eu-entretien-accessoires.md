@@ -2,7 +2,7 @@
 title: "Ninja Ninja DoubleStack XL 9,5L (SL400EU): Ricambi, Filtri e Codici Errore"
 description: "Guida a filtri HEPA, spazzole, anticalcare e risoluzione codici errore per Ninja Ninja DoubleStack XL 9,5L (SL400EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/it/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "it"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

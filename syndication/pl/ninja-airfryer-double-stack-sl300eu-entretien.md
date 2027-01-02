@@ -2,7 +2,7 @@
 title: "Ninja DoubleStack 7,6L (SL300EU): Części Zamienne, Filtry i Kody Błędów"
 description: "Poradnik wymiany filtrów HEPA, szczotek i rozwiązywania kodów błędów dla Ninja DoubleStack 7,6L (SL300EU)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/pl/guides/ninja-airfryer-double-stack-sl300eu-entretien.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "pl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

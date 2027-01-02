@@ -2,7 +2,7 @@
 title: "Philips Philips Airfryer Série 5000 Double Zone NA552/00: Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Philips Philips Airfryer Série 5000 Double Zone NA552/00."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/philips-series-5000-na552-00-entretien-accessoires.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

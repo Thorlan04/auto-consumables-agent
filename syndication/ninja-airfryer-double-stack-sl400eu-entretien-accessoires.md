@@ -2,7 +2,7 @@
 title: "Guide Entretien et Accessoires Ninja DoubleStack XL 9,5L (SL400EU)"
 description: "Entretenez votre Air Fryer Ninja DoubleStack XL SL400EU. Découvrez les accessoires compatibles et les astuces de nettoyage sans effort."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-airfryer-double-stack-sl400eu-entretien-accessoires.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

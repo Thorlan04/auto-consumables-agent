@@ -2,7 +2,7 @@
 title: "Entretien et accessoires Ninja Foodi Max DualZone AF451EU"
 description: "Guide d'entretien pour Ninja AF451EU : bacs antiadhésifs, plaques crisper et joints. Conseils de nettoyage sans outil et accessoires de remplacement."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/guides/ninja-foodi-max-dualzone-af451eu-entretien-accessoires.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "fr"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---

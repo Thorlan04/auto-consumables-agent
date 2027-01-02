@@ -2,7 +2,7 @@
 title: "Jura J8 (15555): Onderdelen, Filters en Foutcodes"
 description: "Gids voor vervangingsfilters, borstels, ontkalking en storingscodes voor Jura J8 (15555)."
 canonical_url: "https://thorlan04.github.io/auto-consumables-agent/nl/guides/jura-j8-15555-entretien-detartrage-filtre.html"
-published_at: "2027-01-01"
+published_at: "2027-01-02"
 lang: "nl"
 tags: ["diy", "guide", "appliances", "maintenance", "tech"]
 ---
